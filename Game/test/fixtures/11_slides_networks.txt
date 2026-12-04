@@ -1,0 +1,13 @@
+CPSC 317 – Computer Networks
+Lecture 4: Transport Layer
+TCP vs UDP
+· TCP: connection-oriented, reliable, ordered delivery
+· UDP: connectionless, no delivery guarantees, low overhead
+TCP uses a three-way handshake (SYN, SYN-ACK, ACK) to open a connection.
+Flow control prevents a fast sender from overwhelming a slow receiver.
+Congestion control reduces the sending rate when the network is overloaded, because dropped packets signal congestion.
+UDP is used for video calls and online games because low delay matters more than perfect delivery.
+If a TCP segment is lost, the sender retransmits it after a timeout or after three duplicate ACKs.
+A port number identifies which application on a host should receive a segment.
+RFC 793 – https://www.rfc-editor.org/rfc/rfc793
+Q1: Why not just use TCP for everything?

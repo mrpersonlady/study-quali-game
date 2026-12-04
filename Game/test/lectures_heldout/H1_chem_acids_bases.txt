@@ -1,0 +1,120 @@
+CHEM 121 General Chemistry
+Chapter 16: Acids and Bases
+Lecture 19
+
+Learning goals
+• Define acids and bases using the Arrhenius and Brønsted–Lowry models
+• Explain the difference between strong and weak acids
+• Use pH to describe acidity
+• Explain how buffers resist changes in pH
+2
+
+Everyday acids and bases
+Vinegar (acetic acid), lemon juice (citric acid), stomach acid (HCl)
+Baking soda, soap, ammonia cleaners are bases
+3
+
+Arrhenius definition
+• An Arrhenius acid produces H+ ions in water
+• An Arrhenius base produces OH− ions in water
+• Limitation: only works for aqueous solutions and cannot explain bases like NH3 that contain no OH−
+4
+
+Brønsted–Lowry definition
+• A Brønsted–Lowry acid is a proton (H+) donor
+• A Brønsted–Lowry base is a proton acceptor
+• Acid–base reactions are proton-transfer reactions
+• This model is broader than Arrhenius because it does not require hydroxide or water
+5
+
+Conjugate acid–base pairs
+HCl + H2O → Cl− + H3O+
+• When an acid donates a proton, what remains is its conjugate base
+• When a base accepts a proton, it becomes its conjugate acid
+• The stronger the acid, the weaker its conjugate base
+6
+
+Water is amphoteric
+• Water can act as an acid or a base
+• Autoionization: 2 H2O ⇌ H3O+ + OH−
+• Kw = [H3O+][OH−] = 1.0 × 10^-14 at 25 °C
+7
+
+Strong acids
+• Strong acids ionize completely in water
+• Examples: HCl, HBr, HI, HNO3, H2SO4, HClO4
+• A 0.1 M solution of a strong acid has [H3O+] = 0.1 M
+8
+
+Weak acids
+• Weak acids ionize only partially; an equilibrium is set up between the acid and its ions
+• The acid dissociation constant Ka measures acid strength
+• A larger Ka means a stronger acid; pKa = −log Ka, so a smaller pKa means a stronger acid
+• Most organic acids, such as acetic acid, are weak
+9
+
+Why are some acids stronger?
+• Acid strength depends on how easily the H–A bond breaks and how stable the conjugate base is
+• A more stable (e.g. more electronegative or resonance-stabilized) conjugate base means a stronger acid
+10
+
+Strong and weak bases
+• Strong bases such as NaOH and KOH dissociate completely to give OH−
+• Weak bases such as ammonia accept protons only partially; Kb measures their strength
+• Ka × Kb = Kw for a conjugate pair
+11
+
+The pH scale
+• pH = −log[H3O+]
+• pH < 7 is acidic, pH 7 is neutral, pH > 7 is basic at 25 °C
+• Each pH unit is a tenfold change in [H3O+]
+• pOH = −log[OH−] and pH + pOH = 14
+12
+
+Worked example
+What is the pH of 0.0010 M HCl?
+[H3O+] = 1.0 × 10^-3 M → pH = 3.00
+13
+
+Calculating pH of a weak acid
+• Use an ICE table and Ka
+• Example: 0.10 M acetic acid, Ka = 1.8 × 10^-5 → pH ≈ 2.87
+• The pH is higher than for a strong acid at the same concentration because ionization is incomplete
+14
+
+Neutralization
+• An acid and a base react to form water and a salt
+• Titration uses a base of known concentration to find the concentration of an acid
+• The equivalence point is where moles of acid equal moles of base
+• Indicators such as phenolphthalein change colour near the end point
+15
+
+Buffers
+• A buffer is a solution that resists changes in pH when small amounts of acid or base are added
+• A buffer contains a weak acid and its conjugate base (or a weak base and its conjugate acid)
+• The weak acid neutralizes added base; the conjugate base neutralizes added acid
+16
+
+Henderson–Hasselbalch equation
+pH = pKa + log([A−]/[HA])
+• A buffer works best when pH is close to pKa
+• Buffer capacity increases with the concentrations of the acid and conjugate base
+17
+
+Buffers in the body
+• Blood is buffered by carbonic acid and bicarbonate, keeping pH near 7.4
+• If blood pH falls below about 7.35 (acidosis), enzymes and nerves stop working properly
+18
+
+Acid rain
+• SO2 and NOx from burning fossil fuels form sulfuric and nitric acid in rain
+• Acid rain lowers the pH of lakes and damages forests and buildings
+• Limestone neutralizes acid rain in some regions
+19
+
+Summary
+• Brønsted–Lowry acids donate protons and bases accept them, forming conjugate pairs
+• Strong acids and bases ionize completely; weak ones reach an equilibrium measured by Ka or Kb
+• pH measures [H3O+] on a log scale
+• Buffers resist pH change because they contain both a weak acid and its conjugate base
+20

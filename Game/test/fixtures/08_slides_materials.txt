@@ -1,0 +1,15 @@
+MECH 260 – Materials · Lecture 3 · Stress & Strain
+Slide 2 of 30
+σ = F / A · ε = ΔL / L0 · E = σ / ε
+Stress: the internal force per unit area within a material, measured in pascals (Pa).
+Strain: the deformation of a material relative to its original length; it has no units.
+Hooke's Law
+• Stress is proportional to strain in the elastic region
+• The constant of proportionality is Young's modulus (E)
+Elastic deformation is temporary; the material returns to its original shape when the load is removed.
+Plastic deformation is permanent because atomic planes slip past each other.
+The yield strength is the stress at which plastic deformation begins.
+Ductile materials such as steel stretch and neck before they fracture, while brittle materials such as glass break with little warning.
+If a material is loaded beyond its ultimate tensile strength, it fractures.
+Fig. 3.4 stress-strain curve (Callister 9th ed.)
+Ex: 10 kN on 50 mm² rod → σ = 200 MPa

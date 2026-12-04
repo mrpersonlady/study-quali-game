@@ -1,0 +1,118 @@
+COMM 292 Organizational Behaviour
+Wk 6 MOTIVATION
+Sauder School of Business © 2026 Do not distribute
+
+Agenda
+Quick poll (iClicker) | What is motivation | Needs theories | Process theories | Job design | Applying it
+2
+
+Why motivation matters
+Performance = Ability × Motivation × Opportunity
+• Even capable employees perform poorly if they are not motivated
+• Gallup: only 23% of employees worldwide are engaged at work
+3
+
+What is motivation?
+• Motivation is the set of forces that direct, energize and sustain effort toward a goal
+• Three parts: direction (what we do), intensity (how hard) and persistence (how long)
+• Intrinsic motivation comes from the task itself; extrinsic motivation comes from outside rewards such as pay
+4
+
+NEEDS THEORIES
+explain WHAT motivates people
+5
+
+Maslow's hierarchy of needs
+physiological → safety → belonging → esteem → self-actualization
+• Lower needs must be mostly satisfied before higher needs motivate behaviour
+• Limited research support for a strict order, but still widely used by managers
+6
+
+Herzberg's two-factor theory
+• Hygiene factors (pay, working conditions, supervision) prevent dissatisfaction but do not motivate
+• Motivators (achievement, recognition, responsibility, the work itself) create satisfaction and motivation
+• Implication: fixing pay alone will not make people motivated
+7
+
+McClelland's acquired needs
+• Need for achievement, need for affiliation, need for power
+• People with high need for achievement prefer moderately difficult goals and quick feedback
+• Effective managers often have high need for power directed at the organization
+8
+
+PROCESS THEORIES
+explain HOW motivation works
+9
+
+Expectancy theory (Vroom 1964)
+• People are motivated when they believe effort will lead to performance (expectancy), performance will lead to rewards (instrumentality), and they value the rewards (valence)
+• Motivation = E × I × V; if any part is zero, motivation is zero
+• Managers should clarify goals, link rewards to performance and offer rewards employees value
+10
+
+Expectancy example: a sales rep who thinks no amount of effort can hit an unrealistic quota will not try, even with a big bonus.
+11
+
+Equity theory (Adams)
+• People compare their ratio of outcomes to inputs with that of others
+• Perceived unfairness causes tension, and people act to restore equity
+• Under-rewarded employees may reduce effort, ask for a raise or quit
+• Fairness is about perception, not objective pay
+12
+
+Organizational justice
+Distributive justice: fairness of outcomes
+Procedural justice: fairness of the process used to decide outcomes
+Interactional justice: being treated with dignity and respect
+• Fair procedures can make people accept outcomes they don't like
+13
+
+Goal-setting theory (Locke & Latham)
+• Specific, difficult goals lead to higher performance than vague "do your best" goals
+• Goals work best with feedback and commitment
+• SMART: specific, measurable, achievable, relevant, time-bound
+• Risk: narrow goals can encourage cutting corners or unethical behaviour
+14
+
+Reinforcement
+• Behaviour that is rewarded tends to be repeated
+• Positive reinforcement works better than punishment for building desired behaviour
+15
+
+JOB DESIGN
+16
+
+Job characteristics model (Hackman & Oldham 1976)
+• Five core job dimensions: skill variety, task identity, task significance, autonomy, feedback
+• These create meaningful work, responsibility and knowledge of results
+• Which increase intrinsic motivation, performance and satisfaction
+17
+
+Redesigning jobs
+• Job rotation: moving employees between tasks to reduce boredom
+• Job enlargement: adding more tasks at the same level
+• Job enrichment: adding responsibility and control, which increases autonomy
+18
+
+Rewards
+• Pay for performance links pay to results (bonuses, commissions, profit sharing)
+• Extrinsic rewards can crowd out intrinsic motivation for tasks people already enjoy
+• Recognition is a low-cost motivator
+19
+
+Case: Google's "20% time" — engineers could spend one day a week on their own projects; Gmail reportedly started this way
+20
+
+Putting it together
+• Needs theories tell managers what people want
+• Process theories explain how people decide how much effort to give
+• Job design and fair rewards turn this into practice
+21
+
+Summary
+• Motivation directs, energizes and sustains effort
+• Needs theories: Maslow, Herzberg, McClelland
+• Process theories: expectancy, equity, goal-setting
+• Well-designed jobs and fair rewards increase intrinsic motivation and performance
+22
+Readings: Langton et al. Ch. 5 & 6

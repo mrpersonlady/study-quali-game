@@ -1,0 +1,2123 @@
+{
+ "What does an Arrhenius acid do? | h+ ions / water": {
+  "pass": true,
+  "reason": "reviewed: answerable and on-topic",
+  "q": "What does an Arrhenius acid do?",
+  "lecture": "H1_chem_acids_bases.txt",
+  "kind": "effect",
+  "scope": "CORE",
+  "ideal": "An Arrhenius acid produces H+ ions in water.",
+  "points": [
+   "h+ ions",
+   "water"
+  ]
+ },
+ "What does buffer capacity do? | conjugate base / concentrations": {
+  "pass": false,
+  "reason": "awkward do-question for a property",
+  "q": "What does buffer capacity do?",
+  "lecture": "H1_chem_acids_bases.txt",
+  "kind": "effect",
+  "scope": "CORE",
+  "ideal": "Buffer capacity increases with the concentrations of the acid and conjugate base.",
+  "points": [
+   "conjugate base",
+   "concentrations"
+  ]
+ },
+ "Explain the main idea of strong and weak bases. | strength / weak ones reach / bases ionize completely": {
+  "pass": true,
+  "reason": "reviewed: answerable and on-topic",
+  "q": "Explain the main idea of strong and weak bases.",
+  "lecture": "H1_chem_acids_bases.txt",
+  "kind": "theme",
+  "scope": "THEME",
+  "ideal": "Weak bases such as ammonia accept protons only partially; Kb measures their strength. Strong acids and bases ionize completely; weak ones reach an equilibrium measured by Ka or Kb.",
+  "points": [
+   "strength",
+   "weak ones reach",
+   "bases ionize completely"
+  ]
+ },
+ "What is brønsted, and why is it important in acids and bases? | br nsted lowry / donor / acid base reactions / proton-transfer reactions": {
+  "pass": false,
+  "reason": "broken term (brønsted)",
+  "q": "What is brønsted, and why is it important in acids and bases?",
+  "lecture": "H1_chem_acids_bases.txt",
+  "kind": "theme",
+  "scope": "CORE",
+  "ideal": "A Brønsted–Lowry acid is a proton (H+) donor. Acid–base reactions are proton-transfer reactions.",
+  "points": [
+   "br nsted lowry",
+   "donor",
+   "acid base reactions",
+   "proton-transfer reactions"
+  ]
+ },
+ "How is a buffer related to conjugate base? | added acid / weak acid / amounts of acid": {
+  "pass": true,
+  "reason": "reviewed: answerable and on-topic",
+  "q": "How is a buffer related to conjugate base?",
+  "lecture": "H1_chem_acids_bases.txt",
+  "kind": "relate",
+  "scope": "THEME",
+  "ideal": "The weak acid neutralizes added base; the conjugate base neutralizes added acid. A buffer is a solution that resists changes in pH when small amounts of acid or base are added. When an acid donates a proton, what remains is its conjugate base.",
+  "points": [
+   "added acid",
+   "weak acid",
+   "amounts of acid"
+  ]
+ },
+ "What are acids, and why are they important? | acid base reactions / proton-transfer reactions / acid dissociation constant / ka measures acid": {
+  "pass": true,
+  "reason": "reviewed: answerable and on-topic",
+  "q": "What are acids, and why are they important?",
+  "lecture": "H1_chem_acids_bases.txt",
+  "kind": "theme",
+  "scope": "THEME",
+  "ideal": "Acid–base reactions are proton-transfer reactions. The acid dissociation constant Ka measures acid strength. Acid strength depends on how easily the H–A bond breaks and how stable the conjugate base is.",
+  "points": [
+   "acid base reactions",
+   "proton-transfer reactions",
+   "acid dissociation constant",
+   "ka measures acid"
+  ]
+ },
+ "How is acids related to a buffer? | amounts of acid / solution / acid base reactions": {
+  "pass": false,
+  "reason": "grammar (how is acids)",
+  "q": "How is acids related to a buffer?",
+  "lecture": "H1_chem_acids_bases.txt",
+  "kind": "relate",
+  "scope": "THEME",
+  "ideal": "A buffer is a solution that resists changes in pH when small amounts of acid or base are added. Acid–base reactions are proton-transfer reactions.",
+  "points": [
+   "amounts of acid",
+   "solution",
+   "acid base reactions"
+  ]
+ },
+ "What is a buffer, and why is it important in acids and bases? | amounts of acid / solution / buffer works best / buffer capacity": {
+  "pass": true,
+  "reason": "reviewed: answerable and on-topic",
+  "q": "What is a buffer, and why is it important in acids and bases?",
+  "lecture": "H1_chem_acids_bases.txt",
+  "kind": "theme",
+  "scope": "THEME",
+  "ideal": "A buffer is a solution that resists changes in pH when small amounts of acid or base are added. A buffer works best when pH is close to pKa. Buffer capacity increases with the concentrations of the acid and conjugate base.",
+  "points": [
+   "amounts of acid",
+   "solution",
+   "buffer works best",
+   "buffer capacity"
+  ]
+ },
+ "Explain the main idea of conjugate base. | proton / acid strength / bond breaks / added acid": {
+  "pass": true,
+  "reason": "reviewed: answerable and on-topic",
+  "q": "Explain the main idea of conjugate base.",
+  "lecture": "H1_chem_acids_bases.txt",
+  "kind": "theme",
+  "scope": "THEME",
+  "ideal": "When an acid donates a proton, what remains is its conjugate base. Acid strength depends on how easily the H–A bond breaks and how stable the conjugate base is. The weak acid neutralizes added base; the conjugate base neutralizes added acid.",
+  "points": [
+   "proton",
+   "acid strength",
+   "bond breaks",
+   "added acid"
+  ]
+ },
+ "Explain why the pH is higher than for a strong acid at the same concentration. | incomplete / ionization": {
+  "pass": false,
+  "reason": "missing context (weak acid)",
+  "q": "Explain why the pH is higher than for a strong acid at the same concentration.",
+  "lecture": "H1_chem_acids_bases.txt",
+  "kind": "why",
+  "scope": "CORE",
+  "ideal": "The pH is higher than for a strong acid at the same concentration because ionization is incomplete.",
+  "points": [
+   "incomplete",
+   "ionization"
+  ]
+ },
+ "What does an Arrhenius acid do? |  | Enzymes and nerves stop working properly / Increases with the concentrations of the acid and conjugate base / Measures [H3O+] on a log scale / Produces H+ ions in water": {
+  "pass": true,
+  "reason": "reviewed: answerable and on-topic",
+  "q": "What does an Arrhenius acid do?",
+  "lecture": "H1_chem_acids_bases.txt",
+  "kind": "mc",
+  "scope": "CORE",
+  "ideal": "An Arrhenius acid produces H+ ions in water.",
+  "points": [],
+  "options": [
+   "Enzymes and nerves stop working properly",
+   "Measures [H3O+] on a log scale",
+   "Increases with the concentrations of the acid and conjugate base",
+   "Produces H+ ions in water"
+  ]
+ },
+ "What does buffer capacity do? |  | Enzymes and nerves stop working properly / Increases with the concentrations of the acid and conjugate base / Measures [H3O+] on a log scale / Produces OH− ions in water": {
+  "pass": false,
+  "reason": "awkward do-question for a property",
+  "q": "What does buffer capacity do?",
+  "lecture": "H1_chem_acids_bases.txt",
+  "kind": "mc",
+  "scope": "CORE",
+  "ideal": "Buffer capacity increases with the concentrations of the acid and conjugate base.",
+  "points": [],
+  "options": [
+   "Enzymes and nerves stop working properly",
+   "Measures [H3O+] on a log scale",
+   "Produces OH− ions in water",
+   "Increases with the concentrations of the acid and conjugate base"
+  ]
+ },
+ "Explain what acid is and why it matters. | proton-transfer reactions / base reactions": {
+  "pass": false,
+  "reason": "broken term from en dash (Acid: base)",
+  "q": "Explain what acid is and why it matters.",
+  "lecture": "H1_chem_acids_bases.txt",
+  "kind": "explain",
+  "scope": "THEME",
+  "ideal": "Acid: base reactions are proton-transfer reactions. An Arrhenius acid produces H+ ions in water.",
+  "points": [
+   "proton-transfer reactions",
+   "base reactions"
+  ]
+ },
+ "Explain what the equivalence point is and why it matters. | moles of acid equal / moles of base": {
+  "pass": true,
+  "reason": "reviewed: answerable and on-topic",
+  "q": "Explain what the equivalence point is and why it matters.",
+  "lecture": "H1_chem_acids_bases.txt",
+  "kind": "explain",
+  "scope": "CORE",
+  "ideal": "The equivalence point is where moles of acid equal moles of base.",
+  "points": [
+   "moles of acid equal",
+   "moles of base"
+  ]
+ },
+ "Explain brønsted and how it connects to acids. | br nsted lowry / donor / acid base reactions / proton-transfer reactions": {
+  "pass": false,
+  "reason": "broken term (brønsted)",
+  "q": "Explain brønsted and how it connects to acids.",
+  "lecture": "H1_chem_acids_bases.txt",
+  "kind": "theme",
+  "scope": "CORE",
+  "ideal": "A Brønsted–Lowry acid is a proton (H+) donor. Acid–base reactions are proton-transfer reactions.",
+  "points": [
+   "br nsted lowry",
+   "donor",
+   "acid base reactions",
+   "proton-transfer reactions"
+  ]
+ },
+ "Explain acids and how they connect to a buffer. | acid base reactions / proton-transfer reactions / acid dissociation constant / ka measures acid / buffer capacity": {
+  "pass": true,
+  "reason": "reviewed: answerable and on-topic",
+  "q": "Explain acids and how they connect to a buffer.",
+  "lecture": "H1_chem_acids_bases.txt",
+  "kind": "theme",
+  "scope": "THEME",
+  "ideal": "Acid–base reactions are proton-transfer reactions. The acid dissociation constant Ka measures acid strength. Buffer capacity increases with the concentrations of the acid and conjugate base.",
+  "points": [
+   "acid base reactions",
+   "proton-transfer reactions",
+   "acid dissociation constant",
+   "ka measures acid",
+   "buffer capacity"
+  ]
+ },
+ "Explain a buffer and how it connects to acids. | amounts of acid / solution / buffer works best / buffer capacity / conjugate base": {
+  "pass": true,
+  "reason": "reviewed: answerable and on-topic",
+  "q": "Explain a buffer and how it connects to acids.",
+  "lecture": "H1_chem_acids_bases.txt",
+  "kind": "theme",
+  "scope": "THEME",
+  "ideal": "A buffer is a solution that resists changes in pH when small amounts of acid or base are added. A buffer works best when pH is close to pKa. Buffer capacity increases with the concentrations of the acid and conjugate base.",
+  "points": [
+   "amounts of acid",
+   "solution",
+   "buffer works best",
+   "buffer capacity",
+   "conjugate base"
+  ]
+ },
+ "Explain strong and weak bases and how they connect to acids. | strength / weak ones reach / bases ionize completely": {
+  "pass": true,
+  "reason": "reviewed: answerable and on-topic",
+  "q": "Explain strong and weak bases and how they connect to acids.",
+  "lecture": "H1_chem_acids_bases.txt",
+  "kind": "theme",
+  "scope": "THEME",
+  "ideal": "Weak bases such as ammonia accept protons only partially; Kb measures their strength. Strong acids and bases ionize completely; weak ones reach an equilibrium measured by Ka or Kb.",
+  "points": [
+   "strength",
+   "weak ones reach",
+   "bases ionize completely"
+  ]
+ },
+ "How is acids related to a buffer? | amounts of acid / solution / acid base reactions / proton-transfer reactions": {
+  "pass": false,
+  "reason": "grammar (how is acids)",
+  "q": "How is acids related to a buffer?",
+  "lecture": "H1_chem_acids_bases.txt",
+  "kind": "relate",
+  "scope": "THEME",
+  "ideal": "A buffer is a solution that resists changes in pH when small amounts of acid or base are added. Acid–base reactions are proton-transfer reactions.",
+  "points": [
+   "amounts of acid",
+   "solution",
+   "acid base reactions",
+   "proton-transfer reactions"
+  ]
+ },
+ "What does titration do, and why does it matter? | base of known concentration / acid": {
+  "pass": true,
+  "reason": "reviewed: answerable and on-topic",
+  "q": "What does titration do, and why does it matter?",
+  "lecture": "H1_chem_acids_bases.txt",
+  "kind": "effect",
+  "scope": "CORE",
+  "ideal": "Titration uses a base of known concentration to find the concentration of an acid.",
+  "points": [
+   "base of known concentration",
+   "acid"
+  ]
+ },
+ "What does pH do, and why does it matter? | log scale / h3o+": {
+  "pass": true,
+  "reason": "reviewed: answerable and on-topic",
+  "q": "What does pH do, and why does it matter?",
+  "lecture": "H1_chem_acids_bases.txt",
+  "kind": "effect",
+  "scope": "CORE",
+  "ideal": "pH measures [H3O+] on a log scale.",
+  "points": [
+   "log scale",
+   "h3o+"
+  ]
+ },
+ "Explain what a buffer is and why it matters. | amounts of acid / solution / base": {
+  "pass": true,
+  "reason": "reviewed: answerable and on-topic",
+  "q": "Explain what a buffer is and why it matters.",
+  "lecture": "H1_chem_acids_bases.txt",
+  "kind": "explain",
+  "scope": "CORE",
+  "ideal": "A buffer is a solution that resists changes in pH when small amounts of acid or base are added. A buffer contains a weak acid and its conjugate base (or a weak base and its conjugate acid).",
+  "points": [
+   "amounts of acid",
+   "solution",
+   "base"
+  ]
+ },
+ "Which concept is described here: “base reactions are proton-transfer reactions”? |  | Acid / Brønsted / Buffers / Conjugate base": {
+  "pass": false,
+  "reason": "broken term from en dash",
+  "q": "Which concept is described here: “base reactions are proton-transfer reactions”?",
+  "lecture": "H1_chem_acids_bases.txt",
+  "kind": "mc",
+  "scope": "THEME",
+  "ideal": "Acid: base reactions are proton-transfer reactions. An Arrhenius acid produces H+ ions in water.",
+  "points": [],
+  "options": [
+   "Acid",
+   "Conjugate base",
+   "Buffers",
+   "Brønsted"
+  ]
+ },
+ "Which concept is described here: “where moles of acid equal moles of base”? |  | Arrhenius definition / Brønsted / Equivalence point / Weak acids": {
+  "pass": true,
+  "reason": "reviewed: answerable and on-topic",
+  "q": "Which concept is described here: “where moles of acid equal moles of base”?",
+  "lecture": "H1_chem_acids_bases.txt",
+  "kind": "mc",
+  "scope": "CORE",
+  "ideal": "The equivalence point is where moles of acid equal moles of base.",
+  "points": [],
+  "options": [
+   "Brønsted",
+   "Equivalence point",
+   "Weak acids",
+   "Arrhenius definition"
+  ]
+ },
+ "What does titration do? |  | Lowers the pH of lakes and damages forests and buildings / Measures [H3O+] on a log scale / Produces OH− ions in water / Uses a base of known concentration to find the concentration of an acid": {
+  "pass": true,
+  "reason": "reviewed: answerable and on-topic",
+  "q": "What does titration do?",
+  "lecture": "H1_chem_acids_bases.txt",
+  "kind": "mc",
+  "scope": "CORE",
+  "ideal": "Titration uses a base of known concentration to find the concentration of an acid.",
+  "points": [],
+  "options": [
+   "Measures [H3O+] on a log scale",
+   "Uses a base of known concentration to find the concentration of an acid",
+   "Produces OH− ions in water",
+   "Lowers the pH of lakes and damages forests and buildings"
+  ]
+ },
+ "What does pH do? |  | Increases with the concentrations of the acid and conjugate base / Measures [H3O+] on a log scale / Produces H+ ions in water / Produces OH− ions in water": {
+  "pass": true,
+  "reason": "reviewed: answerable and on-topic",
+  "q": "What does pH do?",
+  "lecture": "H1_chem_acids_bases.txt",
+  "kind": "mc",
+  "scope": "CORE",
+  "ideal": "pH measures [H3O+] on a log scale.",
+  "points": [],
+  "options": [
+   "Measures [H3O+] on a log scale",
+   "Produces OH− ions in water",
+   "Increases with the concentrations of the acid and conjugate base",
+   "Produces H+ ions in water"
+  ]
+ },
+ "Which concept is described here: “a solution that resists changes in pH when small amounts of acid or base are added”? |  | Arrhenius definition / Buffer / PH scale / Weak acids": {
+  "pass": true,
+  "reason": "reviewed: answerable and on-topic",
+  "q": "Which concept is described here: “a solution that resists changes in pH when small amounts of acid or base are added”?",
+  "lecture": "H1_chem_acids_bases.txt",
+  "kind": "mc",
+  "scope": "CORE",
+  "ideal": "A buffer is a solution that resists changes in pH when small amounts of acid or base are added. A buffer contains a weak acid and its conjugate base (or a weak base and its conjugate acid).",
+  "points": [],
+  "options": [
+   "Weak acids",
+   "Buffer",
+   "Arrhenius definition",
+   "PH scale"
+  ]
+ },
+ "Explain how acid and conjugate base are connected. | bond breaks / acid strength": {
+  "pass": true,
+  "reason": "reviewed: answerable and on-topic",
+  "q": "Explain how acid and conjugate base are connected.",
+  "lecture": "H1_chem_acids_bases.txt",
+  "kind": "relate",
+  "scope": "CORE",
+  "ideal": "Acid strength depends on how easily the H–A bond breaks and how stable the conjugate base is.",
+  "points": [
+   "bond breaks",
+   "acid strength"
+  ]
+ },
+ "Explain brønsted in depth: what it is, why it matters, and how it relates to acids. | br nsted lowry / donor / acid base reactions / proton-transfer reactions": {
+  "pass": false,
+  "reason": "broken term (brønsted)",
+  "q": "Explain brønsted in depth: what it is, why it matters, and how it relates to acids.",
+  "lecture": "H1_chem_acids_bases.txt",
+  "kind": "theme",
+  "scope": "CORE",
+  "ideal": "A Brønsted–Lowry acid is a proton (H+) donor. Acid–base reactions are proton-transfer reactions.",
+  "points": [
+   "br nsted lowry",
+   "donor",
+   "acid base reactions",
+   "proton-transfer reactions"
+  ]
+ },
+ "Explain acids in depth: what they are, why they matter, and how they relate to a buffer. | acid base reactions / proton-transfer reactions / acid dissociation constant / ka measures acid / conjugate base": {
+  "pass": true,
+  "reason": "reviewed: answerable and on-topic",
+  "q": "Explain acids in depth: what they are, why they matter, and how they relate to a buffer.",
+  "lecture": "H1_chem_acids_bases.txt",
+  "kind": "theme",
+  "scope": "THEME",
+  "ideal": "Acid–base reactions are proton-transfer reactions. The acid dissociation constant Ka measures acid strength. Acid strength depends on how easily the H–A bond breaks and how stable the conjugate base is. Buffer capacity increases with the concentrations of the acid and conjugate base.",
+  "points": [
+   "acid base reactions",
+   "proton-transfer reactions",
+   "acid dissociation constant",
+   "ka measures acid",
+   "conjugate base"
+  ]
+ },
+ "Explain a buffer in depth: what it is, why it matters, and how it relates to acids. | amounts of acid / solution / buffer works best / buffer capacity / conjugate base": {
+  "pass": true,
+  "reason": "reviewed: answerable and on-topic",
+  "q": "Explain a buffer in depth: what it is, why it matters, and how it relates to acids.",
+  "lecture": "H1_chem_acids_bases.txt",
+  "kind": "theme",
+  "scope": "THEME",
+  "ideal": "A buffer is a solution that resists changes in pH when small amounts of acid or base are added. A buffer works best when pH is close to pKa. Buffer capacity increases with the concentrations of the acid and conjugate base. Blood is buffered by carbonic acid and bicarbonate, keeping pH near 7.4.",
+  "points": [
+   "amounts of acid",
+   "solution",
+   "buffer works best",
+   "buffer capacity",
+   "conjugate base"
+  ]
+ },
+ "What does an Arrhenius base do, and why does it matter? | oh ions / water": {
+  "pass": true,
+  "reason": "reviewed: answerable and on-topic",
+  "q": "What does an Arrhenius base do, and why does it matter?",
+  "lecture": "H1_chem_acids_bases.txt",
+  "kind": "effect",
+  "scope": "CORE",
+  "ideal": "An Arrhenius base produces OH− ions in water.",
+  "points": [
+   "oh ions",
+   "water"
+  ]
+ },
+ "Which concept is described here: “where moles of acid equal moles of base”? |  | Buffers / Conjugate base / Equivalence point / Weak acids": {
+  "pass": true,
+  "reason": "reviewed: answerable and on-topic",
+  "q": "Which concept is described here: “where moles of acid equal moles of base”?",
+  "lecture": "H1_chem_acids_bases.txt",
+  "kind": "mc",
+  "scope": "CORE",
+  "ideal": "The equivalence point is where moles of acid equal moles of base.",
+  "points": [],
+  "options": [
+   "Buffers",
+   "Weak acids",
+   "Equivalence point",
+   "Conjugate base"
+  ]
+ },
+ "What does titration do? |  | Enzymes and nerves stop working properly / Measures [H3O+] on a log scale / Neutralizes acid rain in some regions / Uses a base of known concentration to find the concentration of an acid": {
+  "pass": true,
+  "reason": "reviewed: answerable and on-topic",
+  "q": "What does titration do?",
+  "lecture": "H1_chem_acids_bases.txt",
+  "kind": "mc",
+  "scope": "CORE",
+  "ideal": "Titration uses a base of known concentration to find the concentration of an acid.",
+  "points": [],
+  "options": [
+   "Neutralizes acid rain in some regions",
+   "Measures [H3O+] on a log scale",
+   "Enzymes and nerves stop working properly",
+   "Uses a base of known concentration to find the concentration of an acid"
+  ]
+ },
+ "What does an Arrhenius base do? |  | Lowers the pH of lakes and damages forests and buildings / Measures [H3O+] on a log scale / Neutralizes acid rain in some regions / Produces OH− ions in water": {
+  "pass": true,
+  "reason": "reviewed: answerable and on-topic",
+  "q": "What does an Arrhenius base do?",
+  "lecture": "H1_chem_acids_bases.txt",
+  "kind": "mc",
+  "scope": "CORE",
+  "ideal": "An Arrhenius base produces OH− ions in water.",
+  "points": [],
+  "options": [
+   "Lowers the pH of lakes and damages forests and buildings",
+   "Measures [H3O+] on a log scale",
+   "Neutralizes acid rain in some regions",
+   "Produces OH− ions in water"
+  ]
+ },
+ "What does pH do? |  | Increases with the concentrations of the acid and conjugate base / Lowers the pH of lakes and damages forests and buildings / Measures [H3O+] on a log scale / Produces OH− ions in water": {
+  "pass": true,
+  "reason": "reviewed: answerable and on-topic",
+  "q": "What does pH do?",
+  "lecture": "H1_chem_acids_bases.txt",
+  "kind": "mc",
+  "scope": "CORE",
+  "ideal": "pH measures [H3O+] on a log scale.",
+  "points": [],
+  "options": [
+   "Lowers the pH of lakes and damages forests and buildings",
+   "Measures [H3O+] on a log scale",
+   "Increases with the concentrations of the acid and conjugate base",
+   "Produces OH− ions in water"
+  ]
+ },
+ "What is FPTP, and why is it important in democracy and electoral systems? | duverger's law / pattern known / single-party majority governments / winning party": {
+  "pass": true,
+  "reason": "reviewed: answerable and on-topic",
+  "q": "What is FPTP, and why is it important in democracy and electoral systems?",
+  "lecture": "H2_poli_electoral_systems.txt",
+  "kind": "theme",
+  "scope": "THEME",
+  "ideal": "FPTP tends to produce two large parties, a pattern known as Duverger's law. FPTP often produces single-party majority governments, even when the winning party gets under 40% of the vote. FPTP favours large parties and majority governments; PR gives proportional results and coalitions.",
+  "points": [
+   "duverger's law",
+   "pattern known",
+   "single-party majority governments",
+   "winning party"
+  ]
+ },
+ "How is an electoral system related to PR? | fptp rewards big / pr lowers barriers / turns votes": {
+  "pass": true,
+  "reason": "reviewed: answerable and on-topic",
+  "q": "How is an electoral system related to PR?",
+  "lecture": "H2_poli_electoral_systems.txt",
+  "kind": "relate",
+  "scope": "THEME",
+  "ideal": "Electoral rules create incentives: FPTP rewards big parties, while PR lowers barriers for new parties. An electoral system is the set of rules that turns votes into seats. PR produces legislatures that closely reflect how people voted.",
+  "points": [
+   "fptp rewards big",
+   "pr lowers barriers",
+   "turns votes"
+  ]
+ },
+ "What does PR do? | closely reflect / people voted": {
+  "pass": true,
+  "reason": "reviewed: answerable and on-topic",
+  "q": "What does PR do?",
+  "lecture": "H2_poli_electoral_systems.txt",
+  "kind": "effect",
+  "scope": "CORE",
+  "ideal": "PR produces legislatures that closely reflect how people voted.",
+  "points": [
+   "closely reflect",
+   "people voted"
+  ]
+ },
+ "What is an electoral system, and why is it important? | turns votes / rules / electoral systems shape / legislature reflects voters": {
+  "pass": true,
+  "reason": "reviewed: answerable and on-topic",
+  "q": "What is an electoral system, and why is it important?",
+  "lecture": "H2_poli_electoral_systems.txt",
+  "kind": "theme",
+  "scope": "THEME",
+  "ideal": "An electoral system is the set of rules that turns votes into seats. Electoral systems shape the number of parties, the type of government and how well the legislature reflects voters. Changing the electoral system is difficult because the parties that won under the current rules decide on reform.",
+  "points": [
+   "turns votes",
+   "rules",
+   "electoral systems shape",
+   "legislature reflects voters"
+  ]
+ },
+ "Explain the main idea of PR. | pr produces legislatures / closely reflect / supporters say pr / more voters representation": {
+  "pass": true,
+  "reason": "reviewed: answerable and on-topic",
+  "q": "Explain the main idea of PR.",
+  "lecture": "H2_poli_electoral_systems.txt",
+  "kind": "theme",
+  "scope": "THEME",
+  "ideal": "PR produces legislatures that closely reflect how people voted. Supporters say PR is fairer and gives more voters representation. FPTP favours large parties and majority governments; PR gives proportional results and coalitions.",
+  "points": [
+   "pr produces legislatures",
+   "closely reflect",
+   "supporters say pr",
+   "more voters representation"
+  ]
+ },
+ "What does a liberal democracy do? | strong protection of individual / checks": {
+  "pass": true,
+  "reason": "reviewed: answerable and on-topic",
+  "q": "What does a liberal democracy do?",
+  "lecture": "H2_poli_electoral_systems.txt",
+  "kind": "effect",
+  "scope": "CORE",
+  "ideal": "A liberal democracy combines elections with strong protection of individual rights and checks on power.",
+  "points": [
+   "strong protection of individual",
+   "checks"
+  ]
+ },
+ "What are governments, and why are they important in democracy and electoral systems? | rule of law means / bound / coalitions of several parties / single-party majority governments": {
+  "pass": false,
+  "reason": "model answer unrelated sentences (governments)",
+  "q": "What are governments, and why are they important in democracy and electoral systems?",
+  "lecture": "H2_poli_electoral_systems.txt",
+  "kind": "theme",
+  "scope": "THEME",
+  "ideal": "The rule of law means that leaders are bound by the same laws as citizens. Governments are usually coalitions of several parties. Single-party majority governments can pass laws quickly and voters know who is responsible.",
+  "points": [
+   "rule of law means",
+   "bound",
+   "coalitions of several parties",
+   "single-party majority governments"
+  ]
+ },
+ "What is a democracy, and why is it important? | system of government / political power rests / rule of law means / bound": {
+  "pass": true,
+  "reason": "reviewed: answerable and on-topic",
+  "q": "What is a democracy, and why is it important?",
+  "lecture": "H2_poli_electoral_systems.txt",
+  "kind": "theme",
+  "scope": "THEME",
+  "ideal": "Democracy is a system of government in which political power rests with the people. The rule of law means that leaders are bound by the same laws as citizens. Democracy requires free elections plus rights, rule of law and accountability.",
+  "points": [
+   "system of government",
+   "political power rests",
+   "rule of law means",
+   "bound"
+  ]
+ },
+ "In your own words, what is the rule of law? | bound / leaders": {
+  "pass": true,
+  "reason": "reviewed: answerable and on-topic",
+  "q": "In your own words, what is the rule of law?",
+  "lecture": "H2_poli_electoral_systems.txt",
+  "kind": "explain",
+  "scope": "THEME",
+  "ideal": "The rule of law means that leaders are bound by the same laws as citizens. Democracy requires free elections plus rights, rule of law and accountability.",
+  "points": [
+   "bound",
+   "leaders"
+  ]
+ },
+ "How is a democracy related to governments? | system of government / political power rests / fair elections": {
+  "pass": false,
+  "reason": "weak link (democracy/governments)",
+  "q": "How is a democracy related to governments?",
+  "lecture": "H2_poli_electoral_systems.txt",
+  "kind": "relate",
+  "scope": "THEME",
+  "ideal": "Democracy is a system of government in which political power rests with the people. Free and fair elections are necessary but not sufficient for democracy. Governments are usually coalitions of several parties.",
+  "points": [
+   "system of government",
+   "political power rests",
+   "fair elections"
+  ]
+ },
+ "What does PR do? |  | Holds competitive elections but may restrict rights / Produces legislatures that closely reflect how people voted / Produces stable governments and a clear link between an MP and a local district / Tries to keep local representation while achieving proportionality": {
+  "pass": true,
+  "reason": "reviewed: answerable and on-topic",
+  "q": "What does PR do?",
+  "lecture": "H2_poli_electoral_systems.txt",
+  "kind": "mc",
+  "scope": "CORE",
+  "ideal": "PR produces legislatures that closely reflect how people voted.",
+  "points": [],
+  "options": [
+   "Holds competitive elections but may restrict rights",
+   "Produces legislatures that closely reflect how people voted",
+   "Tries to keep local representation while achieving proportionality",
+   "Produces stable governments and a clear link between an MP and a local district"
+  ]
+ },
+ "What does a liberal democracy do? |  | Combines elections with strong protection of individual rights and checks on power / Produces seat shares that do not match vote shares / Produces stable governments and a clear link between an MP and a local district / Tries to keep local representation while achieving proportionality": {
+  "pass": true,
+  "reason": "reviewed: answerable and on-topic",
+  "q": "What does a liberal democracy do?",
+  "lecture": "H2_poli_electoral_systems.txt",
+  "kind": "mc",
+  "scope": "CORE",
+  "ideal": "A liberal democracy combines elections with strong protection of individual rights and checks on power.",
+  "points": [],
+  "options": [
+   "Tries to keep local representation while achieving proportionality",
+   "Produces stable governments and a clear link between an MP and a local district",
+   "Combines elections with strong protection of individual rights and checks on power",
+   "Produces seat shares that do not match vote shares"
+  ]
+ },
+ "Which concept is described here: “that leaders are bound by the same laws as citizens”? |  | Effects of PR / Rule of law / Shape party systems / Single-party": {
+  "pass": true,
+  "reason": "reviewed: answerable and on-topic",
+  "q": "Which concept is described here: “that leaders are bound by the same laws as citizens”?",
+  "lecture": "H2_poli_electoral_systems.txt",
+  "kind": "mc",
+  "scope": "THEME",
+  "ideal": "The rule of law means that leaders are bound by the same laws as citizens. Democracy requires free elections plus rights, rule of law and accountability.",
+  "points": [],
+  "options": [
+   "Single-party",
+   "Effects of PR",
+   "Shape party systems",
+   "Rule of law"
+  ]
+ },
+ "What does PR do? | closely reflect / people voted / legislatures": {
+  "pass": true,
+  "reason": "reviewed: answerable and on-topic",
+  "q": "What does PR do?",
+  "lecture": "H2_poli_electoral_systems.txt",
+  "kind": "describe",
+  "scope": "CORE",
+  "ideal": "PR produces legislatures that closely reflect how people voted.",
+  "points": [
+   "closely reflect",
+   "people voted",
+   "legislatures"
+  ]
+ },
+ "Explain what the rule of law is and why it matters. | bound / leaders / citizens": {
+  "pass": true,
+  "reason": "reviewed: answerable and on-topic",
+  "q": "Explain what the rule of law is and why it matters.",
+  "lecture": "H2_poli_electoral_systems.txt",
+  "kind": "explain",
+  "scope": "THEME",
+  "ideal": "The rule of law means that leaders are bound by the same laws as citizens. Democracy requires free elections plus rights, rule of law and accountability.",
+  "points": [
+   "bound",
+   "leaders",
+   "citizens"
+  ]
+ },
+ "How is an electoral system related to FPTP? | pr lowers barriers / fptp rewards big / turns votes / rules": {
+  "pass": true,
+  "reason": "reviewed: answerable and on-topic",
+  "q": "How is an electoral system related to FPTP?",
+  "lecture": "H2_poli_electoral_systems.txt",
+  "kind": "relate",
+  "scope": "THEME",
+  "ideal": "Electoral rules create incentives: FPTP rewards big parties, while PR lowers barriers for new parties. An electoral system is the set of rules that turns votes into seats. FPTP favours large parties and majority governments; PR gives proportional results and coalitions.",
+  "points": [
+   "pr lowers barriers",
+   "fptp rewards big",
+   "turns votes",
+   "rules"
+  ]
+ },
+ "Explain why changing the electoral system is difficult. | current rules decide / reform / parties": {
+  "pass": true,
+  "reason": "reviewed: answerable and on-topic",
+  "q": "Explain why changing the electoral system is difficult.",
+  "lecture": "H2_poli_electoral_systems.txt",
+  "kind": "why",
+  "scope": "CORE",
+  "ideal": "Changing the electoral system is difficult because the parties that won under the current rules decide on reform.",
+  "points": [
+   "current rules decide",
+   "reform",
+   "parties"
+  ]
+ },
+ "Explain governments and how they connect to a democracy. | rule of law means / bound / coalitions of several parties / democracy requires free / elections plus rights": {
+  "pass": false,
+  "reason": "weak link",
+  "q": "Explain governments and how they connect to a democracy.",
+  "lecture": "H2_poli_electoral_systems.txt",
+  "kind": "theme",
+  "scope": "THEME",
+  "ideal": "The rule of law means that leaders are bound by the same laws as citizens. Governments are usually coalitions of several parties. Democracy requires free elections plus rights, rule of law and accountability.",
+  "points": [
+   "rule of law means",
+   "bound",
+   "coalitions of several parties",
+   "democracy requires free",
+   "elections plus rights"
+  ]
+ },
+ "Explain why turnout tends to be higher under PR, partly. | fewer votes / wasted": {
+  "pass": false,
+  "reason": "broken why question",
+  "q": "Explain why turnout tends to be higher under PR, partly.",
+  "lecture": "H2_poli_electoral_systems.txt",
+  "kind": "why",
+  "scope": "CORE",
+  "ideal": "Turnout tends to be higher under PR, partly because fewer votes are wasted.",
+  "points": [
+   "fewer votes",
+   "wasted"
+  ]
+ },
+ "Explain a democracy and how it connects to governments. | system of government / political power rests / rule of law means / bound / democracy requires free": {
+  "pass": false,
+  "reason": "weak link",
+  "q": "Explain a democracy and how it connects to governments.",
+  "lecture": "H2_poli_electoral_systems.txt",
+  "kind": "theme",
+  "scope": "THEME",
+  "ideal": "Democracy is a system of government in which political power rests with the people. The rule of law means that leaders are bound by the same laws as citizens. Democracy requires free elections plus rights, rule of law and accountability.",
+  "points": [
+   "system of government",
+   "political power rests",
+   "rule of law means",
+   "bound",
+   "democracy requires free"
+  ]
+ },
+ "Explain an electoral system and how it connects to governments. | turns votes / rules / electoral systems shape / legislature reflects voters / difficult": {
+  "pass": true,
+  "reason": "reviewed: answerable and on-topic",
+  "q": "Explain an electoral system and how it connects to governments.",
+  "lecture": "H2_poli_electoral_systems.txt",
+  "kind": "theme",
+  "scope": "THEME",
+  "ideal": "An electoral system is the set of rules that turns votes into seats. Electoral systems shape the number of parties, the type of government and how well the legislature reflects voters. Changing the electoral system is difficult because the parties that won under the current rules decide on reform.",
+  "points": [
+   "turns votes",
+   "rules",
+   "electoral systems shape",
+   "legislature reflects voters",
+   "difficult"
+  ]
+ },
+ "What does an electoral democracy do, and why does it matter? | restrict rights / competitive elections": {
+  "pass": true,
+  "reason": "reviewed: answerable and on-topic",
+  "q": "What does an electoral democracy do, and why does it matter?",
+  "lecture": "H2_poli_electoral_systems.txt",
+  "kind": "effect",
+  "scope": "CORE",
+  "ideal": "An electoral democracy holds competitive elections but may restrict rights.",
+  "points": [
+   "restrict rights",
+   "competitive elections"
+  ]
+ },
+ "How is a democracy related to governments? | system of government / political power rests / fair elections / sufficient": {
+  "pass": false,
+  "reason": "weak link",
+  "q": "How is a democracy related to governments?",
+  "lecture": "H2_poli_electoral_systems.txt",
+  "kind": "relate",
+  "scope": "THEME",
+  "ideal": "Democracy is a system of government in which political power rests with the people. Free and fair elections are necessary but not sufficient for democracy. Governments are usually coalitions of several parties.",
+  "points": [
+   "system of government",
+   "political power rests",
+   "fair elections",
+   "sufficient"
+  ]
+ },
+ "Which concept is described here: “pros and cons”? |  | FPTP / Governments / Mixed systems / Proportional representation": {
+  "pass": false,
+  "reason": "slide label as description (pros and cons)",
+  "q": "Which concept is described here: “pros and cons”?",
+  "lecture": "H2_poli_electoral_systems.txt",
+  "kind": "mc",
+  "scope": "THEME",
+  "ideal": "FPTP: pros and cons. FPTP tends to produce two large parties, a pattern known as Duverger's law.",
+  "points": [],
+  "options": [
+   "Mixed systems",
+   "Governments",
+   "Proportional representation",
+   "FPTP"
+  ]
+ },
+ "Which concept is described here: “that leaders are bound by the same laws as citizens”? |  | Effects of FPTP / Electoral reform debates / Mixed systems / Rule of law": {
+  "pass": true,
+  "reason": "reviewed: answerable and on-topic",
+  "q": "Which concept is described here: “that leaders are bound by the same laws as citizens”?",
+  "lecture": "H2_poli_electoral_systems.txt",
+  "kind": "mc",
+  "scope": "THEME",
+  "ideal": "The rule of law means that leaders are bound by the same laws as citizens. Democracy requires free elections plus rights, rule of law and accountability.",
+  "points": [],
+  "options": [
+   "Rule of law",
+   "Effects of FPTP",
+   "Mixed systems",
+   "Electoral reform debates"
+  ]
+ },
+ "What does an electoral democracy do? |  | Holds competitive elections but may restrict rights / Produces legislatures that closely reflect how people voted / Produces seat shares that do not match vote shares / Tries to keep local representation while achieving proportionality": {
+  "pass": true,
+  "reason": "reviewed: answerable and on-topic",
+  "q": "What does an electoral democracy do?",
+  "lecture": "H2_poli_electoral_systems.txt",
+  "kind": "mc",
+  "scope": "CORE",
+  "ideal": "An electoral democracy holds competitive elections but may restrict rights.",
+  "points": [],
+  "options": [
+   "Holds competitive elections but may restrict rights",
+   "Produces seat shares that do not match vote shares",
+   "Produces legislatures that closely reflect how people voted",
+   "Tries to keep local representation while achieving proportionality"
+  ]
+ },
+ "Explain what FPTP is and why it matters. | pros / cons / pattern known": {
+  "pass": false,
+  "reason": "slide label in model answer",
+  "q": "Explain what FPTP is and why it matters.",
+  "lecture": "H2_poli_electoral_systems.txt",
+  "kind": "explain",
+  "scope": "THEME",
+  "ideal": "FPTP: pros and cons. FPTP tends to produce two large parties, a pattern known as Duverger's law.",
+  "points": [
+   "pros",
+   "cons",
+   "pattern known"
+  ]
+ },
+ "Explain what the rule of law is and why it matters. | bound / leaders / citizens / elections plus rights": {
+  "pass": true,
+  "reason": "reviewed: answerable and on-topic",
+  "q": "Explain what the rule of law is and why it matters.",
+  "lecture": "H2_poli_electoral_systems.txt",
+  "kind": "explain",
+  "scope": "THEME",
+  "ideal": "The rule of law means that leaders are bound by the same laws as citizens. Democracy requires free elections plus rights, rule of law and accountability.",
+  "points": [
+   "bound",
+   "leaders",
+   "citizens",
+   "elections plus rights"
+  ]
+ },
+ "Explain a democracy in depth: what it is, why it matters, and how it relates to governments. | system of government / political power rests / rule of law means / bound / electoral democracy": {
+  "pass": true,
+  "reason": "reviewed: answerable and on-topic",
+  "q": "Explain a democracy in depth: what it is, why it matters, and how it relates to governments.",
+  "lecture": "H2_poli_electoral_systems.txt",
+  "kind": "theme",
+  "scope": "THEME",
+  "ideal": "Democracy is a system of government in which political power rests with the people. The rule of law means that leaders are bound by the same laws as citizens. An electoral democracy holds competitive elections but may restrict rights. Democracy requires free elections plus rights, rule of law and accountability.",
+  "points": [
+   "system of government",
+   "political power rests",
+   "rule of law means",
+   "bound",
+   "electoral democracy"
+  ]
+ },
+ "Explain an electoral system in depth: what it is, why it matters, and how it relates to governments. | turns votes / rules / electoral systems shape / legislature reflects voters / pr lowers barriers": {
+  "pass": true,
+  "reason": "reviewed: answerable and on-topic",
+  "q": "Explain an electoral system in depth: what it is, why it matters, and how it relates to governments.",
+  "lecture": "H2_poli_electoral_systems.txt",
+  "kind": "theme",
+  "scope": "THEME",
+  "ideal": "An electoral system is the set of rules that turns votes into seats. Electoral systems shape the number of parties, the type of government and how well the legislature reflects voters. Electoral rules create incentives: FPTP rewards big parties, while PR lowers barriers for new parties. Changing the electoral system is difficult because the parties that won under the current rules decide on reform.",
+  "points": [
+   "turns votes",
+   "rules",
+   "electoral systems shape",
+   "legislature reflects voters",
+   "pr lowers barriers"
+  ]
+ },
+ "What does MMP do? |  | Holds competitive elections but may restrict rights / Produces seat shares that do not match vote shares / Produces stable governments and a clear link between an MP and a local district / Tries to keep local representation while achieving proportionality": {
+  "pass": true,
+  "reason": "reviewed: answerable and on-topic",
+  "q": "What does MMP do?",
+  "lecture": "H2_poli_electoral_systems.txt",
+  "kind": "mc",
+  "scope": "CORE",
+  "ideal": "MMP tries to keep local representation while achieving proportionality.",
+  "points": [],
+  "options": [
+   "Produces seat shares that do not match vote shares",
+   "Produces stable governments and a clear link between an MP and a local district",
+   "Tries to keep local representation while achieving proportionality",
+   "Holds competitive elections but may restrict rights"
+  ]
+ },
+ "What does an electoral democracy do? |  | Holds competitive elections but may restrict rights / Produces legislatures that closely reflect how people voted / Produces stable governments and a clear link between an MP and a local district / Tries to keep local representation while achieving proportionality": {
+  "pass": true,
+  "reason": "reviewed: answerable and on-topic",
+  "q": "What does an electoral democracy do?",
+  "lecture": "H2_poli_electoral_systems.txt",
+  "kind": "mc",
+  "scope": "CORE",
+  "ideal": "An electoral democracy holds competitive elections but may restrict rights.",
+  "points": [],
+  "options": [
+   "Produces stable governments and a clear link between an MP and a local district",
+   "Holds competitive elections but may restrict rights",
+   "Tries to keep local representation while achieving proportionality",
+   "Produces legislatures that closely reflect how people voted"
+  ]
+ },
+ "Which concept is described here: “that leaders are bound by the same laws as citizens”? |  | Proportional representation / Rule of law / Shape party systems / Single-party": {
+  "pass": true,
+  "reason": "reviewed: answerable and on-topic",
+  "q": "Which concept is described here: “that leaders are bound by the same laws as citizens”?",
+  "lecture": "H2_poli_electoral_systems.txt",
+  "kind": "mc",
+  "scope": "THEME",
+  "ideal": "The rule of law means that leaders are bound by the same laws as citizens. Democracy requires free elections plus rights, rule of law and accountability.",
+  "points": [],
+  "options": [
+   "Single-party",
+   "Shape party systems",
+   "Rule of law",
+   "Proportional representation"
+  ]
+ },
+ "Which concept is described here: “pros and cons”? |  | Democracy / FPTP / Local district / Proportional representation": {
+  "pass": false,
+  "reason": "slide label as description",
+  "q": "Which concept is described here: “pros and cons”?",
+  "lecture": "H2_poli_electoral_systems.txt",
+  "kind": "mc",
+  "scope": "THEME",
+  "ideal": "FPTP: pros and cons. FPTP tends to produce two large parties, a pattern known as Duverger's law.",
+  "points": [],
+  "options": [
+   "Proportional representation",
+   "Local district",
+   "Democracy",
+   "FPTP"
+  ]
+ },
+ "How is heats related to a system? | internal energy / molecules / temperature difference": {
+  "pass": false,
+  "reason": "grammar (heats)",
+  "q": "How is heats related to a system?",
+  "lecture": "H3_eng_thermodynamics.txt",
+  "kind": "relate",
+  "scope": "THEME",
+  "ideal": "Internal energy (U) is a property: the energy stored in the molecules of the system. Heat (Q) is energy transferred because of a temperature difference. A system is the part of the universe we study; everything else is the surroundings.",
+  "points": [
+   "internal energy",
+   "molecules",
+   "temperature difference"
+  ]
+ },
+ "In your own words, what is heat and work? | transit / properties": {
+  "pass": true,
+  "reason": "reviewed: answerable and on-topic",
+  "q": "In your own words, what is heat and work?",
+  "lecture": "H3_eng_thermodynamics.txt",
+  "kind": "explain",
+  "scope": "CORE",
+  "ideal": "Heat and work are not properties of a system; they are energy in transit.",
+  "points": [
+   "transit",
+   "properties"
+  ]
+ },
+ "Explain the main idea of the first law. | heat added / system / first law open / heat exchangers": {
+  "pass": false,
+  "reason": "garbled sentence in model answer",
+  "q": "Explain the main idea of the first law.",
+  "lecture": "H3_eng_thermodynamics.txt",
+  "kind": "theme",
+  "scope": "THEME",
+  "ideal": "Heat added raises internal energy unless the system does work. First law – open systems are used to analyze turbines, compressors, pumps, heat exchangers. The first law says energy is conserved but does not say which direction a process goes.",
+  "points": [
+   "heat added",
+   "system",
+   "first law open",
+   "heat exchangers"
+  ]
+ },
+ "In your own words, what is kelvin? | planck statement / cold reservoir": {
+  "pass": false,
+  "reason": "broken term from en dash (kelvin)",
+  "q": "In your own words, what is kelvin?",
+  "lecture": "H3_eng_thermodynamics.txt",
+  "kind": "explain",
+  "scope": "DETAIL",
+  "ideal": "Kelvin: Planck statement: no heat engine can convert all the heat it absorbs into work; some must be rejected to a cold reservoir.",
+  "points": [
+   "planck statement",
+   "cold reservoir"
+  ]
+ },
+ "What are heats, and why are they important? | temperature difference / energy transferred / system / transit": {
+  "pass": false,
+  "reason": "grammar (heats)",
+  "q": "What are heats, and why are they important?",
+  "lecture": "H3_eng_thermodynamics.txt",
+  "kind": "theme",
+  "scope": "THEME",
+  "ideal": "Heat (Q) is energy transferred because of a temperature difference. Heat and work are not properties of a system; they are energy in transit. A heat engine takes heat from a hot reservoir, converts part of it to work and rejects the rest to a cold reservoir.",
+  "points": [
+   "temperature difference",
+   "energy transferred",
+   "system",
+   "transit"
+  ]
+ },
+ "What is work, and why is it important? | temperature difference / energy transferred / force acting / unrestrained expansion": {
+  "pass": true,
+  "reason": "reviewed: answerable and on-topic",
+  "q": "What is work, and why is it important?",
+  "lecture": "H3_eng_thermodynamics.txt",
+  "kind": "theme",
+  "scope": "THEME",
+  "ideal": "Heat (Q) is energy transferred because of a temperature difference. Work (W) is energy transferred by a force acting through a distance, e.g. a piston or shaft. Real processes are irreversible because of friction, unrestrained expansion, heat transfer across a finite temperature difference and mixing.",
+  "points": [
+   "temperature difference",
+   "energy transferred",
+   "force acting",
+   "unrestrained expansion"
+  ]
+ },
+ "What is a entropy, and why is it important? | dispersal of energy / molecular disorder / measure of lost work / entropy generation": {
+  "pass": false,
+  "reason": "wrong article (a entropy)",
+  "q": "What is a entropy, and why is it important?",
+  "lecture": "H3_eng_thermodynamics.txt",
+  "kind": "theme",
+  "scope": "THEME",
+  "ideal": "Entropy (S) is a property that measures the dispersal of energy, or molecular disorder. Entropy generation is a measure of lost work potential.",
+  "points": [
+   "dispersal of energy",
+   "molecular disorder",
+   "measure of lost work",
+   "entropy generation"
+  ]
+ },
+ "In your own words, what is the Carnot cycle? | reversible processes / idealized cycle": {
+  "pass": true,
+  "reason": "reviewed: answerable and on-topic",
+  "q": "In your own words, what is the Carnot cycle?",
+  "lecture": "H3_eng_thermodynamics.txt",
+  "kind": "explain",
+  "scope": "CORE",
+  "ideal": "The Carnot cycle is an idealized cycle made only of reversible processes.",
+  "points": [
+   "reversible processes",
+   "idealized cycle"
+  ]
+ },
+ "What is a system, and why is it important? | universe / surroundings / transit / properties": {
+  "pass": false,
+  "reason": "garbled sentence in model answer",
+  "q": "What is a system, and why is it important?",
+  "lecture": "H3_eng_thermodynamics.txt",
+  "kind": "theme",
+  "scope": "THEME",
+  "ideal": "A system is the part of the universe we study; everything else is the surroundings. Heat and work are not properties of a system; they are energy in transit. First law – open systems are used to analyze turbines, compressors, pumps, heat exchangers.",
+  "points": [
+   "universe",
+   "surroundings",
+   "transit",
+   "properties"
+  ]
+ },
+ "How is heats related to work? | hot reservoir / cold reservoir / temperature difference": {
+  "pass": false,
+  "reason": "grammar (heats)",
+  "q": "How is heats related to work?",
+  "lecture": "H3_eng_thermodynamics.txt",
+  "kind": "relate",
+  "scope": "THEME",
+  "ideal": "A heat engine takes heat from a hot reservoir, converts part of it to work and rejects the rest to a cold reservoir. Heat (Q) is energy transferred because of a temperature difference. Work (W) is energy transferred by a force acting through a distance, e.g. a piston or shaft.",
+  "points": [
+   "hot reservoir",
+   "cold reservoir",
+   "temperature difference"
+  ]
+ },
+ "Which concept is described here: “not properties of a system; they are energy in transit”? |  | Carnot cycle / Carnot implications / Clausius statement / Heat and work": {
+  "pass": true,
+  "reason": "reviewed: answerable and on-topic",
+  "q": "Which concept is described here: “not properties of a system; they are energy in transit”?",
+  "lecture": "H3_eng_thermodynamics.txt",
+  "kind": "mc",
+  "scope": "CORE",
+  "ideal": "Heat and work are not properties of a system; they are energy in transit.",
+  "points": [],
+  "options": [
+   "Clausius statement",
+   "Carnot implications",
+   "Carnot cycle",
+   "Heat and work"
+  ]
+ },
+ "Which concept is described here: “Planck statement: no heat engine can convert all the heat it absorbs into work; some must be rejected to a cold reservoir”? |  | Entropy / Entropy generation / Internal energy / Kelvin": {
+  "pass": false,
+  "reason": "broken term from en dash",
+  "q": "Which concept is described here: “Planck statement: no heat engine can convert all the heat it absorbs into work; some must be rejected to a cold reservoir”?",
+  "lecture": "H3_eng_thermodynamics.txt",
+  "kind": "mc",
+  "scope": "DETAIL",
+  "ideal": "Kelvin: Planck statement: no heat engine can convert all the heat it absorbs into work; some must be rejected to a cold reservoir.",
+  "points": [],
+  "options": [
+   "Internal energy",
+   "Kelvin",
+   "Entropy generation",
+   "Entropy"
+  ]
+ },
+ "Which statement best describes the first law? |  | It flows from hot to cold by itself, never the reverse / It is an idealized cycle made only of reversible processes / It is the part of the universe we study / It says energy is conserved but does not say which direction a process goes": {
+  "pass": true,
+  "reason": "reviewed: answerable and on-topic",
+  "q": "Which statement best describes the first law?",
+  "lecture": "H3_eng_thermodynamics.txt",
+  "kind": "mc",
+  "scope": "THEME",
+  "ideal": "Heat added raises internal energy unless the system does work. First law – open systems are used to analyze turbines, compressors, pumps, heat exchangers. The first law says energy is conserved but does not say which direction a process goes.",
+  "points": [],
+  "options": [
+   "It says energy is conserved but does not say which direction a process goes",
+   "It is the part of the universe we study",
+   "It is an idealized cycle made only of reversible processes",
+   "It flows from hot to cold by itself, never the reverse"
+  ]
+ },
+ "Which concept is described here: “an idealized cycle made only of reversible processes”? |  | Carnot cycle / Heat / Internal energy / Third law": {
+  "pass": true,
+  "reason": "reviewed: answerable and on-topic",
+  "q": "Which concept is described here: “an idealized cycle made only of reversible processes”?",
+  "lecture": "H3_eng_thermodynamics.txt",
+  "kind": "mc",
+  "scope": "CORE",
+  "ideal": "The Carnot cycle is an idealized cycle made only of reversible processes.",
+  "points": [],
+  "options": [
+   "Carnot cycle",
+   "Third law",
+   "Internal energy",
+   "Heat"
+  ]
+ },
+ "Which statement best describes a system? |  | It flows from hot to cold by itself, never the reverse / It is an idealized cycle made only of reversible processes / It is the part of the universe we study / It says energy is conserved but does not say which direction a process goes": {
+  "pass": true,
+  "reason": "reviewed: answerable and on-topic",
+  "q": "Which statement best describes a system?",
+  "lecture": "H3_eng_thermodynamics.txt",
+  "kind": "mc",
+  "scope": "THEME",
+  "ideal": "A system is the part of the universe we study; everything else is the surroundings. Heat and work are not properties of a system; they are energy in transit. First law – open systems are used to analyze turbines, compressors, pumps, heat exchangers.",
+  "points": [],
+  "options": [
+   "It flows from hot to cold by itself, never the reverse",
+   "It says energy is conserved but does not say which direction a process goes",
+   "It is the part of the universe we study",
+   "It is an idealized cycle made only of reversible processes"
+  ]
+ },
+ "Which statement best describes heats? |  | It flows from hot to cold by itself, never the reverse / It is an idealized cycle made only of reversible processes / It is the part of the universe we study / It says energy is conserved but does not say which direction a process goes": {
+  "pass": false,
+  "reason": "grammar (heats)",
+  "q": "Which statement best describes heats?",
+  "lecture": "H3_eng_thermodynamics.txt",
+  "kind": "mc",
+  "scope": "THEME",
+  "ideal": "Heat (Q) is energy transferred because of a temperature difference. Heat and work are not properties of a system; they are energy in transit. A heat engine takes heat from a hot reservoir, converts part of it to work and rejects the rest to a cold reservoir.",
+  "points": [],
+  "options": [
+   "It is an idealized cycle made only of reversible processes",
+   "It is the part of the universe we study",
+   "It flows from hot to cold by itself, never the reverse",
+   "It says energy is conserved but does not say which direction a process goes"
+  ]
+ },
+ "Explain what a system is and why it matters. | universe / study / surroundings": {
+  "pass": true,
+  "reason": "reviewed: answerable and on-topic",
+  "q": "Explain what a system is and why it matters.",
+  "lecture": "H3_eng_thermodynamics.txt",
+  "kind": "explain",
+  "scope": "CORE",
+  "ideal": "A system is the part of the universe we study; everything else is the surroundings. Closed system: no mass crosses the boundary, energy can.",
+  "points": [
+   "universe",
+   "study",
+   "surroundings"
+  ]
+ },
+ "What happens if a and B are each in thermal equilibrium with C? | basis / thermometers": {
+  "pass": false,
+  "reason": "broken what-if",
+  "q": "What happens if a and B are each in thermal equilibrium with C?",
+  "lecture": "H3_eng_thermodynamics.txt",
+  "kind": "whatif",
+  "scope": "DETAIL",
+  "ideal": "If a and B are each in thermal equilibrium with C, A and B are in thermal equilibrium with each other becomes basis for thermometers.",
+  "points": [
+   "basis",
+   "thermometers"
+  ]
+ },
+ "Explain what the Carnot cycle is and why it matters. | reversible processes / idealized cycle": {
+  "pass": true,
+  "reason": "reviewed: answerable and on-topic",
+  "q": "Explain what the Carnot cycle is and why it matters.",
+  "lecture": "H3_eng_thermodynamics.txt",
+  "kind": "explain",
+  "scope": "CORE",
+  "ideal": "The Carnot cycle is an idealized cycle made only of reversible processes.",
+  "points": [
+   "reversible processes",
+   "idealized cycle"
+  ]
+ },
+ "Explain what the first law is and why it matters. | analyze turbines / heat exchangers / open systems": {
+  "pass": false,
+  "reason": "garbled model answer",
+  "q": "Explain what the first law is and why it matters.",
+  "lecture": "H3_eng_thermodynamics.txt",
+  "kind": "explain",
+  "scope": "THEME",
+  "ideal": "The first law: open systems are used to analyze turbines, compressors, pumps, heat exchangers. The first law says energy is conserved but does not say which direction a process goes.",
+  "points": [
+   "analyze turbines",
+   "heat exchangers",
+   "open systems"
+  ]
+ },
+ "Explain a system and how it connects to heats. | universe / surroundings / transit / properties / first law open": {
+  "pass": false,
+  "reason": "grammar (heats)",
+  "q": "Explain a system and how it connects to heats.",
+  "lecture": "H3_eng_thermodynamics.txt",
+  "kind": "theme",
+  "scope": "THEME",
+  "ideal": "A system is the part of the universe we study; everything else is the surroundings. Heat and work are not properties of a system; they are energy in transit. First law – open systems are used to analyze turbines, compressors, pumps, heat exchangers.",
+  "points": [
+   "universe",
+   "surroundings",
+   "transit",
+   "properties",
+   "first law open"
+  ]
+ },
+ "Explain the first law and how it connects to heats. | heat added / system / first law open / heat exchangers / conserved": {
+  "pass": false,
+  "reason": "garbled model answer",
+  "q": "Explain the first law and how it connects to heats.",
+  "lecture": "H3_eng_thermodynamics.txt",
+  "kind": "theme",
+  "scope": "THEME",
+  "ideal": "Heat added raises internal energy unless the system does work. First law – open systems are used to analyze turbines, compressors, pumps, heat exchangers. The first law says energy is conserved but does not say which direction a process goes.",
+  "points": [
+   "heat added",
+   "system",
+   "first law open",
+   "heat exchangers",
+   "conserved"
+  ]
+ },
+ "Explain heats and how they connect to work. | temperature difference / energy transferred / system / transit / hot reservoir": {
+  "pass": false,
+  "reason": "grammar (heats)",
+  "q": "Explain heats and how they connect to work.",
+  "lecture": "H3_eng_thermodynamics.txt",
+  "kind": "theme",
+  "scope": "THEME",
+  "ideal": "Heat (Q) is energy transferred because of a temperature difference. Heat and work are not properties of a system; they are energy in transit. A heat engine takes heat from a hot reservoir, converts part of it to work and rejects the rest to a cold reservoir.",
+  "points": [
+   "temperature difference",
+   "energy transferred",
+   "system",
+   "transit",
+   "hot reservoir"
+  ]
+ },
+ "Explain a entropy and how it connects to work. | dispersal of energy / molecular disorder / measure of lost work / entropy generation": {
+  "pass": false,
+  "reason": "wrong article",
+  "q": "Explain a entropy and how it connects to work.",
+  "lecture": "H3_eng_thermodynamics.txt",
+  "kind": "theme",
+  "scope": "THEME",
+  "ideal": "Entropy (S) is a property that measures the dispersal of energy, or molecular disorder. Entropy generation is a measure of lost work potential.",
+  "points": [
+   "dispersal of energy",
+   "molecular disorder",
+   "measure of lost work",
+   "entropy generation"
+  ]
+ },
+ "How is heats related to work? | hot reservoir / cold reservoir / temperature difference / energy transferred": {
+  "pass": false,
+  "reason": "grammar (heats)",
+  "q": "How is heats related to work?",
+  "lecture": "H3_eng_thermodynamics.txt",
+  "kind": "relate",
+  "scope": "THEME",
+  "ideal": "A heat engine takes heat from a hot reservoir, converts part of it to work and rejects the rest to a cold reservoir. Heat (Q) is energy transferred because of a temperature difference. Work (W) is energy transferred by a force acting through a distance, e.g. a piston or shaft.",
+  "points": [
+   "hot reservoir",
+   "cold reservoir",
+   "temperature difference",
+   "energy transferred"
+  ]
+ },
+ "What does carnot efficiency do, and why does it matter? | upper limit / heat engine": {
+  "pass": false,
+  "reason": "proper noun lowercased",
+  "q": "What does carnot efficiency do, and why does it matter?",
+  "lecture": "H3_eng_thermodynamics.txt",
+  "kind": "effect",
+  "scope": "CORE",
+  "ideal": "Carnot efficiency sets the upper limit for any heat engine.",
+  "points": [
+   "upper limit",
+   "heat engine"
+  ]
+ },
+ "Which concept is described here: “the part of the universe we study; everything else is the surroundings”? |  | Entropy generation / Heat / System / Work": {
+  "pass": true,
+  "reason": "reviewed: answerable and on-topic",
+  "q": "Which concept is described here: “the part of the universe we study; everything else is the surroundings”?",
+  "lecture": "H3_eng_thermodynamics.txt",
+  "kind": "mc",
+  "scope": "CORE",
+  "ideal": "A system is the part of the universe we study; everything else is the surroundings. Closed system: no mass crosses the boundary, energy can.",
+  "points": [],
+  "options": [
+   "System",
+   "Work",
+   "Entropy generation",
+   "Heat"
+  ]
+ },
+ "What happens if a and B are each in thermal equilibrium with C? |  | A and B are in thermal equilibrium with each other becomes basis for thermometers / Produces work without an energy input (perpetual motion machine of the first kind) / Takes heat from a hot reservoir, converts part of it to work and rejects the rest to a cold reservoir / Uses work to move heat from a cold space to a warm one": {
+  "pass": false,
+  "reason": "broken what-if",
+  "q": "What happens if a and B are each in thermal equilibrium with C?",
+  "lecture": "H3_eng_thermodynamics.txt",
+  "kind": "mc",
+  "scope": "TRIVIA",
+  "ideal": "If a and B are each in thermal equilibrium with C, A and B are in thermal equilibrium with each other becomes basis for thermometers.",
+  "points": [],
+  "options": [
+   "Takes heat from a hot reservoir, converts part of it to work and rejects the rest to a cold reservoir",
+   "Produces work without an energy input (perpetual motion machine of the first kind)",
+   "Uses work to move heat from a cold space to a warm one",
+   "A and B are in thermal equilibrium with each other becomes basis for thermometers"
+  ]
+ },
+ "Which concept is described here: “an idealized cycle made only of reversible processes”? |  | Carnot cycle / Carnot implications / Heat / System": {
+  "pass": true,
+  "reason": "reviewed: answerable and on-topic",
+  "q": "Which concept is described here: “an idealized cycle made only of reversible processes”?",
+  "lecture": "H3_eng_thermodynamics.txt",
+  "kind": "mc",
+  "scope": "CORE",
+  "ideal": "The Carnot cycle is an idealized cycle made only of reversible processes.",
+  "points": [],
+  "options": [
+   "Carnot cycle",
+   "Carnot implications",
+   "System",
+   "Heat"
+  ]
+ },
+ "Which concept is described here: “open systems are used to analyze turbines, compressors, pumps, heat exchangers”? |  | Entropy generation / First law / Systems and surroundings / Work": {
+  "pass": false,
+  "reason": "garbled description",
+  "q": "Which concept is described here: “open systems are used to analyze turbines, compressors, pumps, heat exchangers”?",
+  "lecture": "H3_eng_thermodynamics.txt",
+  "kind": "mc",
+  "scope": "THEME",
+  "ideal": "The first law: open systems are used to analyze turbines, compressors, pumps, heat exchangers. The first law says energy is conserved but does not say which direction a process goes.",
+  "points": [],
+  "options": [
+   "Entropy generation",
+   "First law",
+   "Work",
+   "Systems and surroundings"
+  ]
+ },
+ "Which statement about a system is correct? |  | It flows from hot to cold by itself, never the reverse / It is an idealized cycle made only of reversible processes / It is the part of the universe we study / It says energy is conserved but does not say which direction a process goes": {
+  "pass": true,
+  "reason": "reviewed: answerable and on-topic",
+  "q": "Which statement about a system is correct?",
+  "lecture": "H3_eng_thermodynamics.txt",
+  "kind": "mc",
+  "scope": "THEME",
+  "ideal": "A system is the part of the universe we study; everything else is the surroundings. Heat and work are not properties of a system; they are energy in transit. First law – open systems are used to analyze turbines, compressors, pumps, heat exchangers.",
+  "points": [],
+  "options": [
+   "It is an idealized cycle made only of reversible processes",
+   "It flows from hot to cold by itself, never the reverse",
+   "It is the part of the universe we study",
+   "It says energy is conserved but does not say which direction a process goes"
+  ]
+ },
+ "Which statement about the first law is correct? |  | It flows from hot to cold by itself, never the reverse / It is an idealized cycle made only of reversible processes / It is the part of the universe we study / It says energy is conserved but does not say which direction a process goes": {
+  "pass": true,
+  "reason": "reviewed: answerable and on-topic",
+  "q": "Which statement about the first law is correct?",
+  "lecture": "H3_eng_thermodynamics.txt",
+  "kind": "mc",
+  "scope": "THEME",
+  "ideal": "Heat added raises internal energy unless the system does work. First law – open systems are used to analyze turbines, compressors, pumps, heat exchangers. The first law says energy is conserved but does not say which direction a process goes.",
+  "points": [],
+  "options": [
+   "It is the part of the universe we study",
+   "It is an idealized cycle made only of reversible processes",
+   "It flows from hot to cold by itself, never the reverse",
+   "It says energy is conserved but does not say which direction a process goes"
+  ]
+ },
+ "Which statement about heats is correct? |  | It flows from hot to cold by itself, never the reverse / It is an idealized cycle made only of reversible processes / It is the part of the universe we study / It says energy is conserved but does not say which direction a process goes": {
+  "pass": false,
+  "reason": "grammar (heats)",
+  "q": "Which statement about heats is correct?",
+  "lecture": "H3_eng_thermodynamics.txt",
+  "kind": "mc",
+  "scope": "THEME",
+  "ideal": "Heat (Q) is energy transferred because of a temperature difference. Heat and work are not properties of a system; they are energy in transit. A heat engine takes heat from a hot reservoir, converts part of it to work and rejects the rest to a cold reservoir.",
+  "points": [],
+  "options": [
+   "It flows from hot to cold by itself, never the reverse",
+   "It says energy is conserved but does not say which direction a process goes",
+   "It is the part of the universe we study",
+   "It is an idealized cycle made only of reversible processes"
+  ]
+ },
+ "What does carnot efficiency do? |  | A and B are in thermal equilibrium with each other becomes basis for thermometers / Produces work without an energy input (perpetual motion machine of the first kind) / Sets the upper limit for any heat engine / Uses work to move heat from a cold space to a warm one": {
+  "pass": false,
+  "reason": "proper noun lowercased",
+  "q": "What does carnot efficiency do?",
+  "lecture": "H3_eng_thermodynamics.txt",
+  "kind": "mc",
+  "scope": "CORE",
+  "ideal": "Carnot efficiency sets the upper limit for any heat engine.",
+  "points": [],
+  "options": [
+   "A and B are in thermal equilibrium with each other becomes basis for thermometers",
+   "Uses work to move heat from a cold space to a warm one",
+   "Produces work without an energy input (perpetual motion machine of the first kind)",
+   "Sets the upper limit for any heat engine"
+  ]
+ },
+ "Explain what kelvin is and why it matters. | planck statement / cold reservoir / heat engine": {
+  "pass": false,
+  "reason": "broken term from en dash",
+  "q": "Explain what kelvin is and why it matters.",
+  "lecture": "H3_eng_thermodynamics.txt",
+  "kind": "explain",
+  "scope": "DETAIL",
+  "ideal": "Kelvin: Planck statement: no heat engine can convert all the heat it absorbs into work; some must be rejected to a cold reservoir.",
+  "points": [
+   "planck statement",
+   "cold reservoir",
+   "heat engine"
+  ]
+ },
+ "Explain how heat and temperature difference are connected. | temperature difference / energy transferred": {
+  "pass": true,
+  "reason": "reviewed: answerable and on-topic",
+  "q": "Explain how heat and temperature difference are connected.",
+  "lecture": "H3_eng_thermodynamics.txt",
+  "kind": "relate",
+  "scope": "CORE",
+  "ideal": "Heat (Q) is energy transferred because of a temperature difference.",
+  "points": [
+   "temperature difference",
+   "energy transferred"
+  ]
+ },
+ "Explain a system in depth: what it is, why it matters, and how it relates to heats. | universe / surroundings / transit / properties / first law open": {
+  "pass": false,
+  "reason": "grammar (heats)",
+  "q": "Explain a system in depth: what it is, why it matters, and how it relates to heats.",
+  "lecture": "H3_eng_thermodynamics.txt",
+  "kind": "theme",
+  "scope": "THEME",
+  "ideal": "A system is the part of the universe we study; everything else is the surroundings. Heat and work are not properties of a system; they are energy in transit. First law – open systems are used to analyze turbines, compressors, pumps, heat exchangers. A reversible process can be reversed with no change to system or surroundings.",
+  "points": [
+   "universe",
+   "surroundings",
+   "transit",
+   "properties",
+   "first law open"
+  ]
+ },
+ "Explain the first law in depth: what it is, why it matters, and how it relates to heats. | heat added / system / perpetual motion machine / energy input / first law open": {
+  "pass": false,
+  "reason": "grammar (heats)",
+  "q": "Explain the first law in depth: what it is, why it matters, and how it relates to heats.",
+  "lecture": "H3_eng_thermodynamics.txt",
+  "kind": "theme",
+  "scope": "THEME",
+  "ideal": "Heat added raises internal energy unless the system does work. You cannot build a machine that produces work without an energy input (perpetual motion machine of the first kind). First law – open systems are used to analyze turbines, compressors, pumps, heat exchangers. The first law says energy is conserved but does not say which direction a process goes.",
+  "points": [
+   "heat added",
+   "system",
+   "perpetual motion machine",
+   "energy input",
+   "first law open"
+  ]
+ },
+ "Explain heats in depth: what they are, why they matter, and how they relate to work. | temperature difference / energy transferred / system / transit / hot reservoir": {
+  "pass": false,
+  "reason": "grammar (heats)",
+  "q": "Explain heats in depth: what they are, why they matter, and how they relate to work.",
+  "lecture": "H3_eng_thermodynamics.txt",
+  "kind": "theme",
+  "scope": "THEME",
+  "ideal": "Heat (Q) is energy transferred because of a temperature difference. Heat and work are not properties of a system; they are energy in transit. A heat engine takes heat from a hot reservoir, converts part of it to work and rejects the rest to a cold reservoir. A heat pump uses the same cycle to heat a building.",
+  "points": [
+   "temperature difference",
+   "energy transferred",
+   "system",
+   "transit",
+   "hot reservoir"
+  ]
+ },
+ "Explain why real processes are irreversible. | finite temperature difference / unrestrained expansion / heat transfer": {
+  "pass": true,
+  "reason": "reviewed: answerable and on-topic",
+  "q": "Explain why real processes are irreversible.",
+  "lecture": "H3_eng_thermodynamics.txt",
+  "kind": "why",
+  "scope": "CORE",
+  "ideal": "Real processes are irreversible because of friction, unrestrained expansion, heat transfer across a finite temperature difference and mixing.",
+  "points": [
+   "finite temperature difference",
+   "unrestrained expansion",
+   "heat transfer"
+  ]
+ },
+ "Which concept is described here: “Planck statement: no heat engine can convert all the heat it absorbs into work; some must be rejected to a cold reservoir”? |  | Carnot cycle / Entropy generation / Heat engines / Kelvin": {
+  "pass": false,
+  "reason": "broken term from en dash",
+  "q": "Which concept is described here: “Planck statement: no heat engine can convert all the heat it absorbs into work; some must be rejected to a cold reservoir”?",
+  "lecture": "H3_eng_thermodynamics.txt",
+  "kind": "mc",
+  "scope": "DETAIL",
+  "ideal": "Kelvin: Planck statement: no heat engine can convert all the heat it absorbs into work; some must be rejected to a cold reservoir.",
+  "points": [],
+  "options": [
+   "Carnot cycle",
+   "Heat engines",
+   "Entropy generation",
+   "Kelvin"
+  ]
+ },
+ "What happens if a and B are each in thermal equilibrium with C? |  | A and B are in thermal equilibrium with each other becomes basis for thermometers / Flows from hot to cold by itself, never the reverse / Produces work without an energy input (perpetual motion machine of the first kind) / Takes heat from a hot reservoir, converts part of it to work and rejects the rest to a cold reservoir": {
+  "pass": false,
+  "reason": "broken what-if",
+  "q": "What happens if a and B are each in thermal equilibrium with C?",
+  "lecture": "H3_eng_thermodynamics.txt",
+  "kind": "mc",
+  "scope": "TRIVIA",
+  "ideal": "If a and B are each in thermal equilibrium with C, A and B are in thermal equilibrium with each other becomes basis for thermometers.",
+  "points": [],
+  "options": [
+   "Takes heat from a hot reservoir, converts part of it to work and rejects the rest to a cold reservoir",
+   "Flows from hot to cold by itself, never the reverse",
+   "A and B are in thermal equilibrium with each other becomes basis for thermometers",
+   "Produces work without an energy input (perpetual motion machine of the first kind)"
+  ]
+ },
+ "Which concept is described here: “an idealized cycle made only of reversible processes”? |  | Carnot cycle / Carnot implications / Heat / Kelvin": {
+  "pass": true,
+  "reason": "reviewed: answerable and on-topic",
+  "q": "Which concept is described here: “an idealized cycle made only of reversible processes”?",
+  "lecture": "H3_eng_thermodynamics.txt",
+  "kind": "mc",
+  "scope": "CORE",
+  "ideal": "The Carnot cycle is an idealized cycle made only of reversible processes.",
+  "points": [],
+  "options": [
+   "Carnot cycle",
+   "Carnot implications",
+   "Heat",
+   "Kelvin"
+  ]
+ },
+ "What does carnot efficiency do? |  | A and B are in thermal equilibrium with each other becomes basis for thermometers / Flows from hot to cold by itself, never the reverse / Sets the upper limit for any heat engine / Uses work to move heat from a cold space to a warm one": {
+  "pass": false,
+  "reason": "proper noun lowercased",
+  "q": "What does carnot efficiency do?",
+  "lecture": "H3_eng_thermodynamics.txt",
+  "kind": "mc",
+  "scope": "CORE",
+  "ideal": "Carnot efficiency sets the upper limit for any heat engine.",
+  "points": [],
+  "options": [
+   "A and B are in thermal equilibrium with each other becomes basis for thermometers",
+   "Uses work to move heat from a cold space to a warm one",
+   "Flows from hot to cold by itself, never the reverse",
+   "Sets the upper limit for any heat engine"
+  ]
+ },
+ "What do -Pharmacokinetics do? | distribution / excretion": {
+  "pass": false,
+  "reason": "bullet dash not removed (-Term)",
+  "q": "What do -Pharmacokinetics do?",
+  "lecture": "H4_pharm_pharmacokinetics.txt",
+  "kind": "effect",
+  "scope": "CORE",
+  "ideal": "-Pharmacokinetics describes absorption, distribution, metabolism and excretion.",
+  "points": [
+   "distribution",
+   "excretion"
+  ]
+ },
+ "What is -Half-life, and why is it important in pharmacokinetics? | plasma concentration / half-lives of regular dosing / steady state / half-life determines dosing": {
+  "pass": false,
+  "reason": "bullet dash not removed (-Term)",
+  "q": "What is -Half-life, and why is it important in pharmacokinetics?",
+  "lecture": "H4_pharm_pharmacokinetics.txt",
+  "kind": "theme",
+  "scope": "THEME",
+  "ideal": "-Half-life (t½) is the time for the plasma concentration of a drug to fall by half. -It also takes about 4–5 half-lives of regular dosing to reach steady state. -Half-life determines dosing frequency and time to steady state.",
+  "points": [
+   "plasma concentration",
+   "half-lives of regular dosing",
+   "steady state",
+   "half-life determines dosing"
+  ]
+ },
+ "Explain the main idea of excretion. | kidney function declines / disease / pharmacokinetics describes absorption / distribution": {
+  "pass": false,
+  "reason": "bullet dash not removed (-Term)",
+  "q": "Explain the main idea of excretion.",
+  "lecture": "H4_pharm_pharmacokinetics.txt",
+  "kind": "theme",
+  "scope": "THEME",
+  "ideal": "-Kidney function declines with age and disease, so drugs can accumulate. -Pharmacokinetics describes absorption, distribution, metabolism and excretion.",
+  "points": [
+   "kidney function declines",
+   "disease",
+   "pharmacokinetics describes absorption",
+   "distribution"
+  ]
+ },
+ "What is metabolism, and why is it important in pharmacokinetics? | first-pass metabolism / incomplete absorption / prodrugs / drugs": {
+  "pass": false,
+  "reason": "bullet dash not removed (-Term)",
+  "q": "What is metabolism, and why is it important in pharmacokinetics?",
+  "lecture": "H4_pharm_pharmacokinetics.txt",
+  "kind": "theme",
+  "scope": "THEME",
+  "ideal": "-Oral drugs often have lower bioavailability because of incomplete absorption and first-pass metabolism. -Some drugs are prodrugs, activated by metabolism. -Pharmacokinetics describes absorption, distribution, metabolism and excretion.",
+  "points": [
+   "first-pass metabolism",
+   "incomplete absorption",
+   "prodrugs",
+   "drugs"
+  ]
+ },
+ "What does -Half-life do? | dosing frequency / steady state": {
+  "pass": false,
+  "reason": "bullet dash not removed (-Term)",
+  "q": "What does -Half-life do?",
+  "lecture": "H4_pharm_pharmacokinetics.txt",
+  "kind": "effect",
+  "scope": "CORE",
+  "ideal": "-Half-life determines dosing frequency and time to steady state.",
+  "points": [
+   "dosing frequency",
+   "steady state"
+  ]
+ },
+ "Explain the main idea of -Bioavailability. | systemic circulation unchanged / fraction / first-pass metabolism / incomplete absorption": {
+  "pass": false,
+  "reason": "bullet dash not removed (-Term)",
+  "q": "Explain the main idea of -Bioavailability.",
+  "lecture": "H4_pharm_pharmacokinetics.txt",
+  "kind": "theme",
+  "scope": "THEME",
+  "ideal": "-Bioavailability (F) is the fraction of a dose that reaches the systemic circulation unchanged. -Oral drugs often have lower bioavailability because of incomplete absorption and first-pass metabolism. -Bioavailability, protein binding and barriers determine how much drug reaches its site of action.",
+  "points": [
+   "systemic circulation unchanged",
+   "fraction",
+   "first-pass metabolism",
+   "incomplete absorption"
+  ]
+ },
+ "Explain the main idea of steady state and dosing. | half-lives of regular dosing / eliminated / half-life determines dosing / frequency": {
+  "pass": false,
+  "reason": "bullet dash not removed (-Term)",
+  "q": "Explain the main idea of steady state and dosing.",
+  "lecture": "H4_pharm_pharmacokinetics.txt",
+  "kind": "theme",
+  "scope": "THEME",
+  "ideal": "-It also takes about 4–5 half-lives of regular dosing to reach steady state. -Steady state is reached when the amount of drug given equals the amount eliminated. -Half-life determines dosing frequency and time to steady state.",
+  "points": [
+   "half-lives of regular dosing",
+   "eliminated",
+   "half-life determines dosing",
+   "frequency"
+  ]
+ },
+ "What is -Distribution, and why is it important in pharmacokinetics? | movement of drug / tissues / vd means / pharmacokinetics describes absorption": {
+  "pass": false,
+  "reason": "bullet dash not removed (-Term)",
+  "q": "What is -Distribution, and why is it important in pharmacokinetics?",
+  "lecture": "H4_pharm_pharmacokinetics.txt",
+  "kind": "theme",
+  "scope": "THEME",
+  "ideal": "-Distribution is the movement of drug from the blood into tissues. -A large Vd means the drug is mostly in tissues rather than plasma. -Pharmacokinetics describes absorption, distribution, metabolism and excretion.",
+  "points": [
+   "movement of drug",
+   "tissues",
+   "vd means",
+   "pharmacokinetics describes absorption"
+  ]
+ },
+ "What is absorption, and why is it important in pharmacokinetics? | site of administration / bloodstream / first-pass metabolism / lower bioavailability": {
+  "pass": false,
+  "reason": "bullet dash not removed (-Term)",
+  "q": "What is absorption, and why is it important in pharmacokinetics?",
+  "lecture": "H4_pharm_pharmacokinetics.txt",
+  "kind": "theme",
+  "scope": "THEME",
+  "ideal": "-Absorption is the movement of a drug from the site of administration into the bloodstream. -Oral drugs often have lower bioavailability because of incomplete absorption and first-pass metabolism. -Food in the stomach can slow or reduce absorption.",
+  "points": [
+   "site of administration",
+   "bloodstream",
+   "first-pass metabolism",
+   "lower bioavailability"
+  ]
+ },
+ "What does -Metabolism do? | more water-soluble / easier": {
+  "pass": false,
+  "reason": "bullet dash not removed (-Term)",
+  "q": "What does -Metabolism do?",
+  "lecture": "H4_pharm_pharmacokinetics.txt",
+  "kind": "effect",
+  "scope": "CORE",
+  "ideal": "-Metabolism (biotransformation) converts drugs into more water-soluble forms that are easier to excrete.",
+  "points": [
+   "more water-soluble",
+   "easier"
+  ]
+ },
+ "What do -Pharmacokinetics do, and why does it matter? | distribution / excretion / absorption": {
+  "pass": false,
+  "reason": "bullet dash not removed (-Term)",
+  "q": "What do -Pharmacokinetics do, and why does it matter?",
+  "lecture": "H4_pharm_pharmacokinetics.txt",
+  "kind": "effect",
+  "scope": "CORE",
+  "ideal": "-Pharmacokinetics describes absorption, distribution, metabolism and excretion.",
+  "points": [
+   "distribution",
+   "excretion",
+   "absorption"
+  ]
+ },
+ "Explain absorption and how it connects to -Pharmacokinetics. | site of administration / bloodstream / first-pass metabolism / lower bioavailability / pharmacokinetics describes absorption": {
+  "pass": false,
+  "reason": "bullet dash not removed (-Term)",
+  "q": "Explain absorption and how it connects to -Pharmacokinetics.",
+  "lecture": "H4_pharm_pharmacokinetics.txt",
+  "kind": "theme",
+  "scope": "THEME",
+  "ideal": "-Absorption is the movement of a drug from the site of administration into the bloodstream. -Oral drugs often have lower bioavailability because of incomplete absorption and first-pass metabolism. -Pharmacokinetics describes absorption, distribution, metabolism and excretion.",
+  "points": [
+   "site of administration",
+   "bloodstream",
+   "first-pass metabolism",
+   "lower bioavailability",
+   "pharmacokinetics describes absorption"
+  ]
+ },
+ "Explain the main idea of steady state and dosing and how it connects to -Half-life. | half-lives of regular dosing / eliminated / half-life determines dosing / frequency": {
+  "pass": false,
+  "reason": "bullet dash not removed (-Term)",
+  "q": "Explain the main idea of steady state and dosing and how it connects to -Half-life.",
+  "lecture": "H4_pharm_pharmacokinetics.txt",
+  "kind": "theme",
+  "scope": "THEME",
+  "ideal": "-It also takes about 4–5 half-lives of regular dosing to reach steady state. -Steady state is reached when the amount of drug given equals the amount eliminated. -Half-life determines dosing frequency and time to steady state.",
+  "points": [
+   "half-lives of regular dosing",
+   "eliminated",
+   "half-life determines dosing",
+   "frequency"
+  ]
+ },
+ "Explain -Half-life and how it connects to steady state and dosing. | plasma concentration / half-lives of regular dosing / steady state / half-life determines dosing": {
+  "pass": false,
+  "reason": "bullet dash not removed (-Term)",
+  "q": "Explain -Half-life and how it connects to steady state and dosing.",
+  "lecture": "H4_pharm_pharmacokinetics.txt",
+  "kind": "theme",
+  "scope": "THEME",
+  "ideal": "-Half-life (t½) is the time for the plasma concentration of a drug to fall by half. -It also takes about 4–5 half-lives of regular dosing to reach steady state. -Half-life determines dosing frequency and time to steady state.",
+  "points": [
+   "plasma concentration",
+   "half-lives of regular dosing",
+   "steady state",
+   "half-life determines dosing"
+  ]
+ },
+ "Explain -Distribution and how it connects to absorption. | movement of drug / tissues / vd means / pharmacokinetics describes absorption / excretion": {
+  "pass": false,
+  "reason": "bullet dash not removed (-Term)",
+  "q": "Explain -Distribution and how it connects to absorption.",
+  "lecture": "H4_pharm_pharmacokinetics.txt",
+  "kind": "theme",
+  "scope": "THEME",
+  "ideal": "-Distribution is the movement of drug from the blood into tissues. -A large Vd means the drug is mostly in tissues rather than plasma. -Pharmacokinetics describes absorption, distribution, metabolism and excretion.",
+  "points": [
+   "movement of drug",
+   "tissues",
+   "vd means",
+   "pharmacokinetics describes absorption",
+   "excretion"
+  ]
+ },
+ "What does -Metabolism do, and why does it matter? | more water-soluble / easier / drugs": {
+  "pass": false,
+  "reason": "bullet dash not removed (-Term)",
+  "q": "What does -Metabolism do, and why does it matter?",
+  "lecture": "H4_pharm_pharmacokinetics.txt",
+  "kind": "effect",
+  "scope": "CORE",
+  "ideal": "-Metabolism (biotransformation) converts drugs into more water-soluble forms that are easier to excrete.",
+  "points": [
+   "more water-soluble",
+   "easier",
+   "drugs"
+  ]
+ },
+ "Which key term completes this? -It also takes about 4–5 half-lives of regular dosing to reach _____. | steady state": {
+  "pass": false,
+  "reason": "bullet dash not removed (-Term)",
+  "q": "Which key term completes this? -It also takes about 4–5 half-lives of regular dosing to reach _____.",
+  "lecture": "H4_pharm_pharmacokinetics.txt",
+  "kind": "cloze",
+  "scope": "CORE",
+  "ideal": "steady state",
+  "points": [
+   "steady state"
+  ]
+ },
+ "Explain excretion and how it connects to absorption. | kidney function declines / disease / pharmacokinetics describes absorption / distribution": {
+  "pass": false,
+  "reason": "bullet dash not removed (-Term)",
+  "q": "Explain excretion and how it connects to absorption.",
+  "lecture": "H4_pharm_pharmacokinetics.txt",
+  "kind": "theme",
+  "scope": "THEME",
+  "ideal": "-Kidney function declines with age and disease, so drugs can accumulate. -Pharmacokinetics describes absorption, distribution, metabolism and excretion.",
+  "points": [
+   "kidney function declines",
+   "disease",
+   "pharmacokinetics describes absorption",
+   "distribution"
+  ]
+ },
+ "Explain metabolism and how it connects to absorption. | first-pass metabolism / incomplete absorption / prodrugs / drugs / pharmacokinetics describes absorption": {
+  "pass": false,
+  "reason": "bullet dash not removed (-Term)",
+  "q": "Explain metabolism and how it connects to absorption.",
+  "lecture": "H4_pharm_pharmacokinetics.txt",
+  "kind": "theme",
+  "scope": "THEME",
+  "ideal": "-Oral drugs often have lower bioavailability because of incomplete absorption and first-pass metabolism. -Some drugs are prodrugs, activated by metabolism. -Pharmacokinetics describes absorption, distribution, metabolism and excretion.",
+  "points": [
+   "first-pass metabolism",
+   "incomplete absorption",
+   "prodrugs",
+   "drugs",
+   "pharmacokinetics describes absorption"
+  ]
+ },
+ "What does -Half-life do, and why does it matter? | dosing frequency / steady state": {
+  "pass": false,
+  "reason": "bullet dash not removed (-Term)",
+  "q": "What does -Half-life do, and why does it matter?",
+  "lecture": "H4_pharm_pharmacokinetics.txt",
+  "kind": "effect",
+  "scope": "CORE",
+  "ideal": "-Half-life determines dosing frequency and time to steady state.",
+  "points": [
+   "dosing frequency",
+   "steady state"
+  ]
+ },
+ "Which key term completes this? -It also takes about 4–5 half-lives of regular dosing to reach _____. |  | Drugs cross / First-pass effect / Metabolism / Steady state": {
+  "pass": false,
+  "reason": "bullet dash not removed (-Term)",
+  "q": "Which key term completes this? -It also takes about 4–5 half-lives of regular dosing to reach _____.",
+  "lecture": "H4_pharm_pharmacokinetics.txt",
+  "kind": "mc",
+  "scope": "CORE",
+  "ideal": "-It also takes about 4–5 half-lives of regular dosing to reach steady state.",
+  "points": [],
+  "options": [
+   "Drugs cross",
+   "Steady state",
+   "First-pass effect",
+   "Metabolism"
+  ]
+ },
+ "Explain absorption in depth: what it is, why it matters, and how it relates to -Pharmacokinetics. | site of administration / bloodstream / first-pass metabolism / lower bioavailability / stomach": {
+  "pass": false,
+  "reason": "bullet dash not removed (-Term)",
+  "q": "Explain absorption in depth: what it is, why it matters, and how it relates to -Pharmacokinetics.",
+  "lecture": "H4_pharm_pharmacokinetics.txt",
+  "kind": "theme",
+  "scope": "THEME",
+  "ideal": "-Absorption is the movement of a drug from the site of administration into the bloodstream. -Oral drugs often have lower bioavailability because of incomplete absorption and first-pass metabolism. -Food in the stomach can slow or reduce absorption. -Pharmacokinetics describes absorption, distribution, metabolism and excretion.",
+  "points": [
+   "site of administration",
+   "bloodstream",
+   "first-pass metabolism",
+   "lower bioavailability",
+   "stomach"
+  ]
+ },
+ "Explain -Half-life in depth: what it is, why it matters, and how it relates to steady state and dosing. | plasma concentration / drug almost completely / eliminate / half-lives of regular dosing / steady state": {
+  "pass": false,
+  "reason": "bullet dash not removed (-Term)",
+  "q": "Explain -Half-life in depth: what it is, why it matters, and how it relates to steady state and dosing.",
+  "lecture": "H4_pharm_pharmacokinetics.txt",
+  "kind": "theme",
+  "scope": "THEME",
+  "ideal": "-Half-life (t½) is the time for the plasma concentration of a drug to fall by half. -It takes about 4–5 half-lives to eliminate a drug almost completely. -It also takes about 4–5 half-lives of regular dosing to reach steady state. -Half-life determines dosing frequency and time to steady state.",
+  "points": [
+   "plasma concentration",
+   "drug almost completely",
+   "eliminate",
+   "half-lives of regular dosing",
+   "steady state"
+  ]
+ },
+ "Explain -Distribution in depth: what it is, why it matters, and how it relates to absorption. | movement of drug / tissues / vd means / pharmacokinetics describes absorption / excretion": {
+  "pass": false,
+  "reason": "bullet dash not removed (-Term)",
+  "q": "Explain -Distribution in depth: what it is, why it matters, and how it relates to absorption.",
+  "lecture": "H4_pharm_pharmacokinetics.txt",
+  "kind": "theme",
+  "scope": "THEME",
+  "ideal": "-Distribution is the movement of drug from the blood into tissues. -A large Vd means the drug is mostly in tissues rather than plasma. -Pharmacokinetics describes absorption, distribution, metabolism and excretion.",
+  "points": [
+   "movement of drug",
+   "tissues",
+   "vd means",
+   "pharmacokinetics describes absorption",
+   "excretion"
+  ]
+ },
+ "Explain the main idea of steady state and dosing in depth: what it involves, why it matters, and how it relates to -Half-life. | half-lives of regular dosing / eliminated / half-life determines dosing / frequency": {
+  "pass": false,
+  "reason": "bullet dash not removed (-Term)",
+  "q": "Explain the main idea of steady state and dosing in depth: what it involves, why it matters, and how it relates to -Half-life.",
+  "lecture": "H4_pharm_pharmacokinetics.txt",
+  "kind": "theme",
+  "scope": "THEME",
+  "ideal": "-It also takes about 4–5 half-lives of regular dosing to reach steady state. -Steady state is reached when the amount of drug given equals the amount eliminated. -Half-life determines dosing frequency and time to steady state.",
+  "points": [
+   "half-lives of regular dosing",
+   "eliminated",
+   "half-life determines dosing",
+   "frequency"
+  ]
+ },
+ "Explain excretion in depth: what it is, why it matters, and how it relates to absorption. | kidney function declines / disease / pharmacokinetics describes absorption / distribution": {
+  "pass": false,
+  "reason": "bullet dash not removed (-Term)",
+  "q": "Explain excretion in depth: what it is, why it matters, and how it relates to absorption.",
+  "lecture": "H4_pharm_pharmacokinetics.txt",
+  "kind": "theme",
+  "scope": "THEME",
+  "ideal": "-Kidney function declines with age and disease, so drugs can accumulate. -Pharmacokinetics describes absorption, distribution, metabolism and excretion.",
+  "points": [
+   "kidney function declines",
+   "disease",
+   "pharmacokinetics describes absorption",
+   "distribution"
+  ]
+ },
+ "Explain metabolism in depth: what it is, why it matters, and how it relates to absorption. | first-pass metabolism / incomplete absorption / prodrugs / drugs / slow metabolizers": {
+  "pass": false,
+  "reason": "bullet dash not removed (-Term)",
+  "q": "Explain metabolism in depth: what it is, why it matters, and how it relates to absorption.",
+  "lecture": "H4_pharm_pharmacokinetics.txt",
+  "kind": "theme",
+  "scope": "THEME",
+  "ideal": "-Oral drugs often have lower bioavailability because of incomplete absorption and first-pass metabolism. -Some drugs are prodrugs, activated by metabolism. -Genetics: some people are fast or slow metabolizers. -Pharmacokinetics describes absorption, distribution, metabolism and excretion.",
+  "points": [
+   "first-pass metabolism",
+   "incomplete absorption",
+   "prodrugs",
+   "drugs",
+   "slow metabolizers"
+  ]
+ },
+ "Which key term completes this? -It also takes about 4–5 half-lives of regular dosing to reach _____. |  | Amount of drug / Barriers / Half-life / Steady state": {
+  "pass": false,
+  "reason": "bullet dash not removed (-Term)",
+  "q": "Which key term completes this? -It also takes about 4–5 half-lives of regular dosing to reach _____.",
+  "lecture": "H4_pharm_pharmacokinetics.txt",
+  "kind": "mc",
+  "scope": "CORE",
+  "ideal": "-It also takes about 4–5 half-lives of regular dosing to reach steady state.",
+  "points": [],
+  "options": [
+   "Half-life",
+   "Barriers",
+   "Steady state",
+   "Amount of drug"
+  ]
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "title": "Democracy and electoral systems",
+ "messy": false,
+ "themes": [
+  {"name": "What democracy requires", "keys": ["democracy", "liberal democracy", "electoral democracy", "rule of law", "civil liberties", "representative democracy"], "summary": "Democracy puts power with the people but needs more than elections: civil liberties, the rule of law and accountability through courts and a free press.", "slides": [3, 4, 5, 21]},
+  {"name": "Why electoral systems matter", "keys": ["electoral system", "electoral systems", "votes into seats", "electoral rules"], "summary": "Electoral systems are the rules that turn votes into seats, so the same votes can produce very different party systems and governments.", "slides": [6, 15, 21]},
+  {"name": "First-past-the-post and its effects", "keys": ["first-past-the-post", "fptp", "single-member districts", "duverger's law"], "summary": "FPTP gives each district to the plurality winner, favouring two large parties and single-party majorities but wasting votes and distorting seat shares.", "slides": [7, 8, 9]},
+  {"name": "Proportional representation and mixed systems", "keys": ["proportional representation", "pr", "mixed-member proportional", "mmp", "party lists", "threshold"], "summary": "PR allocates seats by vote share, producing multiparty legislatures and coalitions, while MMP adds list seats to local seats to achieve proportionality.", "slides": [10, 11, 12, 13]},
+  {"name": "Trade-offs: majority vs coalition government and reform", "keys": ["coalition", "coalition government", "majority government", "electoral reform", "trade-off", "turnout"], "summary": "Majority governments are decisive and accountable while coalitions are more representative; reform is hard because winners under the current rules decide.", "slides": [12, 16, 17, 18, 21]}
+ ],
+ "core": ["democracy", "representative democracy", "rule of law", "civil liberties", "liberal democracy", "electoral democracy", "electoral system", "first-past-the-post", "single-member districts", "duverger's law", "wasted votes", "proportional representation", "party lists", "threshold", "coalition government", "mixed-member proportional", "ranked ballots", "alternative vote", "majority government", "electoral reform", "turnout", "compulsory voting"],
+ "trivia": ["freedom house", "84 countries", "2024", "ukip", "12.6%", "650", "2015", "belgium", "541 days", "netherlands", "sweden", "israel", "new zealand", "1996", "australia", "british columbia", "2005", "2009", "2018", "2017", "40%", "5%", "90%", "germany"]
+}

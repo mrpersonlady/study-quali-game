@@ -1,0 +1,136 @@
+PSYC 102: Introduction to Psychology II
+Week 9 — Social Influence
+
+Today's outline
+1. What is social influence?
+2. Conformity
+3. Obedience to authority
+4. Compliance and persuasion
+5. Group processes
+2
+
+What is social influence?
+Social influence is the way other people change our thoughts, feelings and behaviour.
+It can be direct, such as an order, or indirect, such as simply seeing what others do.
+Social psychologists study how the situation, not just personality, shapes behaviour.
+3
+
+The power of the situation
+A central lesson of social psychology is that situations are often more powerful than we expect.
+People tend to explain others' behaviour by their personality and underestimate the situation; this is the fundamental attribution error.
+4
+
+Conformity
+Conformity is changing your behaviour or beliefs to match those of a group.
+It happens even when no one directly asks us to change.
+5
+
+Asch's line study (1951)
+Participants judged which of three lines matched a standard line.
+Confederates gave obviously wrong answers on 12 of 18 trials.
+About 75% of participants conformed at least once; overall about 37% of responses conformed.
+6
+
+Why do people conform?
+Normative influence: we conform to be liked and accepted and to avoid rejection.
+Informational influence: we conform because we believe the group knows better, especially when the situation is ambiguous.
+Informational influence changes private beliefs, while normative influence often changes only public behaviour.
+7
+
+What affects conformity?
+Conformity increases with group size up to about 4–5 people, then levels off.
+A single dissenter who breaks unanimity sharply reduces conformity.
+Conformity is higher when responses are public rather than private.
+Collectivist cultures tend to show somewhat higher conformity than individualist cultures.
+8
+
+Obedience
+Obedience is following the direct orders of an authority figure.
+Unlike conformity, obedience involves an explicit command from someone with higher status.
+9
+
+Milgram's obedience studies (1963)
+Participants were told to give increasing electric shocks to a "learner" (a confederate).
+65% of participants continued to the maximum 450-volt shock.
+No real shocks were given.
+10
+
+Why did people obey?
+Participants felt the experimenter, not themselves, was responsible for the outcome.
+The shocks increased in small steps, so each step felt like a minor extension of the last.
+The authority of the setting (Yale University, a lab coat) increased obedience.
+11
+
+What reduces obedience?
+Obedience drops when the authority figure is physically distant or seems illegitimate.
+Obedience drops when the victim is close and visible.
+Seeing other people refuse makes disobedience much more likely.
+12
+
+Ethics
+Milgram's study caused participants serious stress and used deception.
+Modern ethics codes require informed consent, the right to withdraw and debriefing.
+Burger (2009) ran a partial replication that stopped at 150 volts.
+13
+
+Compliance
+Compliance is changing behaviour in response to a direct request from someone without authority.
+Compliance techniques exploit our desire to be consistent and to return favours.
+14
+
+Compliance techniques
+Foot-in-the-door: agreeing to a small request makes people more likely to agree to a larger one, because they want to stay consistent.
+Door-in-the-face: refusing a large request makes people more likely to agree to a smaller one, because the requester seems to have made a concession.
+Reciprocity: people feel obliged to return favours.
+15
+
+Persuasion
+Persuasion is the deliberate attempt to change attitudes through communication.
+The elaboration likelihood model describes two routes to persuasion.
+16
+
+Two routes to persuasion
+The central route relies on strong arguments and careful thinking; it is used when people are motivated and able to think.
+The peripheral route relies on cues such as attractiveness, expertise or the number of arguments; it is used when people are distracted or uninterested.
+Attitudes changed by the central route last longer and better predict behaviour.
+17
+
+Example: advertising
+Car ads aimed at experts list technical specifications (central route).
+Soft-drink ads use celebrities and music (peripheral route).
+18
+
+Group processes
+Social facilitation: the presence of others improves performance on simple or well-learned tasks but worsens it on complex tasks.
+Social loafing: people exert less effort when working in a group because individual effort is less identifiable.
+19
+
+Group decisions
+Group polarization: group discussion strengthens the initial leaning of the group.
+Groupthink: the desire for harmony in a cohesive group leads members to suppress doubts and make poor decisions.
+Example: the Bay of Pigs invasion (1961) is often cited as a case of groupthink.
+20
+
+Preventing groupthink
+Leaders can encourage dissent, invite outside experts and assign a devil's advocate.
+21
+
+Deindividuation
+Deindividuation is a loss of self-awareness and personal responsibility in groups.
+It is more likely when people are anonymous and highly aroused, and can lead to behaviour they would not normally show.
+22
+
+Putting it together
+Conformity, obedience and compliance differ in where the pressure comes from: a group, an authority or a request.
+All three show that ordinary people's behaviour depends strongly on the social situation.
+23
+
+Summary
+Social influence shapes behaviour through conformity, obedience, compliance and persuasion.
+Normative and informational influence explain why we conform.
+Situational factors such as proximity, legitimacy and unanimity strongly affect influence.
+Groups can improve or impair performance and decisions.
+24
+
+For next week: read Chapter 13 (pp. 512–548). Quiz on Brightspace.
+25

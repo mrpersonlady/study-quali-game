@@ -1,0 +1,10 @@
+CHEM 121 – Chemical Equilibrium
+Dynamic equilibrium is reached when the forward and reverse reaction rates are equal, so concentrations stay constant.
+The equilibrium constant K = [products]/[reactants], each raised to the power of its coefficient.
+If K is much greater than 1, the products are favoured at equilibrium.
+Le Chatelier's principle states that a system at equilibrium shifts to oppose any change imposed on it.
+Increasing the pressure shifts the equilibrium toward the side with fewer gas molecules.
+Adding a catalyst does not change the position of equilibrium because it speeds up the forward and reverse reactions equally.
+Raising the temperature of an exothermic reaction shifts the equilibrium toward the reactants.
+Q vs K: if Q < K the reaction proceeds forward; if Q > K it proceeds in reverse.
+Practice problem 4.12 (see textbook p. 214)

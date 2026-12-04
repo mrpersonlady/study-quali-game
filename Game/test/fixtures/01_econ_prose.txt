@@ -1,0 +1,10 @@
+Microeconomics week 2
+Demand is the quantity of a good that consumers are willing and able to buy at each price.
+The law of demand states that as price rises, quantity demanded falls, because consumers substitute toward cheaper goods.
+Supply is the quantity producers are willing to sell at each price.
+Equilibrium is the price where quantity supplied equals quantity demanded.
+A price ceiling is a legal maximum price; if set below equilibrium it causes a shortage.
+A price floor is a legal minimum price; if set above equilibrium it leads to a surplus.
+Elasticity measures how responsive quantity demanded is to a change in price.
+Goods with many substitutes tend to have elastic demand, so a small price increase causes a large drop in sales.
+Opportunity cost is the value of the next best alternative given up when making a choice.

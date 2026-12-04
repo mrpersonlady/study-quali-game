@@ -1,0 +1,11 @@
+Corrosion and Protection
+Blueprint question Galvanization http: //worldsofsdn.wikia.com/wiki/File:Gear_gun.jpg http://www.fakeposters.com/posters/canadas-navy/ https://www.eaga.com/galvanizing/the-process/ https:// thenavalarch.com /ship-corrosion-cathodic-protection-sacrificial-anodes/ Cathodic protection How can we protect our naval assets from attack by corrosion.
+Slide 4
+Corrosion is the gradual destruction of metals by chemical reaction with their environment.
+Rust forms when iron reacts with oxygen and water.
+Galvanization is the process of coating steel with a layer of zinc to prevent rusting.
+Zinc corrodes before steel because zinc is more reactive, so it acts as a sacrificial anode.
+Cathodic protection protects a metal by making it the cathode of an electrochemical cell.
+If the zinc coating is scratched, the zinc still protects the exposed steel.
+Source: https://en.wikipedia.org/wiki/Corrosion Figure 2.jpg
+Salt water speeds up corrosion because it is a better electrolyte than fresh water.

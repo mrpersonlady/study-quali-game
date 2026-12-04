@@ -1,0 +1,2140 @@
+[
+ {
+  "engine": "after",
+  "key": "In your own words, what is phenotype? | observable trait / environment",
+  "pass": true,
+  "reason": "reviewed: answerable, clean",
+  "fixture": "h1_slides_genetics.txt",
+  "kind": "explain",
+  "q": "In your own words, what is phenotype?",
+  "ideal": "Phenotype: the observable trait that results from the genotype and the environment.",
+  "points": [
+   "observable trait",
+   "environment"
+  ]
+ },
+ {
+  "engine": "after",
+  "key": "What happens if both parents are carriers? | chance of showing / recessive trait",
+  "pass": true,
+  "reason": "reviewed: answerable, clean",
+  "fixture": "h1_slides_genetics.txt",
+  "kind": "whatif",
+  "q": "What happens if both parents are carriers?",
+  "ideal": "If both parents are carriers, each child has a 25% chance of showing the recessive trait.",
+  "points": [
+   "chance of showing",
+   "recessive trait"
+  ]
+ },
+ {
+  "engine": "after",
+  "key": "What does Mendel's law of segregation state? | gamete formation / trait separate",
+  "pass": true,
+  "reason": "reviewed: answerable, clean",
+  "fixture": "h1_slides_genetics.txt",
+  "kind": "explain",
+  "q": "What does Mendel's law of segregation state?",
+  "ideal": "Mendel's law of segregation states that the two alleles for a trait separate during gamete formation.",
+  "points": [
+   "gamete formation",
+   "trait separate"
+  ]
+ },
+ {
+  "engine": "after",
+  "key": "In your own words, what is genotype? | combination of alleles / organism",
+  "pass": true,
+  "reason": "reviewed: answerable, clean",
+  "fixture": "h1_slides_genetics.txt",
+  "kind": "explain",
+  "q": "In your own words, what is genotype?",
+  "ideal": "Genotype: the combination of alleles an organism carries for a gene. Phenotype: the observable trait that results from the genotype and the environment.",
+  "points": [
+   "combination of alleles",
+   "organism"
+  ]
+ },
+ {
+  "engine": "after",
+  "key": "Which key term completes this? An _____ is a different version of the same gene. | allele",
+  "pass": true,
+  "reason": "reviewed: answerable, clean",
+  "fixture": "h1_slides_genetics.txt",
+  "kind": "cloze",
+  "q": "Which key term completes this? An _____ is a different version of the same gene.",
+  "ideal": "allele",
+  "points": [
+   "allele"
+  ]
+ },
+ {
+  "engine": "after",
+  "key": "What do heterozygous individuals do? | recessive allele / trait",
+  "pass": false,
+  "reason": "awkward \"do\" question for a property statement",
+  "fixture": "h1_slides_genetics.txt",
+  "kind": "effect",
+  "q": "What do heterozygous individuals do?",
+  "ideal": "Heterozygous individuals carry two different alleles, so they can pass on a recessive allele without showing the trait.",
+  "points": [
+   "recessive allele",
+   "trait"
+  ]
+ },
+ {
+  "engine": "after",
+  "key": "Explain what phenotype is and why it matters. | observable trait / environment / genotype",
+  "pass": true,
+  "reason": "reviewed: answerable, clean",
+  "fixture": "h1_slides_genetics.txt",
+  "kind": "explain",
+  "q": "Explain what phenotype is and why it matters.",
+  "ideal": "Phenotype: the observable trait that results from the genotype and the environment.",
+  "points": [
+   "observable trait",
+   "environment",
+   "genotype"
+  ]
+ },
+ {
+  "engine": "after",
+  "key": "What does Mendel's law of segregation state? | gamete formation / trait separate / two alleles",
+  "pass": true,
+  "reason": "reviewed: answerable, clean",
+  "fixture": "h1_slides_genetics.txt",
+  "kind": "explain",
+  "q": "What does Mendel's law of segregation state?",
+  "ideal": "Mendel's law of segregation states that the two alleles for a trait separate during gamete formation.",
+  "points": [
+   "gamete formation",
+   "trait separate",
+   "two alleles"
+  ]
+ },
+ {
+  "engine": "after",
+  "key": "What do heterozygous individuals do, and why does it matter? | recessive allele / trait",
+  "pass": false,
+  "reason": "awkward \"do\" question for a property statement",
+  "fixture": "h1_slides_genetics.txt",
+  "kind": "effect",
+  "q": "What do heterozygous individuals do, and why does it matter?",
+  "ideal": "Heterozygous individuals carry two different alleles, so they can pass on a recessive allele without showing the trait.",
+  "points": [
+   "recessive allele",
+   "trait"
+  ]
+ },
+ {
+  "engine": "after",
+  "key": "Explain what genotype is and why it matters. | combination of alleles / organism / gene",
+  "pass": true,
+  "reason": "reviewed: answerable, clean",
+  "fixture": "h1_slides_genetics.txt",
+  "kind": "explain",
+  "q": "Explain what genotype is and why it matters.",
+  "ideal": "Genotype: the combination of alleles an organism carries for a gene. Phenotype: the observable trait that results from the genotype and the environment.",
+  "points": [
+   "combination of alleles",
+   "organism",
+   "gene"
+  ]
+ },
+ {
+  "engine": "after",
+  "key": "What happens if both parents are carriers? | chance of showing / recessive trait / child",
+  "pass": true,
+  "reason": "reviewed: answerable, clean",
+  "fixture": "h1_slides_genetics.txt",
+  "kind": "whatif",
+  "q": "What happens if both parents are carriers?",
+  "ideal": "If both parents are carriers, each child has a 25% chance of showing the recessive trait.",
+  "points": [
+   "chance of showing",
+   "recessive trait",
+   "child"
+  ]
+ },
+ {
+  "engine": "after",
+  "key": "Explain what a recessive allele is and why it matters. | two copies / heterozygous individuals carry",
+  "pass": true,
+  "reason": "reviewed: answerable, clean",
+  "fixture": "h1_slides_genetics.txt",
+  "kind": "explain",
+  "q": "Explain what a recessive allele is and why it matters.",
+  "ideal": "A recessive allele is only expressed when two copies are present. Heterozygous individuals carry two different alleles, so they can pass on a recessive allele without showing the trait.",
+  "points": [
+   "two copies",
+   "heterozygous individuals carry"
+  ]
+ },
+ {
+  "engine": "after",
+  "key": "Explain what an allele is and why it matters. | gene / combination of alleles",
+  "pass": true,
+  "reason": "reviewed: answerable, clean",
+  "fixture": "h1_slides_genetics.txt",
+  "kind": "explain",
+  "q": "Explain what an allele is and why it matters.",
+  "ideal": "An allele is a different version of the same gene. Genotype: the combination of alleles an organism carries for a gene.",
+  "points": [
+   "gene",
+   "combination of alleles"
+  ]
+ },
+ {
+  "engine": "after",
+  "key": "Explain what genotype is and why it matters. | combination of alleles / organism / gene / observable trait",
+  "pass": true,
+  "reason": "reviewed: answerable, clean",
+  "fixture": "h1_slides_genetics.txt",
+  "kind": "explain",
+  "q": "Explain what genotype is and why it matters.",
+  "ideal": "Genotype: the combination of alleles an organism carries for a gene. Phenotype: the observable trait that results from the genotype and the environment.",
+  "points": [
+   "combination of alleles",
+   "organism",
+   "gene",
+   "observable trait"
+  ]
+ },
+ {
+  "engine": "after",
+  "key": "When is terminal velocity reached? | air resistance / falling object",
+  "pass": true,
+  "reason": "reviewed: answerable, clean",
+  "fixture": "h2_prose_physics.txt",
+  "kind": "when",
+  "q": "When is terminal velocity reached?",
+  "ideal": "Terminal velocity is reached when air resistance equals the weight of a falling object.",
+  "points": [
+   "air resistance",
+   "falling object"
+  ]
+ },
+ {
+  "engine": "after",
+  "key": "In your own words, what is friction? | relative motion / two surfaces",
+  "pass": true,
+  "reason": "reviewed: answerable, clean",
+  "fixture": "h2_prose_physics.txt",
+  "kind": "explain",
+  "q": "In your own words, what is friction?",
+  "ideal": "Friction is a force that opposes the relative motion of two surfaces in contact.",
+  "points": [
+   "relative motion",
+   "two surfaces"
+  ]
+ },
+ {
+  "engine": "after",
+  "key": "In your own words, what is momentum? | object's mass / product",
+  "pass": true,
+  "reason": "reviewed: answerable, clean",
+  "fixture": "h2_prose_physics.txt",
+  "kind": "explain",
+  "q": "In your own words, what is momentum?",
+  "ideal": "Momentum is the product of an object's mass and velocity.",
+  "points": [
+   "object's mass",
+   "product"
+  ]
+ },
+ {
+  "engine": "after",
+  "key": "Which key term completes this? _____ is the tendency of an object to resist changes in its motion. | Inertia",
+  "pass": true,
+  "reason": "reviewed: answerable, clean",
+  "fixture": "h2_prose_physics.txt",
+  "kind": "cloze",
+  "q": "Which key term completes this? _____ is the tendency of an object to resist changes in its motion.",
+  "ideal": "inertia",
+  "points": [
+   "Inertia"
+  ]
+ },
+ {
+  "engine": "after",
+  "key": "What does Newton's first law state? | net force acts / constant velocity",
+  "pass": true,
+  "reason": "reviewed: answerable, clean",
+  "fixture": "h2_prose_physics.txt",
+  "kind": "explain",
+  "q": "What does Newton's first law state?",
+  "ideal": "Newton's first law states that an object stays at rest or keeps moving at constant velocity unless a net force acts on it.",
+  "points": [
+   "net force acts",
+   "constant velocity"
+  ]
+ },
+ {
+  "engine": "after",
+  "key": "What happens when a car brakes suddenly? | passengers lurch forward / keep moving",
+  "pass": true,
+  "reason": "reviewed: answerable, clean",
+  "fixture": "h2_prose_physics.txt",
+  "kind": "whatif",
+  "q": "What happens when a car brakes suddenly?",
+  "ideal": "When a car brakes suddenly, passengers lurch forward because their bodies tend to keep moving.",
+  "points": [
+   "passengers lurch forward",
+   "keep moving"
+  ]
+ },
+ {
+  "engine": "after",
+  "key": "What does Newton's second law state? | net force / acceleration",
+  "pass": true,
+  "reason": "reviewed: answerable, clean",
+  "fixture": "h2_prose_physics.txt",
+  "kind": "explain",
+  "q": "What does Newton's second law state?",
+  "ideal": "Newton's second law states that the net force on an object equals its mass times its acceleration.",
+  "points": [
+   "net force",
+   "acceleration"
+  ]
+ },
+ {
+  "engine": "after",
+  "key": "Which concept is described here: “the product of an object's mass and velocity”? |  | friction / inertia / net force / Momentum",
+  "pass": true,
+  "reason": "reviewed: answerable, clean",
+  "fixture": "h2_prose_physics.txt",
+  "kind": "mc",
+  "q": "Which concept is described here: “the product of an object's mass and velocity”?",
+  "ideal": "Momentum is the product of an object's mass and velocity.",
+  "points": [],
+  "options": [
+   "friction",
+   "inertia",
+   "net force",
+   "Momentum"
+  ]
+ },
+ {
+  "engine": "after",
+  "key": "Which key term completes this? _____ is the tendency of an object to resist changes in its motion. |  | friction / Inertia / momentum / net force",
+  "pass": true,
+  "reason": "reviewed: answerable, clean",
+  "fixture": "h2_prose_physics.txt",
+  "kind": "mc",
+  "q": "Which key term completes this? _____ is the tendency of an object to resist changes in its motion.",
+  "ideal": "Inertia is the tendency of an object to resist changes in its motion.",
+  "points": [],
+  "options": [
+   "friction",
+   "Inertia",
+   "momentum",
+   "net force"
+  ]
+ },
+ {
+  "engine": "after",
+  "key": "Which concept is described here: “a force that opposes the relative motion of two surfaces in contact”? |  | Friction / net force / inertia / momentum",
+  "pass": true,
+  "reason": "reviewed: answerable, clean",
+  "fixture": "h2_prose_physics.txt",
+  "kind": "mc",
+  "q": "Which concept is described here: “a force that opposes the relative motion of two surfaces in contact”?",
+  "ideal": "Friction is a force that opposes the relative motion of two surfaces in contact.",
+  "points": [],
+  "options": [
+   "Friction",
+   "net force",
+   "inertia",
+   "momentum"
+  ]
+ },
+ {
+  "engine": "after",
+  "key": "When is terminal velocity reached? | air resistance / falling object / weight",
+  "pass": true,
+  "reason": "reviewed: answerable, clean",
+  "fixture": "h2_prose_physics.txt",
+  "kind": "when",
+  "q": "When is terminal velocity reached?",
+  "ideal": "Terminal velocity is reached when air resistance equals the weight of a falling object.",
+  "points": [
+   "air resistance",
+   "falling object",
+   "weight"
+  ]
+ },
+ {
+  "engine": "after",
+  "key": "Explain what friction is and why it matters. | relative motion / two surfaces / contact",
+  "pass": true,
+  "reason": "reviewed: answerable, clean",
+  "fixture": "h2_prose_physics.txt",
+  "kind": "explain",
+  "q": "Explain what friction is and why it matters.",
+  "ideal": "Friction is a force that opposes the relative motion of two surfaces in contact.",
+  "points": [
+   "relative motion",
+   "two surfaces",
+   "contact"
+  ]
+ },
+ {
+  "engine": "after",
+  "key": "What does Newton's second law state? | net force / acceleration / mass",
+  "pass": true,
+  "reason": "reviewed: answerable, clean",
+  "fixture": "h2_prose_physics.txt",
+  "kind": "explain",
+  "q": "What does Newton's second law state?",
+  "ideal": "Newton's second law states that the net force on an object equals its mass times its acceleration.",
+  "points": [
+   "net force",
+   "acceleration",
+   "mass"
+  ]
+ },
+ {
+  "engine": "after",
+  "key": "Explain why passengers lurch forward when a car brakes suddenly. | keep moving / bodies",
+  "pass": true,
+  "reason": "reviewed: answerable, clean",
+  "fixture": "h2_prose_physics.txt",
+  "kind": "why",
+  "q": "Explain why passengers lurch forward when a car brakes suddenly.",
+  "ideal": "Passengers lurch forward when a car brakes suddenly because their bodies tend to keep moving.",
+  "points": [
+   "keep moving",
+   "bodies"
+  ]
+ },
+ {
+  "engine": "after",
+  "key": "Explain what inertia is and why it matters. | resist changes / motion / object",
+  "pass": true,
+  "reason": "reviewed: answerable, clean",
+  "fixture": "h2_prose_physics.txt",
+  "kind": "explain",
+  "q": "Explain what inertia is and why it matters.",
+  "ideal": "Inertia is the tendency of an object to resist changes in its motion.",
+  "points": [
+   "resist changes",
+   "motion",
+   "object"
+  ]
+ },
+ {
+  "engine": "after",
+  "key": "What does Newton's first law state? | net force acts / constant velocity / rest",
+  "pass": true,
+  "reason": "reviewed: answerable, clean",
+  "fixture": "h2_prose_physics.txt",
+  "kind": "explain",
+  "q": "What does Newton's first law state?",
+  "ideal": "Newton's first law states that an object stays at rest or keeps moving at constant velocity unless a net force acts on it.",
+  "points": [
+   "net force acts",
+   "constant velocity",
+   "rest"
+  ]
+ },
+ {
+  "engine": "after",
+  "key": "Explain what momentum is and why it matters. | object's mass / product / velocity",
+  "pass": true,
+  "reason": "reviewed: answerable, clean",
+  "fixture": "h2_prose_physics.txt",
+  "kind": "explain",
+  "q": "Explain what momentum is and why it matters.",
+  "ideal": "Momentum is the product of an object's mass and velocity.",
+  "points": [
+   "object's mass",
+   "product",
+   "velocity"
+  ]
+ },
+ {
+  "engine": "after",
+  "key": "Which concept is described here: “a force that opposes the relative motion of two surfaces in contact”? |  | inertia / net force / Friction / momentum",
+  "pass": true,
+  "reason": "reviewed: answerable, clean",
+  "fixture": "h2_prose_physics.txt",
+  "kind": "mc",
+  "q": "Which concept is described here: “a force that opposes the relative motion of two surfaces in contact”?",
+  "ideal": "Friction is a force that opposes the relative motion of two surfaces in contact.",
+  "points": [],
+  "options": [
+   "inertia",
+   "net force",
+   "Friction",
+   "momentum"
+  ]
+ },
+ {
+  "engine": "after",
+  "key": "Which concept is described here: “the tendency of an object to resist changes in its motion”? |  | net force / friction / Inertia / momentum",
+  "pass": true,
+  "reason": "reviewed: answerable, clean",
+  "fixture": "h2_prose_physics.txt",
+  "kind": "mc",
+  "q": "Which concept is described here: “the tendency of an object to resist changes in its motion”?",
+  "ideal": "Inertia is the tendency of an object to resist changes in its motion.",
+  "points": [],
+  "options": [
+   "net force",
+   "friction",
+   "Inertia",
+   "momentum"
+  ]
+ },
+ {
+  "engine": "after",
+  "key": "Which concept is described here: “the product of an object's mass and velocity”? |  | friction / net force / Momentum / inertia",
+  "pass": true,
+  "reason": "reviewed: answerable, clean",
+  "fixture": "h2_prose_physics.txt",
+  "kind": "mc",
+  "q": "Which concept is described here: “the product of an object's mass and velocity”?",
+  "ideal": "Momentum is the product of an object's mass and velocity.",
+  "points": [],
+  "options": [
+   "friction",
+   "net force",
+   "Momentum",
+   "inertia"
+  ]
+ },
+ {
+  "engine": "after",
+  "key": "Which concept is described here: “the tendency of an object to resist changes in its motion”? |  | Inertia / momentum / net force / friction",
+  "pass": true,
+  "reason": "reviewed: answerable, clean",
+  "fixture": "h2_prose_physics.txt",
+  "kind": "mc",
+  "q": "Which concept is described here: “the tendency of an object to resist changes in its motion”?",
+  "ideal": "Inertia is the tendency of an object to resist changes in its motion.",
+  "points": [],
+  "options": [
+   "Inertia",
+   "momentum",
+   "net force",
+   "friction"
+  ]
+ },
+ {
+  "engine": "after",
+  "key": "Which concept is described here: “a force that opposes the relative motion of two surfaces in contact”? |  | inertia / momentum / net force / Friction",
+  "pass": true,
+  "reason": "reviewed: answerable, clean",
+  "fixture": "h2_prose_physics.txt",
+  "kind": "mc",
+  "q": "Which concept is described here: “a force that opposes the relative motion of two surfaces in contact”?",
+  "ideal": "Friction is a force that opposes the relative motion of two surfaces in contact.",
+  "points": [],
+  "options": [
+   "inertia",
+   "momentum",
+   "net force",
+   "Friction"
+  ]
+ },
+ {
+  "engine": "after",
+  "key": "Which concept is described here: “the product of an object's mass and velocity”? |  | friction / Momentum / net force / inertia",
+  "pass": true,
+  "reason": "reviewed: answerable, clean",
+  "fixture": "h2_prose_physics.txt",
+  "kind": "mc",
+  "q": "Which concept is described here: “the product of an object's mass and velocity”?",
+  "ideal": "Momentum is the product of an object's mass and velocity.",
+  "points": [],
+  "options": [
+   "friction",
+   "Momentum",
+   "net force",
+   "inertia"
+  ]
+ },
+ {
+  "engine": "after",
+  "key": "Explain why revenue increases equity. | income / services",
+  "pass": true,
+  "reason": "reviewed: answerable, clean",
+  "fixture": "h3_slides_accounting_flat.txt",
+  "kind": "why",
+  "q": "Explain why revenue increases equity.",
+  "ideal": "Revenue increases equity because it represents income earned from selling goods or services.",
+  "points": [
+   "income",
+   "services"
+  ]
+ },
+ {
+  "engine": "after",
+  "key": "What happens if a company takes out a loan? | liabilities increase / both assets",
+  "pass": true,
+  "reason": "reviewed: answerable, clean",
+  "fixture": "h3_slides_accounting_flat.txt",
+  "kind": "whatif",
+  "q": "What happens if a company takes out a loan?",
+  "ideal": "If a company takes out a loan, both assets and liabilities increase.",
+  "points": [
+   "liabilities increase",
+   "both assets"
+  ]
+ },
+ {
+  "engine": "after",
+  "key": "In your own words, what are liabilities? | accounts payable / obligations",
+  "pass": true,
+  "reason": "reviewed: answerable, clean",
+  "fixture": "h3_slides_accounting_flat.txt",
+  "kind": "explain",
+  "q": "In your own words, what are liabilities?",
+  "ideal": "Liabilities are obligations the company must settle in the future, such as loans and accounts payable. Equity is the owners' claim on the assets after all liabilities are paid.",
+  "points": [
+   "accounts payable",
+   "obligations"
+  ]
+ },
+ {
+  "engine": "after",
+  "key": "In your own words, what is equity? | owners' claim / assets",
+  "pass": true,
+  "reason": "reviewed: answerable, clean",
+  "fixture": "h3_slides_accounting_flat.txt",
+  "kind": "explain",
+  "q": "In your own words, what is equity?",
+  "ideal": "Equity is the owners' claim on the assets after all liabilities are paid. Revenue increases equity because it represents income earned from selling goods or services.",
+  "points": [
+   "owners' claim",
+   "assets"
+  ]
+ },
+ {
+  "engine": "after",
+  "key": "What does depreciation do? | long-term asset / useful life",
+  "pass": true,
+  "reason": "reviewed: answerable, clean",
+  "fixture": "h3_slides_accounting_flat.txt",
+  "kind": "effect",
+  "q": "What does depreciation do?",
+  "ideal": "Depreciation spreads the cost of a long-term asset over its useful life.",
+  "points": [
+   "long-term asset",
+   "useful life"
+  ]
+ },
+ {
+  "engine": "after",
+  "key": "Explain what liabilities are and why they matter. | accounts payable / obligations / future",
+  "pass": true,
+  "reason": "reviewed: answerable, clean",
+  "fixture": "h3_slides_accounting_flat.txt",
+  "kind": "explain",
+  "q": "Explain what liabilities are and why they matter.",
+  "ideal": "Liabilities are obligations the company must settle in the future, such as loans and accounts payable. Equity is the owners' claim on the assets after all liabilities are paid.",
+  "points": [
+   "accounts payable",
+   "obligations",
+   "future"
+  ]
+ },
+ {
+  "engine": "after",
+  "key": "Explain what equity is and why it matters. | owners' claim / assets / liabilities",
+  "pass": true,
+  "reason": "reviewed: answerable, clean",
+  "fixture": "h3_slides_accounting_flat.txt",
+  "kind": "explain",
+  "q": "Explain what equity is and why it matters.",
+  "ideal": "Equity is the owners' claim on the assets after all liabilities are paid. Revenue increases equity because it represents income earned from selling goods or services.",
+  "points": [
+   "owners' claim",
+   "assets",
+   "liabilities"
+  ]
+ },
+ {
+  "engine": "after",
+  "key": "What does depreciation do, and why does it matter? | long-term asset / useful life / cost",
+  "pass": true,
+  "reason": "reviewed: answerable, clean",
+  "fixture": "h3_slides_accounting_flat.txt",
+  "kind": "effect",
+  "q": "What does depreciation do, and why does it matter?",
+  "ideal": "Depreciation spreads the cost of a long-term asset over its useful life.",
+  "points": [
+   "long-term asset",
+   "useful life",
+   "cost"
+  ]
+ },
+ {
+  "engine": "after",
+  "key": "Explain what equity is and why it matters. | owners' claim / assets / liabilities / revenue increases equity",
+  "pass": true,
+  "reason": "reviewed: answerable, clean",
+  "fixture": "h3_slides_accounting_flat.txt",
+  "kind": "explain",
+  "q": "Explain what equity is and why it matters.",
+  "ideal": "Equity is the owners' claim on the assets after all liabilities are paid. Revenue increases equity because it represents income earned from selling goods or services.",
+  "points": [
+   "owners' claim",
+   "assets",
+   "liabilities",
+   "revenue increases equity"
+  ]
+ },
+ {
+  "engine": "after",
+  "key": "Explain what liabilities are and why they matter. | accounts payable / obligations / future / owners' claim",
+  "pass": true,
+  "reason": "reviewed: answerable, clean",
+  "fixture": "h3_slides_accounting_flat.txt",
+  "kind": "explain",
+  "q": "Explain what liabilities are and why they matter.",
+  "ideal": "Liabilities are obligations the company must settle in the future, such as loans and accounts payable. Equity is the owners' claim on the assets after all liabilities are paid.",
+  "points": [
+   "accounts payable",
+   "obligations",
+   "future",
+   "owners' claim"
+  ]
+ },
+ {
+  "engine": "after",
+  "key": "In your own words, what is the lithosphere? | rigid outer layer / upper mantle",
+  "pass": true,
+  "reason": "reviewed: answerable, clean",
+  "fixture": "h4_bullets_geology.txt",
+  "kind": "explain",
+  "q": "In your own words, what is the lithosphere?",
+  "ideal": "The lithosphere is the rigid outer layer of the Earth, made of the crust and upper mantle.",
+  "points": [
+   "rigid outer layer",
+   "upper mantle"
+  ]
+ },
+ {
+  "engine": "after",
+  "key": "In your own words, what are transform boundaries? | plates slide / horizontally",
+  "pass": true,
+  "reason": "reviewed: answerable, clean",
+  "fixture": "h4_bullets_geology.txt",
+  "kind": "explain",
+  "q": "In your own words, what are transform boundaries?",
+  "ideal": "Transform boundaries: plates slide past each other horizontally.",
+  "points": [
+   "plates slide",
+   "horizontally"
+  ]
+ },
+ {
+  "engine": "after",
+  "key": "Which key term completes this? _____ are evidence of seafloor spreading. | Mid-ocean ridges",
+  "pass": true,
+  "reason": "reviewed: answerable, clean",
+  "fixture": "h4_bullets_geology.txt",
+  "kind": "cloze",
+  "q": "Which key term completes this? _____ are evidence of seafloor spreading.",
+  "ideal": "mid-ocean ridges",
+  "points": [
+   "Mid-ocean ridges"
+  ]
+ },
+ {
+  "engine": "after",
+  "key": "Explain why volcanoes form at subduction zones. | sinking plate / surface",
+  "pass": true,
+  "reason": "reviewed: answerable, clean",
+  "fixture": "h4_bullets_geology.txt",
+  "kind": "why",
+  "q": "Explain why volcanoes form at subduction zones.",
+  "ideal": "Volcanoes form at subduction zones because the sinking plate melts and the magma rises to the surface.",
+  "points": [
+   "sinking plate",
+   "surface"
+  ]
+ },
+ {
+  "engine": "after",
+  "key": "Which concept is described here: “the rigid outer layer of the Earth, made of the crust and upper mantle”? |  | convergent boundaries / transform boundaries / lithosphere / divergent boundaries",
+  "pass": true,
+  "reason": "reviewed: answerable, clean",
+  "fixture": "h4_bullets_geology.txt",
+  "kind": "mc",
+  "q": "Which concept is described here: “the rigid outer layer of the Earth, made of the crust and upper mantle”?",
+  "ideal": "The lithosphere is the rigid outer layer of the Earth, made of the crust and upper mantle.",
+  "points": [],
+  "options": [
+   "convergent boundaries",
+   "transform boundaries",
+   "lithosphere",
+   "divergent boundaries"
+  ]
+ },
+ {
+  "engine": "after",
+  "key": "Which concept is described here: “plates slide past each other horizontally”? |  | divergent boundaries / mid-ocean ridges / Transform boundaries / lithosphere",
+  "pass": true,
+  "reason": "reviewed: answerable, clean",
+  "fixture": "h4_bullets_geology.txt",
+  "kind": "mc",
+  "q": "Which concept is described here: “plates slide past each other horizontally”?",
+  "ideal": "Transform boundaries: plates slide past each other horizontally.",
+  "points": [],
+  "options": [
+   "divergent boundaries",
+   "mid-ocean ridges",
+   "Transform boundaries",
+   "lithosphere"
+  ]
+ },
+ {
+  "engine": "after",
+  "key": "Which key term completes this? _____ are evidence of seafloor spreading. |  | convergent boundaries / divergent boundaries / transform boundaries / Mid-ocean ridges",
+  "pass": true,
+  "reason": "reviewed: answerable, clean",
+  "fixture": "h4_bullets_geology.txt",
+  "kind": "mc",
+  "q": "Which key term completes this? _____ are evidence of seafloor spreading.",
+  "ideal": "Mid-ocean ridges are evidence of seafloor spreading.",
+  "points": [],
+  "options": [
+   "convergent boundaries",
+   "divergent boundaries",
+   "transform boundaries",
+   "Mid-ocean ridges"
+  ]
+ },
+ {
+  "engine": "after",
+  "key": "Explain what transform boundaries are and why they matter. | plates slide / horizontally",
+  "pass": true,
+  "reason": "reviewed: answerable, clean",
+  "fixture": "h4_bullets_geology.txt",
+  "kind": "explain",
+  "q": "Explain what transform boundaries are and why they matter.",
+  "ideal": "Transform boundaries: plates slide past each other horizontally.",
+  "points": [
+   "plates slide",
+   "horizontally"
+  ]
+ },
+ {
+  "engine": "after",
+  "key": "Explain what the lithosphere is and why it matters. | rigid outer layer / upper mantle / earth",
+  "pass": true,
+  "reason": "reviewed: answerable, clean",
+  "fixture": "h4_bullets_geology.txt",
+  "kind": "explain",
+  "q": "Explain what the lithosphere is and why it matters.",
+  "ideal": "The lithosphere is the rigid outer layer of the Earth, made of the crust and upper mantle.",
+  "points": [
+   "rigid outer layer",
+   "upper mantle",
+   "earth"
+  ]
+ },
+ {
+  "engine": "after",
+  "key": "Explain why volcanoes form at subduction zones. | sinking plate / surface / magma",
+  "pass": true,
+  "reason": "reviewed: answerable, clean",
+  "fixture": "h4_bullets_geology.txt",
+  "kind": "why",
+  "q": "Explain why volcanoes form at subduction zones.",
+  "ideal": "Volcanoes form at subduction zones because the sinking plate melts and the magma rises to the surface.",
+  "points": [
+   "sinking plate",
+   "surface",
+   "magma"
+  ]
+ },
+ {
+  "engine": "after",
+  "key": "Which key term completes this? _____ are evidence of seafloor spreading. |  | Mid-ocean ridges / transform boundaries / divergent boundaries / convergent boundaries",
+  "pass": true,
+  "reason": "reviewed: answerable, clean",
+  "fixture": "h4_bullets_geology.txt",
+  "kind": "mc",
+  "q": "Which key term completes this? _____ are evidence of seafloor spreading.",
+  "ideal": "Mid-ocean ridges are evidence of seafloor spreading.",
+  "points": [],
+  "options": [
+   "Mid-ocean ridges",
+   "transform boundaries",
+   "divergent boundaries",
+   "convergent boundaries"
+  ]
+ },
+ {
+  "engine": "after",
+  "key": "Which concept is described here: “plates slide past each other horizontally”? |  | mid-ocean ridges / lithosphere / Transform boundaries / divergent boundaries",
+  "pass": true,
+  "reason": "reviewed: answerable, clean",
+  "fixture": "h4_bullets_geology.txt",
+  "kind": "mc",
+  "q": "Which concept is described here: “plates slide past each other horizontally”?",
+  "ideal": "Transform boundaries: plates slide past each other horizontally.",
+  "points": [],
+  "options": [
+   "mid-ocean ridges",
+   "lithosphere",
+   "Transform boundaries",
+   "divergent boundaries"
+  ]
+ },
+ {
+  "engine": "after",
+  "key": "Which concept is described here: “the rigid outer layer of the Earth, made of the crust and upper mantle”? |  | divergent boundaries / transform boundaries / lithosphere / convergent boundaries",
+  "pass": true,
+  "reason": "reviewed: answerable, clean",
+  "fixture": "h4_bullets_geology.txt",
+  "kind": "mc",
+  "q": "Which concept is described here: “the rigid outer layer of the Earth, made of the crust and upper mantle”?",
+  "ideal": "The lithosphere is the rigid outer layer of the Earth, made of the crust and upper mantle.",
+  "points": [],
+  "options": [
+   "divergent boundaries",
+   "transform boundaries",
+   "lithosphere",
+   "convergent boundaries"
+  ]
+ },
+ {
+  "engine": "after",
+  "key": "Explain what convergent boundaries are and why they matter. | plates move / denser oceanic plate",
+  "pass": true,
+  "reason": "reviewed: answerable, clean",
+  "fixture": "h4_bullets_geology.txt",
+  "kind": "explain",
+  "q": "Explain what convergent boundaries are and why they matter.",
+  "ideal": "Convergent boundaries: plates move toward each other. Convergent boundaries: the denser oceanic plate sinks beneath the continental plate in a subduction zone.",
+  "points": [
+   "plates move",
+   "denser oceanic plate"
+  ]
+ },
+ {
+  "engine": "after",
+  "key": "Which concept is described here: “plates move toward each other”? |  | Convergent boundaries / lithosphere / transform boundaries / divergent boundaries",
+  "pass": true,
+  "reason": "reviewed: answerable, clean",
+  "fixture": "h4_bullets_geology.txt",
+  "kind": "mc",
+  "q": "Which concept is described here: “plates move toward each other”?",
+  "ideal": "Convergent boundaries: plates move toward each other. Convergent boundaries: the denser oceanic plate sinks beneath the continental plate in a subduction zone.",
+  "points": [],
+  "options": [
+   "Convergent boundaries",
+   "lithosphere",
+   "transform boundaries",
+   "divergent boundaries"
+  ]
+ },
+ {
+  "engine": "after",
+  "key": "Which key term completes this? _____ are evidence of seafloor spreading. |  | transform boundaries / divergent boundaries / Mid-ocean ridges / convergent boundaries",
+  "pass": true,
+  "reason": "reviewed: answerable, clean",
+  "fixture": "h4_bullets_geology.txt",
+  "kind": "mc",
+  "q": "Which key term completes this? _____ are evidence of seafloor spreading.",
+  "ideal": "Mid-ocean ridges are evidence of seafloor spreading.",
+  "points": [],
+  "options": [
+   "transform boundaries",
+   "divergent boundaries",
+   "Mid-ocean ridges",
+   "convergent boundaries"
+  ]
+ },
+ {
+  "engine": "after",
+  "key": "Which concept is described here: “plates slide past each other horizontally”? |  | divergent boundaries / convergent boundaries / mid-ocean ridges / Transform boundaries",
+  "pass": true,
+  "reason": "reviewed: answerable, clean",
+  "fixture": "h4_bullets_geology.txt",
+  "kind": "mc",
+  "q": "Which concept is described here: “plates slide past each other horizontally”?",
+  "ideal": "Transform boundaries: plates slide past each other horizontally.",
+  "points": [],
+  "options": [
+   "divergent boundaries",
+   "convergent boundaries",
+   "mid-ocean ridges",
+   "Transform boundaries"
+  ]
+ },
+ {
+  "engine": "after",
+  "key": "Which concept is described here: “the rigid outer layer of the Earth, made of the crust and upper mantle”? |  | divergent boundaries / lithosphere / convergent boundaries / transform boundaries",
+  "pass": true,
+  "reason": "reviewed: answerable, clean",
+  "fixture": "h4_bullets_geology.txt",
+  "kind": "mc",
+  "q": "Which concept is described here: “the rigid outer layer of the Earth, made of the crust and upper mantle”?",
+  "ideal": "The lithosphere is the rigid outer layer of the Earth, made of the crust and upper mantle.",
+  "points": [],
+  "options": [
+   "divergent boundaries",
+   "lithosphere",
+   "convergent boundaries",
+   "transform boundaries"
+  ]
+ },
+ {
+  "engine": "before",
+  "key": "In your own words, what is genotype? | combination / organism",
+  "pass": true,
+  "reason": "reviewed: answerable",
+  "fixture": "h1_slides_genetics.txt",
+  "kind": "explain",
+  "q": "In your own words, what is genotype?",
+  "ideal": "Genotype: the combination of alleles an organism carries for a gene. Phenotype: the observable trait that results from the genotype and the environment.",
+  "points": [
+   "combination",
+   "organism"
+  ]
+ },
+ {
+  "engine": "before",
+  "key": "In your own words, what is phenotype? | observable trait / results",
+  "pass": true,
+  "reason": "reviewed: answerable",
+  "fixture": "h1_slides_genetics.txt",
+  "kind": "explain",
+  "q": "In your own words, what is phenotype?",
+  "ideal": "Phenotype: the observable trait that results from the genotype and the environment.",
+  "points": [
+   "observable trait",
+   "results"
+  ]
+ },
+ {
+  "engine": "before",
+  "key": "In your own words, what is a recessive allele? | expressed / copies",
+  "pass": true,
+  "reason": "reviewed: answerable",
+  "fixture": "h1_slides_genetics.txt",
+  "kind": "explain",
+  "q": "In your own words, what is a recessive allele?",
+  "ideal": "A recessive allele is only expressed when two copies are present. Heterozygous individuals carry two different alleles, so they can pass on a recessive allele without showing the trait.",
+  "points": [
+   "expressed",
+   "copies"
+  ]
+ },
+ {
+  "engine": "before",
+  "key": "What happens if both parents are carriers? | recessive trait / child",
+  "pass": true,
+  "reason": "reviewed: answerable",
+  "fixture": "h1_slides_genetics.txt",
+  "kind": "whatif",
+  "q": "What happens if both parents are carriers?",
+  "ideal": "If both parents are carriers, each child has a 25% chance of showing the recessive trait.",
+  "points": [
+   "recessive trait",
+   "child"
+  ]
+ },
+ {
+  "engine": "before",
+  "key": "In your own words, what is an allele? | different version / gene",
+  "pass": true,
+  "reason": "reviewed: answerable",
+  "fixture": "h1_slides_genetics.txt",
+  "kind": "explain",
+  "q": "In your own words, what is an allele?",
+  "ideal": "An allele is a different version of the same gene. Genotype: the combination of alleles an organism carries for a gene.",
+  "points": [
+   "different version",
+   "gene"
+  ]
+ },
+ {
+  "engine": "before",
+  "key": "Compare allele and recessive allele. How are they alike, and how are they different? | different version / gene / expressed / copies",
+  "pass": false,
+  "reason": "compares a term with a subset of itself",
+  "fixture": "h1_slides_genetics.txt",
+  "kind": "compare",
+  "q": "Compare allele and recessive allele. How are they alike, and how are they different?",
+  "ideal": "Allele: a different version of the same gene. Recessive allele: only expressed when two copies are present.",
+  "points": [
+   "different version",
+   "gene",
+   "expressed",
+   "copies"
+  ]
+ },
+ {
+  "engine": "before",
+  "key": "Explain what genotype is and why it matters. | combination / organism / gene",
+  "pass": true,
+  "reason": "reviewed: answerable",
+  "fixture": "h1_slides_genetics.txt",
+  "kind": "explain",
+  "q": "Explain what genotype is and why it matters.",
+  "ideal": "Genotype: the combination of alleles an organism carries for a gene. Phenotype: the observable trait that results from the genotype and the environment.",
+  "points": [
+   "combination",
+   "organism",
+   "gene"
+  ]
+ },
+ {
+  "engine": "before",
+  "key": "Explain what phenotype is and why it matters. | observable trait / results / environment",
+  "pass": true,
+  "reason": "reviewed: answerable",
+  "fixture": "h1_slides_genetics.txt",
+  "kind": "explain",
+  "q": "Explain what phenotype is and why it matters.",
+  "ideal": "Phenotype: the observable trait that results from the genotype and the environment.",
+  "points": [
+   "observable trait",
+   "results",
+   "environment"
+  ]
+ },
+ {
+  "engine": "before",
+  "key": "Explain what an allele is and why it matters. | different version / gene",
+  "pass": true,
+  "reason": "reviewed: answerable",
+  "fixture": "h1_slides_genetics.txt",
+  "kind": "explain",
+  "q": "Explain what an allele is and why it matters.",
+  "ideal": "An allele is a different version of the same gene. Genotype: the combination of alleles an organism carries for a gene.",
+  "points": [
+   "different version",
+   "gene"
+  ]
+ },
+ {
+  "engine": "before",
+  "key": "What happens if both parents are carriers? | recessive trait / child / chance",
+  "pass": true,
+  "reason": "reviewed: answerable",
+  "fixture": "h1_slides_genetics.txt",
+  "kind": "whatif",
+  "q": "What happens if both parents are carriers?",
+  "ideal": "If both parents are carriers, each child has a 25% chance of showing the recessive trait.",
+  "points": [
+   "recessive trait",
+   "child",
+   "chance"
+  ]
+ },
+ {
+  "engine": "before",
+  "key": "Explain what a recessive allele is and why it matters. | expressed / copies / present",
+  "pass": true,
+  "reason": "reviewed: answerable",
+  "fixture": "h1_slides_genetics.txt",
+  "kind": "explain",
+  "q": "Explain what a recessive allele is and why it matters.",
+  "ideal": "A recessive allele is only expressed when two copies are present. Heterozygous individuals carry two different alleles, so they can pass on a recessive allele without showing the trait.",
+  "points": [
+   "expressed",
+   "copies",
+   "present"
+  ]
+ },
+ {
+  "engine": "before",
+  "key": "Explain what a recessive allele is and why it matters. | expressed / copies / present / heterozygous individuals carry",
+  "pass": false,
+  "reason": "key ideas leak from the next definition",
+  "fixture": "h1_slides_genetics.txt",
+  "kind": "explain",
+  "q": "Explain what a recessive allele is and why it matters.",
+  "ideal": "A recessive allele is only expressed when two copies are present. Heterozygous individuals carry two different alleles, so they can pass on a recessive allele without showing the trait.",
+  "points": [
+   "expressed",
+   "copies",
+   "present",
+   "heterozygous individuals carry"
+  ]
+ },
+ {
+  "engine": "before",
+  "key": "Explain what genotype is and why it matters. | combination / organism / gene / observable trait",
+  "pass": false,
+  "reason": "key ideas leak from the next definition",
+  "fixture": "h1_slides_genetics.txt",
+  "kind": "explain",
+  "q": "Explain what genotype is and why it matters.",
+  "ideal": "Genotype: the combination of alleles an organism carries for a gene. Phenotype: the observable trait that results from the genotype and the environment.",
+  "points": [
+   "combination",
+   "organism",
+   "gene",
+   "observable trait"
+  ]
+ },
+ {
+  "engine": "before",
+  "key": "Which key term completes this? Newton's first _____ that an object stays at rest or keeps moving at constant velocity unless a net force acts on it. | law states",
+  "pass": false,
+  "reason": "cloze blanks a non-term (\"law states\")",
+  "fixture": "h2_prose_physics.txt",
+  "kind": "cloze",
+  "q": "Which key term completes this? Newton's first _____ that an object stays at rest or keeps moving at constant velocity unless a net force acts on it.",
+  "ideal": "law states",
+  "points": [
+   "law states"
+  ]
+ },
+ {
+  "engine": "before",
+  "key": "In your own words, what is inertia? | resist changes / tendency",
+  "pass": true,
+  "reason": "reviewed: answerable",
+  "fixture": "h2_prose_physics.txt",
+  "kind": "explain",
+  "q": "In your own words, what is inertia?",
+  "ideal": "Inertia is the tendency of an object to resist changes in its motion.",
+  "points": [
+   "resist changes",
+   "tendency"
+  ]
+ },
+ {
+  "engine": "before",
+  "key": "In your own words, what is momentum? | object's mass / product",
+  "pass": true,
+  "reason": "reviewed: answerable",
+  "fixture": "h2_prose_physics.txt",
+  "kind": "explain",
+  "q": "In your own words, what is momentum?",
+  "ideal": "Momentum is the product of an object's mass and velocity.",
+  "points": [
+   "object's mass",
+   "product"
+  ]
+ },
+ {
+  "engine": "before",
+  "key": "Explain why A heavier object needs a larger force to reach the same acceleration. | more mass",
+  "pass": false,
+  "reason": "mid-sentence capital (Explain why A heavier...)",
+  "fixture": "h2_prose_physics.txt",
+  "kind": "why",
+  "q": "Explain why A heavier object needs a larger force to reach the same acceleration.",
+  "ideal": "A heavier object needs a larger force to reach the same acceleration because it has more mass.",
+  "points": [
+   "more mass"
+  ]
+ },
+ {
+  "engine": "before",
+  "key": "Which key term completes this? Newton's second law states that the _____ on an object equals its mass times its acceleration. | net force",
+  "pass": true,
+  "reason": "reviewed: answerable",
+  "fixture": "h2_prose_physics.txt",
+  "kind": "cloze",
+  "q": "Which key term completes this? Newton's second law states that the _____ on an object equals its mass times its acceleration.",
+  "ideal": "net force",
+  "points": [
+   "net force"
+  ]
+ },
+ {
+  "engine": "before",
+  "key": "In your own words, what is friction? | relative motion / opposes",
+  "pass": true,
+  "reason": "reviewed: answerable",
+  "fixture": "h2_prose_physics.txt",
+  "kind": "explain",
+  "q": "In your own words, what is friction?",
+  "ideal": "Friction is a force that opposes the relative motion of two surfaces in contact.",
+  "points": [
+   "relative motion",
+   "opposes"
+  ]
+ },
+ {
+  "engine": "before",
+  "key": "Which key term completes this? Newton's first _____ that an object stays at rest or keeps moving at constant velocity unless a net force acts on it. |  | inertia / momentum / law states / friction",
+  "pass": false,
+  "reason": "cloze blanks a non-term (\"law states\")",
+  "fixture": "h2_prose_physics.txt",
+  "kind": "mc",
+  "q": "Which key term completes this? Newton's first _____ that an object stays at rest or keeps moving at constant velocity unless a net force acts on it.",
+  "ideal": "Newton's first law states that an object stays at rest or keeps moving at constant velocity unless a net force acts on it.",
+  "points": [],
+  "options": [
+   "inertia",
+   "momentum",
+   "law states",
+   "friction"
+  ]
+ },
+ {
+  "engine": "before",
+  "key": "Which concept is described here: “the tendency of an object to resist changes in its motion”? |  | Newton's / Momentum / law states / Inertia",
+  "pass": false,
+  "reason": "junk distractor (law states / Newton's)",
+  "fixture": "h2_prose_physics.txt",
+  "kind": "mc",
+  "q": "Which concept is described here: “the tendency of an object to resist changes in its motion”?",
+  "ideal": "Inertia is the tendency of an object to resist changes in its motion.",
+  "points": [],
+  "options": [
+   "Newton's",
+   "Momentum",
+   "law states",
+   "Inertia"
+  ]
+ },
+ {
+  "engine": "before",
+  "key": "Which concept is described here: “the product of an object's mass and velocity”? |  | Friction / Inertia / Momentum / law states",
+  "pass": false,
+  "reason": "junk distractor (law states / Newton's)",
+  "fixture": "h2_prose_physics.txt",
+  "kind": "mc",
+  "q": "Which concept is described here: “the product of an object's mass and velocity”?",
+  "ideal": "Momentum is the product of an object's mass and velocity.",
+  "points": [],
+  "options": [
+   "Friction",
+   "Inertia",
+   "Momentum",
+   "law states"
+  ]
+ },
+ {
+  "engine": "before",
+  "key": "Which key term completes this? Newton's second law states that the _____ on an object equals its mass times its acceleration. |  | momentum / net force / inertia / friction",
+  "pass": true,
+  "reason": "reviewed: answerable",
+  "fixture": "h2_prose_physics.txt",
+  "kind": "mc",
+  "q": "Which key term completes this? Newton's second law states that the _____ on an object equals its mass times its acceleration.",
+  "ideal": "Newton's second law states that the net force on an object equals its mass times its acceleration.",
+  "points": [],
+  "options": [
+   "momentum",
+   "net force",
+   "inertia",
+   "friction"
+  ]
+ },
+ {
+  "engine": "before",
+  "key": "Which concept is described here: “a force that opposes the relative motion of two surfaces in contact”? |  | Friction / Momentum / Inertia / law states",
+  "pass": false,
+  "reason": "junk distractor (law states / Newton's)",
+  "fixture": "h2_prose_physics.txt",
+  "kind": "mc",
+  "q": "Which concept is described here: “a force that opposes the relative motion of two surfaces in contact”?",
+  "ideal": "Friction is a force that opposes the relative motion of two surfaces in contact.",
+  "points": [],
+  "options": [
+   "Friction",
+   "Momentum",
+   "Inertia",
+   "law states"
+  ]
+ },
+ {
+  "engine": "before",
+  "key": "Explain what inertia is and why it matters. | resist changes / tendency / motion",
+  "pass": true,
+  "reason": "reviewed: answerable",
+  "fixture": "h2_prose_physics.txt",
+  "kind": "explain",
+  "q": "Explain what inertia is and why it matters.",
+  "ideal": "Inertia is the tendency of an object to resist changes in its motion.",
+  "points": [
+   "resist changes",
+   "tendency",
+   "motion"
+  ]
+ },
+ {
+  "engine": "before",
+  "key": "Explain what momentum is and why it matters. | object's mass / product / velocity",
+  "pass": true,
+  "reason": "reviewed: answerable",
+  "fixture": "h2_prose_physics.txt",
+  "kind": "explain",
+  "q": "Explain what momentum is and why it matters.",
+  "ideal": "Momentum is the product of an object's mass and velocity.",
+  "points": [
+   "object's mass",
+   "product",
+   "velocity"
+  ]
+ },
+ {
+  "engine": "before",
+  "key": "Explain what friction is and why it matters. | relative motion / opposes / surfaces",
+  "pass": true,
+  "reason": "reviewed: answerable",
+  "fixture": "h2_prose_physics.txt",
+  "kind": "explain",
+  "q": "Explain what friction is and why it matters.",
+  "ideal": "Friction is a force that opposes the relative motion of two surfaces in contact.",
+  "points": [
+   "relative motion",
+   "opposes",
+   "surfaces"
+  ]
+ },
+ {
+  "engine": "before",
+  "key": "Which concept is described here: “the tendency of an object to resist changes in its motion”? |  | Inertia / law states / Friction / Newton's",
+  "pass": false,
+  "reason": "junk distractor (law states / Newton's)",
+  "fixture": "h2_prose_physics.txt",
+  "kind": "mc",
+  "q": "Which concept is described here: “the tendency of an object to resist changes in its motion”?",
+  "ideal": "Inertia is the tendency of an object to resist changes in its motion.",
+  "points": [],
+  "options": [
+   "Inertia",
+   "law states",
+   "Friction",
+   "Newton's"
+  ]
+ },
+ {
+  "engine": "before",
+  "key": "Which key term completes this? Newton's second law states that the _____ on an object equals its mass times its acceleration. |  | friction / inertia / momentum / net force",
+  "pass": true,
+  "reason": "reviewed: answerable",
+  "fixture": "h2_prose_physics.txt",
+  "kind": "mc",
+  "q": "Which key term completes this? Newton's second law states that the _____ on an object equals its mass times its acceleration.",
+  "ideal": "Newton's second law states that the net force on an object equals its mass times its acceleration.",
+  "points": [],
+  "options": [
+   "friction",
+   "inertia",
+   "momentum",
+   "net force"
+  ]
+ },
+ {
+  "engine": "before",
+  "key": "Which key term completes this? Newton's first _____ that an object stays at rest or keeps moving at constant velocity unless a net force acts on it. |  | friction / inertia / law states / momentum",
+  "pass": false,
+  "reason": "cloze blanks a non-term (\"law states\")",
+  "fixture": "h2_prose_physics.txt",
+  "kind": "mc",
+  "q": "Which key term completes this? Newton's first _____ that an object stays at rest or keeps moving at constant velocity unless a net force acts on it.",
+  "ideal": "Newton's first law states that an object stays at rest or keeps moving at constant velocity unless a net force acts on it.",
+  "points": [],
+  "options": [
+   "friction",
+   "inertia",
+   "law states",
+   "momentum"
+  ]
+ },
+ {
+  "engine": "before",
+  "key": "Which concept is described here: “the product of an object's mass and velocity”? |  | Newton's / law states / Inertia / Momentum",
+  "pass": false,
+  "reason": "junk distractor (law states / Newton's)",
+  "fixture": "h2_prose_physics.txt",
+  "kind": "mc",
+  "q": "Which concept is described here: “the product of an object's mass and velocity”?",
+  "ideal": "Momentum is the product of an object's mass and velocity.",
+  "points": [],
+  "options": [
+   "Newton's",
+   "law states",
+   "Inertia",
+   "Momentum"
+  ]
+ },
+ {
+  "engine": "before",
+  "key": "Which concept is described here: “a force that opposes the relative motion of two surfaces in contact”? |  | Inertia / Momentum / Newton's / Friction",
+  "pass": false,
+  "reason": "junk distractor (law states / Newton's)",
+  "fixture": "h2_prose_physics.txt",
+  "kind": "mc",
+  "q": "Which concept is described here: “a force that opposes the relative motion of two surfaces in contact”?",
+  "ideal": "Friction is a force that opposes the relative motion of two surfaces in contact.",
+  "points": [],
+  "options": [
+   "Inertia",
+   "Momentum",
+   "Newton's",
+   "Friction"
+  ]
+ },
+ {
+  "engine": "before",
+  "key": "Which key term completes this? Newton's first _____ that an object stays at rest or keeps moving at constant velocity unless a net force acts on it. |  | momentum / friction / inertia / law states",
+  "pass": false,
+  "reason": "cloze blanks a non-term (\"law states\")",
+  "fixture": "h2_prose_physics.txt",
+  "kind": "mc",
+  "q": "Which key term completes this? Newton's first _____ that an object stays at rest or keeps moving at constant velocity unless a net force acts on it.",
+  "ideal": "Newton's first law states that an object stays at rest or keeps moving at constant velocity unless a net force acts on it.",
+  "points": [],
+  "options": [
+   "momentum",
+   "friction",
+   "inertia",
+   "law states"
+  ]
+ },
+ {
+  "engine": "before",
+  "key": "Which concept is described here: “the product of an object's mass and velocity”? |  | Friction / Newton's / Momentum / law states",
+  "pass": false,
+  "reason": "junk distractor (law states / Newton's)",
+  "fixture": "h2_prose_physics.txt",
+  "kind": "mc",
+  "q": "Which concept is described here: “the product of an object's mass and velocity”?",
+  "ideal": "Momentum is the product of an object's mass and velocity.",
+  "points": [],
+  "options": [
+   "Friction",
+   "Newton's",
+   "Momentum",
+   "law states"
+  ]
+ },
+ {
+  "engine": "before",
+  "key": "Which concept is described here: “the tendency of an object to resist changes in its motion”? |  | net force / Newton's / Inertia / law states",
+  "pass": false,
+  "reason": "junk distractor (law states / Newton's)",
+  "fixture": "h2_prose_physics.txt",
+  "kind": "mc",
+  "q": "Which concept is described here: “the tendency of an object to resist changes in its motion”?",
+  "ideal": "Inertia is the tendency of an object to resist changes in its motion.",
+  "points": [],
+  "options": [
+   "net force",
+   "Newton's",
+   "Inertia",
+   "law states"
+  ]
+ },
+ {
+  "engine": "before",
+  "key": "Which key term completes this? Newton's second law states that the _____ on an object equals its mass times its acceleration. |  | momentum / net force / friction / inertia",
+  "pass": true,
+  "reason": "reviewed: answerable",
+  "fixture": "h2_prose_physics.txt",
+  "kind": "mc",
+  "q": "Which key term completes this? Newton's second law states that the _____ on an object equals its mass times its acceleration.",
+  "ideal": "Newton's second law states that the net force on an object equals its mass times its acceleration.",
+  "points": [],
+  "options": [
+   "momentum",
+   "net force",
+   "friction",
+   "inertia"
+  ]
+ },
+ {
+  "engine": "before",
+  "key": "Which concept is described here: “a force that opposes the relative motion of two surfaces in contact”? |  | net force / Friction / Inertia / Newton's",
+  "pass": false,
+  "reason": "junk distractor (law states / Newton's)",
+  "fixture": "h2_prose_physics.txt",
+  "kind": "mc",
+  "q": "Which concept is described here: “a force that opposes the relative motion of two surfaces in contact”?",
+  "ideal": "Friction is a force that opposes the relative motion of two surfaces in contact.",
+  "points": [],
+  "options": [
+   "net force",
+   "Friction",
+   "Inertia",
+   "Newton's"
+  ]
+ },
+ {
+  "engine": "before",
+  "key": "In your own words, what is equity? | owners' claim / paid",
+  "pass": true,
+  "reason": "reviewed: answerable",
+  "fixture": "h3_slides_accounting_flat.txt",
+  "kind": "explain",
+  "q": "In your own words, what is equity?",
+  "ideal": "Equity is the owners' claim on the assets after all liabilities are paid. Revenue increases equity because it represents income earned from selling goods or services.",
+  "points": [
+   "owners' claim",
+   "paid"
+  ]
+ },
+ {
+  "engine": "before",
+  "key": "What happens if a company takes out a loan? | think-pair-share / 8th ed",
+  "pass": false,
+  "reason": "key ideas are tutorial furniture (think-pair-share, 8th ed)",
+  "fixture": "h3_slides_accounting_flat.txt",
+  "kind": "whatif",
+  "q": "What happens if a company takes out a loan?",
+  "ideal": "If a company takes out a loan, both assets and liabilities increase. .3 (Kimmel, 8th ed.) Think-pair-share:.",
+  "points": [
+   "think-pair-share",
+   "8th ed"
+  ]
+ },
+ {
+  "engine": "before",
+  "key": "In your own words, what is example? | balance sheet / specific date",
+  "pass": false,
+  "reason": "\"example\" treated as a concept",
+  "fixture": "h3_slides_accounting_flat.txt",
+  "kind": "explain",
+  "q": "In your own words, what is example?",
+  "ideal": "Example: Cash 5,000 + Inventory 2,000 = Loan 3,000 + Equity 4,000 The balance sheet shows a company's assets, liabilities and equity at a specific date.",
+  "points": [
+   "balance sheet",
+   "specific date"
+  ]
+ },
+ {
+  "engine": "before",
+  "key": "In your own words, what are liabilities? | accounts payable / obligations",
+  "pass": true,
+  "reason": "reviewed: answerable",
+  "fixture": "h3_slides_accounting_flat.txt",
+  "kind": "explain",
+  "q": "In your own words, what are liabilities?",
+  "ideal": "Liabilities are obligations the company must settle in the future, such as loans and accounts payable. Equity is the owners' claim on the assets after all liabilities are paid.",
+  "points": [
+   "accounts payable",
+   "obligations"
+  ]
+ },
+ {
+  "engine": "before",
+  "key": "What does revenue do? | represents income earned / selling goods",
+  "pass": false,
+  "reason": "answer key is \"represents...\" fragment",
+  "fixture": "h3_slides_accounting_flat.txt",
+  "kind": "effect",
+  "q": "What does revenue do?",
+  "ideal": "Revenue increases equity because it represents income earned from selling goods or services.",
+  "points": [
+   "represents income earned",
+   "selling goods"
+  ]
+ },
+ {
+  "engine": "before",
+  "key": "Explain what equity is and why it matters. | owners' claim / paid / assets",
+  "pass": true,
+  "reason": "reviewed: answerable",
+  "fixture": "h3_slides_accounting_flat.txt",
+  "kind": "explain",
+  "q": "Explain what equity is and why it matters.",
+  "ideal": "Equity is the owners' claim on the assets after all liabilities are paid. Revenue increases equity because it represents income earned from selling goods or services.",
+  "points": [
+   "owners' claim",
+   "paid",
+   "assets"
+  ]
+ },
+ {
+  "engine": "before",
+  "key": "Explain what example is and why it matters. | balance sheet / specific date / company's assets",
+  "pass": false,
+  "reason": "\"example\" treated as a concept",
+  "fixture": "h3_slides_accounting_flat.txt",
+  "kind": "explain",
+  "q": "Explain what example is and why it matters.",
+  "ideal": "Example: Cash 5,000 + Inventory 2,000 = Loan 3,000 + Equity 4,000 The balance sheet shows a company's assets, liabilities and equity at a specific date.",
+  "points": [
+   "balance sheet",
+   "specific date",
+   "company's assets"
+  ]
+ },
+ {
+  "engine": "before",
+  "key": "What does revenue do, and why does it matter? | represents income earned / selling goods / increases equity",
+  "pass": false,
+  "reason": "answer key is \"represents...\" fragment",
+  "fixture": "h3_slides_accounting_flat.txt",
+  "kind": "effect",
+  "q": "What does revenue do, and why does it matter?",
+  "ideal": "Revenue increases equity because it represents income earned from selling goods or services.",
+  "points": [
+   "represents income earned",
+   "selling goods",
+   "increases equity"
+  ]
+ },
+ {
+  "engine": "before",
+  "key": "Explain what liabilities are and why they matter. | accounts payable / obligations / settle",
+  "pass": true,
+  "reason": "reviewed: answerable",
+  "fixture": "h3_slides_accounting_flat.txt",
+  "kind": "explain",
+  "q": "Explain what liabilities are and why they matter.",
+  "ideal": "Liabilities are obligations the company must settle in the future, such as loans and accounts payable. Equity is the owners' claim on the assets after all liabilities are paid.",
+  "points": [
+   "accounts payable",
+   "obligations",
+   "settle"
+  ]
+ },
+ {
+  "engine": "before",
+  "key": "What happens if a company takes out a loan? | think-pair-share / 8th ed / kimmel",
+  "pass": false,
+  "reason": "key ideas are tutorial furniture (think-pair-share, 8th ed)",
+  "fixture": "h3_slides_accounting_flat.txt",
+  "kind": "whatif",
+  "q": "What happens if a company takes out a loan?",
+  "ideal": "If a company takes out a loan, both assets and liabilities increase. .3 (Kimmel, 8th ed.) Think-pair-share:.",
+  "points": [
+   "think-pair-share",
+   "8th ed",
+   "kimmel"
+  ]
+ },
+ {
+  "engine": "before",
+  "key": "Explain what equity is and why it matters. | owners' claim / paid / assets / represents income earned",
+  "pass": false,
+  "reason": "key ideas leak from the next definition",
+  "fixture": "h3_slides_accounting_flat.txt",
+  "kind": "explain",
+  "q": "Explain what equity is and why it matters.",
+  "ideal": "Equity is the owners' claim on the assets after all liabilities are paid. Revenue increases equity because it represents income earned from selling goods or services.",
+  "points": [
+   "owners' claim",
+   "paid",
+   "assets",
+   "represents income earned"
+  ]
+ },
+ {
+  "engine": "before",
+  "key": "Explain what liabilities are and why they matter. | accounts payable / obligations / settle / owners' claim",
+  "pass": false,
+  "reason": "key ideas leak from the next definition",
+  "fixture": "h3_slides_accounting_flat.txt",
+  "kind": "explain",
+  "q": "Explain what liabilities are and why they matter.",
+  "ideal": "Liabilities are obligations the company must settle in the future, such as loans and accounts payable. Equity is the owners' claim on the assets after all liabilities are paid.",
+  "points": [
+   "accounts payable",
+   "obligations",
+   "settle",
+   "owners' claim"
+  ]
+ },
+ {
+  "engine": "before",
+  "key": "In your own words, what are transform boundaries? | plates slide past / horizontally",
+  "pass": true,
+  "reason": "reviewed: answerable",
+  "fixture": "h4_bullets_geology.txt",
+  "kind": "explain",
+  "q": "In your own words, what are transform boundaries?",
+  "ideal": "Transform boundaries: plates slide past each other horizontally.",
+  "points": [
+   "plates slide past",
+   "horizontally"
+  ]
+ },
+ {
+  "engine": "before",
+  "key": "In your own words, what are Convergent boundaries? | plates move",
+  "pass": false,
+  "reason": "stray capital and a single verb key idea",
+  "fixture": "h4_bullets_geology.txt",
+  "kind": "explain",
+  "q": "In your own words, what are Convergent boundaries?",
+  "ideal": "Convergent boundaries: plates move toward each other. Convergent boundaries: the denser oceanic plate sinks beneath the continental plate in a subduction zone.",
+  "points": [
+   "plates move"
+  ]
+ },
+ {
+  "engine": "before",
+  "key": "What does convection currents in the mantle do? | drive / movement",
+  "pass": false,
+  "reason": "ungrammatical (does convection currents)",
+  "fixture": "h4_bullets_geology.txt",
+  "kind": "effect",
+  "q": "What does convection currents in the mantle do?",
+  "ideal": "Convection currents in the mantle drive the movement of the plates.",
+  "points": [
+   "drive",
+   "movement"
+  ]
+ },
+ {
+  "engine": "before",
+  "key": "In your own words, what is the lithosphere? | rigid outer layer / upper mantle",
+  "pass": true,
+  "reason": "reviewed: answerable",
+  "fixture": "h4_bullets_geology.txt",
+  "kind": "explain",
+  "q": "In your own words, what is the lithosphere?",
+  "ideal": "The lithosphere is the rigid outer layer of the Earth, made of the crust and upper mantle.",
+  "points": [
+   "rigid outer layer",
+   "upper mantle"
+  ]
+ },
+ {
+  "engine": "before",
+  "key": "In your own words, what are mid-ocean ridges? | seafloor spreading / evidence",
+  "pass": true,
+  "reason": "reviewed: answerable",
+  "fixture": "h4_bullets_geology.txt",
+  "kind": "explain",
+  "q": "In your own words, what are mid-ocean ridges?",
+  "ideal": "Mid-ocean ridges are evidence of seafloor spreading.",
+  "points": [
+   "seafloor spreading",
+   "evidence"
+  ]
+ },
+ {
+  "engine": "before",
+  "key": "Which key term completes this? Volcanoes form at subduction zones because the sinking plate melts and the _____ to the surface. | magma rises",
+  "pass": false,
+  "reason": "cloze blanks a clause (magma rises)",
+  "fixture": "h4_bullets_geology.txt",
+  "kind": "cloze",
+  "q": "Which key term completes this? Volcanoes form at subduction zones because the sinking plate melts and the _____ to the surface.",
+  "ideal": "magma rises",
+  "points": [
+   "magma rises"
+  ]
+ },
+ {
+  "engine": "before",
+  "key": "Which concept is described here: “plates slide past each other horizontally”? |  | boundaries plates / Divergent boundaries / plates move / Transform boundaries",
+  "pass": false,
+  "reason": "junk distractor (boundaries plates / plates move / magma rises)",
+  "fixture": "h4_bullets_geology.txt",
+  "kind": "mc",
+  "q": "Which concept is described here: “plates slide past each other horizontally”?",
+  "ideal": "Transform boundaries: plates slide past each other horizontally.",
+  "points": [],
+  "options": [
+   "boundaries plates",
+   "Divergent boundaries",
+   "plates move",
+   "Transform boundaries"
+  ]
+ },
+ {
+  "engine": "before",
+  "key": "Which concept is described here: “plates move toward each other”? |  | Mid-ocean ridges / Transform boundaries / Convergent boundaries / Divergent boundaries",
+  "pass": false,
+  "reason": "junk distractor (boundaries plates / plates move / magma rises)",
+  "fixture": "h4_bullets_geology.txt",
+  "kind": "mc",
+  "q": "Which concept is described here: “plates move toward each other”?",
+  "ideal": "Convergent boundaries: plates move toward each other. Convergent boundaries: the denser oceanic plate sinks beneath the continental plate in a subduction zone.",
+  "points": [],
+  "options": [
+   "Mid-ocean ridges",
+   "Transform boundaries",
+   "Convergent boundaries",
+   "Divergent boundaries"
+  ]
+ },
+ {
+  "engine": "before",
+  "key": "Which concept is described here: “the rigid outer layer of the Earth, made of the crust and upper mantle”? |  | convergent boundaries / transform boundaries / boundaries plates / lithosphere",
+  "pass": false,
+  "reason": "junk distractor (boundaries plates / plates move / magma rises)",
+  "fixture": "h4_bullets_geology.txt",
+  "kind": "mc",
+  "q": "Which concept is described here: “the rigid outer layer of the Earth, made of the crust and upper mantle”?",
+  "ideal": "The lithosphere is the rigid outer layer of the Earth, made of the crust and upper mantle.",
+  "points": [],
+  "options": [
+   "convergent boundaries",
+   "transform boundaries",
+   "boundaries plates",
+   "lithosphere"
+  ]
+ },
+ {
+  "engine": "before",
+  "key": "Which concept is described here: “evidence of seafloor spreading”? |  | plates move / Mid-ocean ridges / magma rises / boundaries plates",
+  "pass": false,
+  "reason": "junk distractor (boundaries plates / plates move / magma rises)",
+  "fixture": "h4_bullets_geology.txt",
+  "kind": "mc",
+  "q": "Which concept is described here: “evidence of seafloor spreading”?",
+  "ideal": "Mid-ocean ridges are evidence of seafloor spreading.",
+  "points": [],
+  "options": [
+   "plates move",
+   "Mid-ocean ridges",
+   "magma rises",
+   "boundaries plates"
+  ]
+ },
+ {
+  "engine": "before",
+  "key": "Which key term completes this? Volcanoes form at subduction zones because the sinking plate melts and the _____ to the surface. |  | magma rises / plates move / transform boundaries / divergent boundaries",
+  "pass": false,
+  "reason": "cloze blanks a clause (magma rises)",
+  "fixture": "h4_bullets_geology.txt",
+  "kind": "mc",
+  "q": "Which key term completes this? Volcanoes form at subduction zones because the sinking plate melts and the _____ to the surface.",
+  "ideal": "Volcanoes form at subduction zones because the sinking plate melts and the magma rises to the surface.",
+  "points": [],
+  "options": [
+   "magma rises",
+   "plates move",
+   "transform boundaries",
+   "divergent boundaries"
+  ]
+ },
+ {
+  "engine": "before",
+  "key": "Explain what the lithosphere is and why it matters. | rigid outer layer / upper mantle / earth",
+  "pass": true,
+  "reason": "reviewed: answerable",
+  "fixture": "h4_bullets_geology.txt",
+  "kind": "explain",
+  "q": "Explain what the lithosphere is and why it matters.",
+  "ideal": "The lithosphere is the rigid outer layer of the Earth, made of the crust and upper mantle.",
+  "points": [
+   "rigid outer layer",
+   "upper mantle",
+   "earth"
+  ]
+ },
+ {
+  "engine": "before",
+  "key": "Explain what mid-ocean ridges are and why they matter. | seafloor spreading / evidence",
+  "pass": true,
+  "reason": "reviewed: answerable",
+  "fixture": "h4_bullets_geology.txt",
+  "kind": "explain",
+  "q": "Explain what mid-ocean ridges are and why they matter.",
+  "ideal": "Mid-ocean ridges are evidence of seafloor spreading.",
+  "points": [
+   "seafloor spreading",
+   "evidence"
+  ]
+ },
+ {
+  "engine": "before",
+  "key": "Explain why volcanoes form at subduction zones. | sinking plate melts / magma rises / surface",
+  "pass": true,
+  "reason": "reviewed: answerable",
+  "fixture": "h4_bullets_geology.txt",
+  "kind": "why",
+  "q": "Explain why volcanoes form at subduction zones.",
+  "ideal": "Volcanoes form at subduction zones because the sinking plate melts and the magma rises to the surface.",
+  "points": [
+   "sinking plate melts",
+   "magma rises",
+   "surface"
+  ]
+ },
+ {
+  "engine": "before",
+  "key": "Explain what Convergent boundaries are and why they matter. | plates move",
+  "pass": false,
+  "reason": "stray capital and a single verb key idea",
+  "fixture": "h4_bullets_geology.txt",
+  "kind": "explain",
+  "q": "Explain what Convergent boundaries are and why they matter.",
+  "ideal": "Convergent boundaries: plates move toward each other. Convergent boundaries: the denser oceanic plate sinks beneath the continental plate in a subduction zone.",
+  "points": [
+   "plates move"
+  ]
+ },
+ {
+  "engine": "before",
+  "key": "Explain what transform boundaries are and why they matter. | plates slide past / horizontally",
+  "pass": true,
+  "reason": "reviewed: answerable",
+  "fixture": "h4_bullets_geology.txt",
+  "kind": "explain",
+  "q": "Explain what transform boundaries are and why they matter.",
+  "ideal": "Transform boundaries: plates slide past each other horizontally.",
+  "points": [
+   "plates slide past",
+   "horizontally"
+  ]
+ },
+ {
+  "engine": "before",
+  "key": "What does convection currents in the mantle do, and why does it matter? | drive / movement / plates",
+  "pass": false,
+  "reason": "ungrammatical (does convection currents)",
+  "fixture": "h4_bullets_geology.txt",
+  "kind": "effect",
+  "q": "What does convection currents in the mantle do, and why does it matter?",
+  "ideal": "Convection currents in the mantle drive the movement of the plates.",
+  "points": [
+   "drive",
+   "movement",
+   "plates"
+  ]
+ },
+ {
+  "engine": "before",
+  "key": "Which concept is described here: “the rigid outer layer of the Earth, made of the crust and upper mantle”? |  | transform boundaries / lithosphere / divergent boundaries / boundaries plates",
+  "pass": false,
+  "reason": "junk distractor (boundaries plates / plates move / magma rises)",
+  "fixture": "h4_bullets_geology.txt",
+  "kind": "mc",
+  "q": "Which concept is described here: “the rigid outer layer of the Earth, made of the crust and upper mantle”?",
+  "ideal": "The lithosphere is the rigid outer layer of the Earth, made of the crust and upper mantle.",
+  "points": [],
+  "options": [
+   "transform boundaries",
+   "lithosphere",
+   "divergent boundaries",
+   "boundaries plates"
+  ]
+ },
+ {
+  "engine": "before",
+  "key": "Which concept is described here: “evidence of seafloor spreading”? |  | magma rises / plates move / Mid-ocean ridges / boundaries plates",
+  "pass": false,
+  "reason": "junk distractor (boundaries plates / plates move / magma rises)",
+  "fixture": "h4_bullets_geology.txt",
+  "kind": "mc",
+  "q": "Which concept is described here: “evidence of seafloor spreading”?",
+  "ideal": "Mid-ocean ridges are evidence of seafloor spreading.",
+  "points": [],
+  "options": [
+   "magma rises",
+   "plates move",
+   "Mid-ocean ridges",
+   "boundaries plates"
+  ]
+ },
+ {
+  "engine": "before",
+  "key": "Which concept is described here: “plates move toward each other”? |  | magma rises / lithosphere / Transform boundaries / Convergent boundaries",
+  "pass": false,
+  "reason": "junk distractor (boundaries plates / plates move / magma rises)",
+  "fixture": "h4_bullets_geology.txt",
+  "kind": "mc",
+  "q": "Which concept is described here: “plates move toward each other”?",
+  "ideal": "Convergent boundaries: plates move toward each other. Convergent boundaries: the denser oceanic plate sinks beneath the continental plate in a subduction zone.",
+  "points": [],
+  "options": [
+   "magma rises",
+   "lithosphere",
+   "Transform boundaries",
+   "Convergent boundaries"
+  ]
+ },
+ {
+  "engine": "before",
+  "key": "Which concept is described here: “plates slide past each other horizontally”? |  | Mid-ocean ridges / magma rises / plates move / Transform boundaries",
+  "pass": false,
+  "reason": "junk distractor (boundaries plates / plates move / magma rises)",
+  "fixture": "h4_bullets_geology.txt",
+  "kind": "mc",
+  "q": "Which concept is described here: “plates slide past each other horizontally”?",
+  "ideal": "Transform boundaries: plates slide past each other horizontally.",
+  "points": [],
+  "options": [
+   "Mid-ocean ridges",
+   "magma rises",
+   "plates move",
+   "Transform boundaries"
+  ]
+ },
+ {
+  "engine": "before",
+  "key": "Explain what Convergent boundaries are and why they matter. | plates move / denser oceanic plate",
+  "pass": true,
+  "reason": "reviewed: answerable",
+  "fixture": "h4_bullets_geology.txt",
+  "kind": "explain",
+  "q": "Explain what Convergent boundaries are and why they matter.",
+  "ideal": "Convergent boundaries: plates move toward each other. Convergent boundaries: the denser oceanic plate sinks beneath the continental plate in a subduction zone.",
+  "points": [
+   "plates move",
+   "denser oceanic plate"
+  ]
+ },
+ {
+  "engine": "before",
+  "key": "Which concept is described here: “evidence of seafloor spreading”? |  | Mid-ocean ridges / boundaries plates / Transform boundaries / Divergent boundaries",
+  "pass": true,
+  "reason": "reviewed: answerable",
+  "fixture": "h4_bullets_geology.txt",
+  "kind": "mc",
+  "q": "Which concept is described here: “evidence of seafloor spreading”?",
+  "ideal": "Mid-ocean ridges are evidence of seafloor spreading.",
+  "points": [],
+  "options": [
+   "Mid-ocean ridges",
+   "boundaries plates",
+   "Transform boundaries",
+   "Divergent boundaries"
+  ]
+ },
+ {
+  "engine": "before",
+  "key": "Which concept is described here: “the rigid outer layer of the Earth, made of the crust and upper mantle”? |  | lithosphere / magma rises / convergent boundaries / boundaries plates",
+  "pass": true,
+  "reason": "reviewed: answerable",
+  "fixture": "h4_bullets_geology.txt",
+  "kind": "mc",
+  "q": "Which concept is described here: “the rigid outer layer of the Earth, made of the crust and upper mantle”?",
+  "ideal": "The lithosphere is the rigid outer layer of the Earth, made of the crust and upper mantle.",
+  "points": [],
+  "options": [
+   "lithosphere",
+   "magma rises",
+   "convergent boundaries",
+   "boundaries plates"
+  ]
+ },
+ {
+  "engine": "before",
+  "key": "Which concept is described here: “plates move toward each other”? |  | magma rises / lithosphere / Convergent boundaries / Transform boundaries",
+  "pass": true,
+  "reason": "reviewed: answerable",
+  "fixture": "h4_bullets_geology.txt",
+  "kind": "mc",
+  "q": "Which concept is described here: “plates move toward each other”?",
+  "ideal": "Convergent boundaries: plates move toward each other. Convergent boundaries: the denser oceanic plate sinks beneath the continental plate in a subduction zone.",
+  "points": [],
+  "options": [
+   "magma rises",
+   "lithosphere",
+   "Convergent boundaries",
+   "Transform boundaries"
+  ]
+ },
+ {
+  "engine": "before",
+  "key": "Which concept is described here: “plates slide past each other horizontally”? |  | Transform boundaries / magma rises / plates move / boundaries plates",
+  "pass": true,
+  "reason": "reviewed: answerable",
+  "fixture": "h4_bullets_geology.txt",
+  "kind": "mc",
+  "q": "Which concept is described here: “plates slide past each other horizontally”?",
+  "ideal": "Transform boundaries: plates slide past each other horizontally.",
+  "points": [],
+  "options": [
+   "Transform boundaries",
+   "magma rises",
+   "plates move",
+   "boundaries plates"
+  ]
+ }
+]

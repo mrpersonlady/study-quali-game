@@ -1,0 +1,128 @@
+CPSC 313 Operating Systems Lecture 6 Processes, Threads & CPU Scheduling Winter 2026
+
+Roadmap
+what is a process → process states → context switch → threads → scheduling algorithms → synchroniza-
+tion preview
+2
+
+Why an OS?
+• The operating system manages hardware resources and gives each program
+the illusion of having the machine to itself
+• Key resources: CPU time, memory, I/O devices
+• The OS provides protection so that one program cannot corrupt another
+3
+
+Processes
+• A process is a program in execution, with its own address space, registers and open files
+• The OS keeps each process's information in a process control block (PCB)
+• Processes are isolated from each other for protection
+4
+
+PCB contents: PID | state | program counter | registers | memory limits | open files list | scheduling priority
+5
+
+Process states
+New → Ready → Running → Waiting → Terminated
+• A running process moves to waiting when it requests I/O
+• When the I/O completes it moves back to ready, not straight to running
+• The scheduler chooses which ready process runs next
+6
+
+Context switch
+• A context switch saves the state of the running process in its PCB and loads the state of the next one
+• Context switches are pure overhead: no useful work is done during the switch
+• Typical cost: a few microseconds
+7
+
+Process creation (UNIX)
+fork() creates a copy of the calling process; exec() replaces its program
+$ ps -ef | grep chrome
+8
+
+Threads
+• A thread is a unit of execution inside a process
+• Threads in the same process share memory and open files but each has its own stack and registers
+• Creating and switching threads is cheaper than for processes
+9
+
+Why use threads?
+• Responsiveness: one thread can handle the user interface while another does work
+• Resource sharing: threads share data easily
+• Multicore use: threads can run in parallel on different cores
+• Risk: shared data can be corrupted if threads are not synchronized
+10
+
+CPU scheduling
+• CPU scheduling decides which ready process gets the CPU next
+• Goal: keep the CPU busy while giving fast response and fair treatment
+• Most processes alternate between CPU bursts and I/O bursts
+11
+
+Scheduling criteria
+CPU utilization ↑ Throughput ↑ Turnaround time ↓ Waiting time ↓ Response time ↓
+• These goals conflict, so every scheduler is a trade-off
+12
+
+Preemptive vs non-preemptive
+• Non-preemptive scheduling lets a process run until it blocks or finishes
+• Preemptive scheduling can interrupt a running process, for example when its time slice ends
+• Preemption gives better response time for interactive systems but adds context-switch overhead
+13
+
+First-Come, First-Served (FCFS)
+• Runs processes in order of arrival
+• Simple, but short jobs can wait behind a long job (convoy effect)
+• Average waiting time can be very high
+14
+
+FCFS example P1=24ms P2=3ms P3=3ms
+order P1,P2,P3 avg wait = (0+24+27)/3 = 17 ms
+order P2,P3,P1 avg wait = (0+3+6)/3 = 3 ms
+15
+
+Shortest Job First (SJF)
+• Runs the process with the shortest next CPU burst
+• SJF gives the minimum average waiting time
+• But the length of the next burst must be predicted, and long jobs can starve
+16
+
+Round Robin (RR)
+• Each process gets a small time slice (quantum), then goes to the back of the ready queue
+• Good response time and fairness for interactive users
+• If the quantum is too large RR behaves like FCFS; if too small, context-switch overhead dominates
+• Rule of thumb: 80% of CPU bursts should be shorter than the quantum
+17
+
+Priority scheduling
+• Each process has a priority and the highest priority runs first
+• Problem: starvation of low-priority processes
+• Solution: aging gradually raises the priority of processes that wait a long time
+18
+
+Multilevel feedback queue
+• Several queues with different priorities and quanta
+• Processes that use a lot of CPU move to lower queues; interactive processes stay high
+• Used by real systems because it adapts to process behaviour without knowing burst lengths
+• Linux CFS (Completely Fair Scheduler) uses a red-black tree instead
+19
+
+Multicore scheduling
+• Each core can have its own run queue
+• Load balancing moves processes from busy cores to idle ones
+• Processor affinity: keeping a process on the same core keeps its cache warm
+20
+
+Concurrency preview
+• When threads share data, the result can depend on timing: a race condition
+• A critical section is code that accesses shared data and must not be run by two threads at once
+• Locks (mutexes) enforce mutual exclusion
+• Deadlock can occur when threads wait for each other's locks forever
+21
+
+Summary
+• Processes isolate running programs; threads share a process's resources for cheaper concurrency
+• The scheduler moves processes between ready and running to balance utilization, response time and fairness
+• FCFS, SJF, RR, priority and MLFQ make different trade-offs
+• Shared data requires synchronization to avoid race conditions
+22
+Assignment 2 due Friday 11:59pm — submit on GitLab

@@ -1,0 +1,13 @@
+{
+ "title": "The immune system",
+ "messy": false,
+ "themes": [
+  {"name": "Innate vs adaptive immunity", "keys": ["innate immunity", "adaptive immunity", "immune system", "innate", "adaptive"], "summary": "The innate branch is a fast, non-specific first defence, while the adaptive branch is slower, specific and has memory; they cooperate.", "slides": [3, 4, 9, 23]},
+  {"name": "Innate defences: barriers, phagocytes, inflammation, fever", "keys": ["barriers", "phagocytes", "inflammation", "fever", "natural killer cells", "neutrophils", "macrophages", "histamine"], "summary": "Barriers block entry, phagocytes engulf pathogens, and inflammation and fever bring and boost defences at the infection site.", "slides": [5, 6, 7, 8]},
+  {"name": "Lymphocytes: B cells, antibodies and T cells", "keys": ["b cells", "t cells", "antibodies", "helper t cells", "cytotoxic t cells", "plasma cells", "lymphocytes", "antigen"], "summary": "B cells become plasma cells that secrete antibodies, helper T cells coordinate the response and cytotoxic T cells kill infected cells.", "slides": [10, 11, 12, 13, 14]},
+  {"name": "Immunological memory and vaccines", "keys": ["immunological memory", "memory cells", "secondary response", "primary response", "vaccine", "vaccines", "herd immunity", "active immunity", "passive immunity"], "summary": "Memory cells make the secondary response faster and stronger, which vaccines exploit by triggering a harmless primary response; herd immunity protects others.", "slides": [15, 16, 17, 18, 23]},
+  {"name": "Immune disorders", "keys": ["immune disorders", "allergies", "autoimmune", "immunodeficiency", "hiv", "anaphylaxis"], "summary": "Disorders arise when the immune response is excessive (allergies), misdirected at self (autoimmunity) or weakened (immunodeficiency such as HIV).", "slides": [20, 21, 23]}
+ ],
+ "core": ["innate immunity", "adaptive immunity", "pathogen", "antigen", "antibodies", "b cells", "t cells", "helper t cells", "cytotoxic t cells", "plasma cells", "phagocytes", "inflammation", "fever", "cytokines", "memory cells", "primary response", "secondary response", "vaccine", "herd immunity", "active immunity", "passive immunity", "allergies", "autoimmune diseases", "immunodeficiency", "mhc", "natural killer cells", "regulatory t cells"],
+ "trivia": ["igg", "igm", "iga", "ige", "igd", "cd4", "cd8", "rubor", "calor", "measles", "95%", "hpv", "2007", "canada", "lysozyme", "thymus", "bone marrow", "epinephrine", "rheumatoid arthritis", "type 1 diabetes", "1–2 weeks", "nursing", "normal flora"]
+}

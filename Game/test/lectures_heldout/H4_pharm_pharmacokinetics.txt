@@ -1,0 +1,113 @@
+PHRM 210 – Principles of Pharmacology    Module 3    Pharmacokinetics: What the Body Does to the Drug
+
+Module 3 learning outcomes
+-Describe the four processes of pharmacokinetics (ADME)
+-Explain factors that affect absorption and distribution
+-Explain how drugs are metabolized and eliminated
+-Use half-life to predict dosing schedules
+2
+
+Pharmacokinetics vs pharmacodynamics
+Pharmacokinetics = what the body does to the drug (absorption, distribution, metabolism, excretion)
+Pharmacodynamics = what the drug does to the body (receptors, effects)
+3
+
+ABSORPTION
+-Absorption is the movement of a drug from the site of administration into the bloodstream
+-Most drugs cross membranes by passive diffusion, so small, lipid-soluble, un-ionized drugs are absorbed best
+-Routes: oral, IV, IM, subcutaneous, inhaled, transdermal
+4
+
+Bioavailability
+-Bioavailability (F) is the fraction of a dose that reaches the systemic circulation unchanged
+-IV drugs have 100% bioavailability
+-Oral drugs often have lower bioavailability because of incomplete absorption and first-pass metabolism
+5
+
+First-pass effect
+-Drugs absorbed from the gut travel to the liver through the portal vein before reaching the rest of the body
+-The liver can metabolize much of the drug before it reaches the circulation
+-e.g. oral nitroglycerin ~ <10% bioavailable → given sublingually instead
+6
+
+Factors affecting absorption
+-Blood flow to the site of absorption
+-Surface area (small intestine is very large)
+-pH and ionization: weak acids are absorbed better in acidic environments
+-Food in the stomach can slow or reduce absorption
+7
+
+DISTRIBUTION
+-Distribution is the movement of drug from the blood into tissues
+-Depends on blood flow, ability to cross membranes and binding to plasma proteins
+-Only unbound (free) drug can leave the blood and act on tissues
+8
+
+Protein binding
+-Many drugs bind to albumin
+-If two highly bound drugs compete for albumin, the free level of one can rise, increasing its effect and toxicity (e.g. warfarin)
+9
+
+Barriers
+-The blood–brain barrier blocks many drugs from entering the brain; only lipid-soluble drugs cross easily
+-The placenta lets many drugs reach the fetus
+10
+
+Volume of distribution
+Vd = amount of drug in body / plasma concentration
+-A large Vd means the drug is mostly in tissues rather than plasma
+11
+
+METABOLISM
+-Metabolism (biotransformation) converts drugs into more water-soluble forms that are easier to excrete
+-Occurs mainly in the liver
+-Phase I reactions (oxidation, often by cytochrome P450 enzymes) and Phase II reactions (conjugation)
+-Some drugs are prodrugs, activated by metabolism (e.g. codeine → morphine)
+12
+
+Enzyme induction and inhibition
+-Some drugs induce P450 enzymes, speeding the metabolism of other drugs and lowering their levels
+-Others inhibit P450 enzymes, raising levels of other drugs and risking toxicity
+-Grapefruit juice inhibits CYP3A4
+-This is a major cause of drug–drug interactions
+13
+
+Factors affecting metabolism
+-Age: infants and older adults metabolize drugs more slowly
+-Liver disease reduces metabolism
+-Genetics: some people are fast or slow metabolizers
+14
+
+EXCRETION
+-Excretion removes drugs from the body, mainly through the kidneys in urine
+-Kidney function declines with age and disease, so drugs can accumulate
+-Other routes: bile/feces, lungs, breast milk, sweat
+15
+
+Half-life
+-Half-life (t½) is the time for the plasma concentration of a drug to fall by half
+-It takes about 4–5 half-lives to eliminate a drug almost completely
+-It also takes about 4–5 half-lives of regular dosing to reach steady state
+16
+
+Steady state and dosing
+-Steady state is reached when the amount of drug given equals the amount eliminated
+-Drugs with short half-lives must be given more often
+-A loading dose can reach therapeutic levels quickly for drugs with long half-lives
+17
+
+Therapeutic range
+-The therapeutic range lies between the minimum effective concentration and the toxic concentration
+-Drugs with a narrow therapeutic index (e.g. digoxin, lithium) need careful monitoring of blood levels
+18
+
+Clinical case
+Mr. K, 82, on digoxin, develops nausea and visual changes. Creatinine clearance 30 mL/min. → reduced renal excretion → digoxin toxicity
+19
+
+Summary
+-Pharmacokinetics describes absorption, distribution, metabolism and excretion
+-Bioavailability, protein binding and barriers determine how much drug reaches its site of action
+-The liver metabolizes drugs and the kidneys excrete them; impairment of either raises drug levels
+-Half-life determines dosing frequency and time to steady state
+20

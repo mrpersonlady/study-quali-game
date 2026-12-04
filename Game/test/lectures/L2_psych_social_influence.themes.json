@@ -1,0 +1,13 @@
+{
+ "title": "Social influence",
+ "messy": false,
+ "themes": [
+  {"name": "Power of the situation / what social influence is", "keys": ["social influence", "situation", "fundamental attribution error"], "summary": "Other people shape our thoughts and behaviour, and situations are often more powerful than personality.", "slides": [3, 4, 23, 24]},
+  {"name": "Conformity and why people conform", "keys": ["conformity", "conform", "normative influence", "informational influence"], "summary": "People change behaviour to match a group because of normative and informational influence, affected by group size, unanimity and public responses.", "slides": [5, 6, 7, 8, 24]},
+  {"name": "Obedience to authority", "keys": ["obedience", "obey", "authority"], "summary": "People often follow orders from authority figures, especially when responsibility is shifted, demands escalate gradually and the authority seems legitimate.", "slides": [9, 10, 11, 12, 13]},
+  {"name": "Compliance and persuasion", "keys": ["compliance", "persuasion", "elaboration likelihood model", "central route", "peripheral route", "foot-in-the-door", "door-in-the-face", "reciprocity"], "summary": "Requests and messages change behaviour and attitudes through consistency, reciprocity, and central or peripheral routes to persuasion.", "slides": [14, 15, 16, 17, 18]},
+  {"name": "Group processes", "keys": ["group processes", "groupthink", "social facilitation", "social loafing", "group polarization", "deindividuation", "group"], "summary": "Groups change individual performance and decisions through facilitation, loafing, polarization, groupthink and deindividuation.", "slides": [19, 20, 21, 22]}
+ ],
+ "core": ["conformity", "obedience", "compliance", "persuasion", "normative influence", "informational influence", "central route", "peripheral route", "foot-in-the-door", "door-in-the-face", "reciprocity", "social facilitation", "social loafing", "group polarization", "groupthink", "deindividuation", "fundamental attribution error", "elaboration likelihood model", "social influence"],
+ "trivia": ["asch", "1951", "milgram", "1963", "450", "65%", "75%", "37%", "burger", "2009", "150 volts", "yale", "lab coat", "bay of pigs", "1961", "car ads", "soft-drink", "chapter 13", "brightspace", "12 of 18"]
+}

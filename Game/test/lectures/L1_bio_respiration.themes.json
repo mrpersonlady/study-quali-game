@@ -1,0 +1,13 @@
+{
+ "title": "Cellular respiration",
+ "messy": true,
+ "themes": [
+  {"name": "Purpose of respiration / ATP as energy currency", "keys": ["cellular respiration", "respiration", "atp"], "summary": "Cells need ATP for work, and cellular respiration releases energy from glucose gradually and stores it in ATP.", "slides": [3, 4, 15, 16, 24]},
+  {"name": "Stages of aerobic respiration", "keys": ["glycolysis", "krebs cycle", "pyruvate oxidation", "stages", "citric acid cycle"], "summary": "Glucose is broken down in sequence by glycolysis, pyruvate oxidation, the Krebs cycle and the electron transport chain, each passing electrons on.", "slides": [5, 7, 8, 9, 10, 11, 24]},
+  {"name": "Electron transport, oxygen and chemiosmosis", "keys": ["electron transport chain", "oxygen", "chemiosmosis", "atp synthase", "oxidative phosphorylation", "proton gradient", "electron carriers", "nadh"], "summary": "Electron carriers deliver electrons to the electron transport chain, which pumps protons; ATP synthase uses the proton flow to make most ATP, and oxygen is the final electron acceptor.", "slides": [6, 12, 13, 14, 15, 24]},
+  {"name": "Fermentation vs aerobic respiration", "keys": ["fermentation", "anaerobic", "aerobic respiration", "lactic acid"], "summary": "Without oxygen, cells regenerate NAD+ by fermentation so glycolysis can continue, but this yields far less ATP than aerobic respiration.", "slides": [17, 18, 19, 20, 24]},
+  {"name": "Regulation and other fuels", "keys": ["regulation", "feedback inhibition", "phosphofructokinase", "fats", "other fuels"], "summary": "Respiration is regulated by feedback so ATP supply matches demand, and fats and proteins can also feed into the pathway.", "slides": [8, 21, 22]}
+ ],
+ "core": ["atp", "glycolysis", "pyruvate", "acetyl coa", "krebs cycle", "nadh", "fadh2", "electron transport chain", "chemiosmosis", "atp synthase", "fermentation", "oxidative phosphorylation", "redox", "proton gradient", "phosphofructokinase", "feedback inhibition", "electron carriers", "oxygen"],
+ "trivia": ["100 m sprint", "sprint", "cori cycle", "cyanide", "34%", "90%", "hexokinase", "campbell", "oxaloacetate", "citrate", "intermembrane space", "facultative anaerobes", "yeast", "deaminated", "heat"]
+}

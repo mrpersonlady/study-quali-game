@@ -1,0 +1,14 @@
+{
+ "title": "French Revolution",
+ "messy": true,
+ "themes": [
+  {"name": "Long-term causes: privilege, social tension, Enlightenment", "keys": ["old regime", "estates", "third estate", "privilege", "enlightenment", "bourgeoisie", "causes", "social tensions"], "summary": "A privileged first and second estate, an excluded bourgeoisie and Enlightenment ideas of rights and popular sovereignty created deep resentment of the Old Regime.", "slides": [3, 4, 5, 22]},
+  {"name": "Short-term triggers: fiscal crisis and bread prices", "keys": ["fiscal crisis", "financial crisis", "bankruptcy", "bread", "harvests", "estates-general", "debts"], "summary": "War debts and nobles' resistance to taxation forced the king to call the Estates-General, while bad harvests and high bread prices pushed crowds to act.", "slides": [6, 7, 8]},
+  {"name": "1789: from Estates-General to National Assembly and rights", "keys": ["national assembly", "tennis court oath", "bastille", "declaration of the rights of man", "august decrees", "sovereignty"], "summary": "The Third Estate claimed national sovereignty as the National Assembly, crowds stormed the Bastille, and the Assembly abolished feudal privileges and declared the rights of man.", "slides": [8, 9, 10, 11]},
+  {"name": "Radicalization and the Terror", "keys": ["radicalization", "radical", "terror", "robespierre", "committee of public safety", "republic", "sans-culottes"], "summary": "War, economic crisis, the king's betrayal and popular pressure radicalized the Revolution into a Republic and the Terror, until Thermidor ended it.", "slides": [12, 13, 14, 15, 17]},
+  {"name": "Napoleon and the end of the Revolution", "keys": ["napoleon", "directory", "napoleonic code", "brumaire", "thermidor"], "summary": "The weak Directory gave way to Napoleon, who kept legal equality but ended political liberty.", "slides": [15, 16]},
+  {"name": "Consequences and legacy", "keys": ["consequences", "legacy", "nationalism", "equality before the law", "feudalism", "popular sovereignty"], "summary": "The Revolution ended feudalism and privilege, established legal equality and a centralized state, spread nationalism and modern political ideas across Europe.", "slides": [19, 20, 21, 22]}
+ ],
+ "core": ["old regime", "three estates", "third estate", "bourgeoisie", "enlightenment", "popular sovereignty", "estates-general", "national assembly", "tennis court oath", "declaration of the rights of man", "feudal privileges", "civil constitution of the clergy", "the terror", "committee of public safety", "radicalization", "sans-culottes", "thermidor", "directory", "napoleonic code", "nationalism", "fiscal crisis", "separation of powers"],
+ "trivia": ["1614", "14 july", "4 august", "varennes", "17,000", "vendée", "brumaire", "lefebvre", "soboul", "cobban", "furet", "david", "doyle", "rousseau", "montesquieu", "1762", "0.5%", "1.5%", "congress of vienna", "1830", "1848", "seating", "1804", "1795", "1799"]
+}

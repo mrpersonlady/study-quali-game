@@ -1,0 +1,13 @@
+{
+ "title": "Laws of thermodynamics",
+ "messy": true,
+ "themes": [
+  {"name": "Systems, heat, work and internal energy", "keys": ["system", "systems", "heat", "work", "internal energy", "closed system", "open system", "isolated system"], "summary": "Heat and work are energy in transit across a system boundary, changing the system's internal energy; systems can be closed, open or isolated.", "slides": [3, 4]},
+  {"name": "First law: conservation of energy", "keys": ["first law", "conservation", "energy conserved", "enthalpy"], "summary": "Energy cannot be created or destroyed, so a closed system's internal energy changes by the heat added minus the work done, and open systems use enthalpy.", "slides": [6, 7, 9, 20]},
+  {"name": "Second law: direction of processes", "keys": ["second law", "kelvin–planck", "clausius", "direction"], "summary": "The second law gives processes a direction: heat flows from hot to cold by itself and no engine can turn all heat into work.", "slides": [9, 10, 20]},
+  {"name": "Heat engines, refrigerators and the Carnot limit", "keys": ["heat engine", "heat engines", "thermal efficiency", "efficiency", "carnot", "refrigerator", "heat pump", "coefficient of performance"], "summary": "Heat engines turn part of the heat from a hot reservoir into work and must reject the rest, so efficiency is limited by the Carnot efficiency set by reservoir temperatures.", "slides": [11, 12, 14, 15, 20]},
+  {"name": "Entropy and irreversibility", "keys": ["entropy", "irreversible", "irreversibilities", "reversible", "entropy generation"], "summary": "Entropy measures energy dispersal; it never decreases in an isolated system, and irreversible processes generate entropy and waste work potential.", "slides": [13, 16, 17, 18, 20]}
+ ],
+ "core": ["system", "surroundings", "closed system", "open system", "isolated system", "heat", "work", "internal energy", "first law", "enthalpy", "second law", "kelvin–planck statement", "clausius statement", "heat engine", "thermal efficiency", "refrigerator", "heat pump", "coefficient of performance", "reversible process", "irreversible process", "carnot cycle", "carnot efficiency", "entropy", "entropy generation", "zeroth law", "third law"],
+ "trivia": ["2 kg/s", "3230", "2675", "1110", "coffee", "25–30%", "60%", "800 k", "300 k", "62.5%", "boltzmann", "k ln w", "perpetual motion", "perfect crystal", "nozzle", "thermometers", "piston"]
+}

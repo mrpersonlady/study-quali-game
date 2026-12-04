@@ -1,0 +1,14 @@
+{
+ "title": "Market structures",
+ "messy": false,
+ "themes": [
+  {"name": "What determines market structure / market power", "keys": ["market structure", "market power", "barriers to entry"], "summary": "Market structure depends on the number of firms, product differentiation and barriers to entry, which set how much market power firms have.", "slides": [3, 4, 21]},
+  {"name": "Perfect competition and long-run zero profit", "keys": ["perfect competition", "price takers", "zero economic profit", "economic profit", "entry"], "summary": "In perfect competition, price-taking firms produce where price equals marginal cost, and free entry and exit drive long-run economic profit to zero, giving an efficient outcome.", "slides": [5, 6, 7, 8, 9]},
+  {"name": "Monopoly: power, pricing and inefficiency", "keys": ["monopoly", "monopolist", "deadweight loss", "natural monopoly", "price discrimination"], "summary": "A single seller protected by barriers sets marginal revenue equal to marginal cost, producing less at a higher price and creating deadweight loss, which policy tries to limit.", "slides": [10, 11, 12, 13, 14, 15]},
+  {"name": "Monopolistic competition", "keys": ["monopolistic competition", "differentiated products", "product differentiation", "advertising"], "summary": "Many firms sell differentiated products with free entry, so long-run profit is zero but price stays above marginal cost, trading some efficiency for variety.", "slides": [16, 17, 18]},
+  {"name": "Oligopoly and strategic interdependence", "keys": ["oligopoly", "game theory", "prisoners' dilemma", "collusion", "cartel", "interdependent"], "summary": "A few interdependent firms make strategic choices; they are tempted to collude like a monopoly, but cartels are unstable because each member gains by cheating.", "slides": [19, 20, 21]},
+  {"name": "Efficiency comparison across structures", "keys": ["efficiency", "efficient", "allocative efficiency", "comparing"], "summary": "More market power generally means higher prices, lower output and less efficiency than perfect competition.", "slides": [9, 13, 17, 22, 23]}
+ ],
+ "core": ["perfect competition", "monopoly", "oligopoly", "monopolistic competition", "market power", "barriers to entry", "price takers", "marginal cost", "marginal revenue", "economic profit", "deadweight loss", "natural monopoly", "price discrimination", "game theory", "prisoners' dilemma", "collusion", "cartel", "allocative efficiency", "productive efficiency", "economies of scale", "excess capacity"],
+ "trivia": ["de beers", "diamonds", "wheat", "$6.20", "bushel", "opec", "student discounts", "airline", "restaurants", "hair salons", "water distribution", "clothing brands", "moreau"]
+}

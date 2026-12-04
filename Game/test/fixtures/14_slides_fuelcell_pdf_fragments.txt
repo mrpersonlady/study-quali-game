@@ -1,0 +1,112 @@
+## MECH 4401 Fuel Cells L9.pdf
+MECH 4401 – Energy Conversion
+Lecture 9 – PEM Fuel Cells
+Dr. R. Singh
+
+Outline
+· Electrochemistry review · Cell voltage · Polarization curve · Losses · Water management · Catalysts
+2
+
+Electrochemistry Review
+Anode: H2 → 2H+ + 2e−
+Cathode: ½O2 + 2H+ + 2e− → H2O
+Overall: H2 + ½O2 → H2O
+E° = 1.23 V at 25 °C
+3
+
+Thermodynamic voltage
+ΔG = −nFE
+· n = 2 electrons per H2
+· F = 96485 C/mol
+· Higher temperature → lower E°
+4
+
+22 V Reality: E cell ~ 0.8 V, missing 0.4 V?? · Kinetic limitations - Nernst is really a ΔG equilibrium calculation · Mass transport of H2 and O2 to catalyst site · Catalyst stability: Pt oxidizes at E > 1.0 V/SHE, PtxOy not a good catalyst
+5
+
+PEM fuel cell components
+· Proton exchange membrane (Nafion)
+· Catalyst layers (Pt/C)
+· Gas diffusion layers
+· Bipolar plates with flow channels
+6
+
+Proton exchange membrane
+· Conducts protons, blocks electrons
+· Must stay hydrated
+· Thin membrane → lower ohmic loss
+· Too thin → gas crossover
+7
+
+Polarization curve
+· Voltage vs current density
+· Three regions
+· Activation | Ohmic | Concentration
+Fig. 9.4
+8
+
+Activation losses
+· Slow electrode kinetics, mainly oxygen reduction at the cathode
+· Dominate at low current density
+· Reduced by better catalysts and higher temperature
+· Tafel equation: η = a + b log i
+9
+
+Ohmic losses
+· Resistance to proton flow in the membrane
+· Electronic resistance of plates and contacts
+· Linear with current (V = IR)
+· Reduced by thinner, well-hydrated membranes
+10
+
+Concentration losses
+· Reactants cannot reach catalyst fast enough
+· Dominate at high current density
+· Water flooding blocks gas pores
+· Sharp voltage drop at limiting current
+11
+
+Efficiency
+· η = V cell / 1.23 V (voltage efficiency)
+· Typical 40–60%
+· Higher than combustion engines (Carnot limit does not apply)
+12
+
+Water management
+· Membrane needs water to conduct protons
+· Too little water → membrane dries, ohmic losses rise
+· Too much water → flooding, concentration losses rise
+· Balance by humidification and flow field design
+13
+
+Catalysts
+· Platinum lowers activation energy for H2 oxidation and O2 reduction
+· Pt is expensive and scarce
+· CO poisoning: CO binds to Pt sites
+· Research: Pt alloys, non-precious catalysts
+14
+
+Fuel cell types
+PEMFC 80 °C | SOFC 800 °C | AFC | MCFC | PAFC
+· Higher temperature → faster kinetics, fuel flexibility
+· Lower temperature → fast start-up, good for vehicles
+15
+
+Hydrogen supply
+· Steam methane reforming (most H2 today)
+· Electrolysis with renewable power
+· Storage: compressed gas 700 bar, liquid, metal hydrides
+16
+
+Applications
+· Vehicles (Toyota Mirai)
+· Backup power
+· Portable electronics
+17
+
+Summary
+· Real cell voltage is below 1.23 V due to activation, ohmic and concentration losses
+· Water management balances drying and flooding
+· Platinum catalysts speed up reactions but are costly
+18
+Practice problems: Textbook ch. 9 Q3, Q5, Q7

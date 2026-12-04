@@ -1,0 +1,13 @@
+Week 5 – Cell Respiration
+Glycolysis
+• Occurs in the cytoplasm
+• Glucose → 2 pyruvate
+• Net 2 ATP
+Krebs cycle (citric acid cycle)
+- happens in the mitochondrial matrix
+- produces NADH and FADH2 that carry electrons to the ETC
+Electron transport chain: uses NADH to pump protons across the inner membrane, and ATP synthase uses this gradient to make ATP.
+Oxygen is the final electron acceptor; without oxygen, the electron transport chain stops and cells switch to fermentation.
+Fermentation regenerates NAD+ so glycolysis can continue, but it yields only 2 ATP per glucose.
+Aerobic respiration produces about 30 ATP per glucose because the electron transport chain captures much more energy.
+If oxygen runs out during intense exercise, muscle cells produce lactic acid.

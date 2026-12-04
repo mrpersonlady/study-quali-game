@@ -1,0 +1,17 @@
+Fuel Cells – Lecture 9
+Electrochemistry Review
+22 V Reality: E cell ~ 0.8 V, missing 0.4 V?? · Kinetic limitations - Nernst is really a ΔG equilibrium calculation · Mass transport of H2 and O2 to catalyst site · Catalyst stability: Pt oxidizes at E > 1.0 V/SHE, PtxOy not a good catalyst
+23 Polarization curve
+· Activation losses dominate at low current density
+· Ohmic losses come from resistance of the membrane and contacts
+· Concentration losses appear at high current because reactants cannot reach the catalyst fast enough
+A fuel cell converts the chemical energy of a fuel directly into electricity through redox reactions.
+The proton exchange membrane (PEM) conducts protons from the anode to the cathode but blocks electrons, so electrons must travel through the external circuit.
+At the anode, hydrogen is oxidized to protons and electrons.
+At the cathode, oxygen is reduced and combines with protons to form water.
+The theoretical cell voltage is set by the Gibbs free energy change, ΔG = -nFE.
+Real cells produce less than the theoretical voltage because of activation, ohmic and concentration losses.
+Platinum is used as the catalyst because it lowers the activation energy for hydrogen oxidation and oxygen reduction.
+If the membrane dries out, its proton conductivity drops and ohmic losses increase.
+Q: Why do you think fuel cells are not yet common in cars? Discuss.
+Image: https://upload.wikimedia.org/wikipedia/commons/pem_fuelcell.svg

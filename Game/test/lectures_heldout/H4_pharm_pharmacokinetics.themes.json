@@ -1,0 +1,13 @@
+{
+ "title": "Pharmacokinetics",
+ "messy": true,
+ "themes": [
+  {"name": "Pharmacokinetics overview (ADME)", "keys": ["pharmacokinetics", "adme", "pharmacodynamics"], "summary": "Pharmacokinetics is what the body does to a drug: absorption, distribution, metabolism and excretion.", "slides": [2, 3, 20]},
+  {"name": "Absorption and bioavailability", "keys": ["absorption", "bioavailability", "first-pass", "first-pass effect", "first-pass metabolism", "routes"], "summary": "Absorption moves a drug into the blood, and bioavailability is reduced by incomplete absorption and first-pass metabolism in the liver.", "slides": [4, 5, 6, 7]},
+  {"name": "Distribution", "keys": ["distribution", "protein binding", "albumin", "blood–brain barrier", "volume of distribution"], "summary": "Distribution into tissues depends on blood flow, membrane crossing and plasma protein binding, since only free drug acts, and barriers limit access.", "slides": [8, 9, 10, 11]},
+  {"name": "Metabolism and drug interactions", "keys": ["metabolism", "biotransformation", "p450", "cytochrome p450", "enzyme induction", "inhibition", "prodrugs", "drug–drug interactions"], "summary": "The liver converts drugs into water-soluble forms, and inducing or inhibiting P450 enzymes changes other drugs' levels, causing interactions.", "slides": [12, 13, 14]},
+  {"name": "Excretion, half-life and dosing", "keys": ["excretion", "half-life", "steady state", "loading dose", "therapeutic range", "dosing", "therapeutic index"], "summary": "Kidneys excrete drugs, and half-life determines how long elimination and steady state take and how often doses are given within the therapeutic range.", "slides": [15, 16, 17, 18, 20]}
+ ],
+ "core": ["pharmacokinetics", "pharmacodynamics", "absorption", "passive diffusion", "bioavailability", "first-pass effect", "distribution", "protein binding", "blood–brain barrier", "volume of distribution", "metabolism", "cytochrome p450", "phase i", "phase ii", "prodrug", "enzyme induction", "enzyme inhibition", "excretion", "half-life", "steady state", "loading dose", "therapeutic range", "therapeutic index"],
+ "trivia": ["nitroglycerin", "sublingual", "warfarin", "codeine", "morphine", "grapefruit", "cyp3a4", "digoxin", "lithium", "mr. k", "82", "creatinine", "30 ml/min", "portal vein", "albumin", "transdermal", "placenta", "10%", "4–5"]
+}

@@ -1,0 +1,13 @@
+{
+ "title": "Acids and bases",
+ "messy": false,
+ "themes": [
+  {"name": "Definitions of acids and bases (Arrhenius, Brønsted–Lowry, conjugate pairs)", "keys": ["arrhenius", "brønsted–lowry", "bronsted-lowry", "brønsted", "conjugate", "proton donor", "acids and bases", "acid", "base"], "summary": "Acids donate protons and bases accept them; the Brønsted–Lowry model is broader than Arrhenius and pairs each acid with a conjugate base.", "slides": [4, 5, 6, 7, 20]},
+  {"name": "Strong vs weak acids and bases", "keys": ["strong acids", "weak acids", "strong bases", "weak bases", "ka", "acid strength", "ionize"], "summary": "Strong acids and bases ionize completely while weak ones reach an equilibrium measured by Ka or Kb; strength depends on conjugate base stability.", "slides": [8, 9, 10, 11, 20]},
+  {"name": "The pH scale", "keys": ["ph", "ph scale", "poh"], "summary": "pH is the negative log of hydronium concentration, so each unit is a tenfold change, with values below 7 acidic and above 7 basic.", "slides": [12, 13, 14, 20]},
+  {"name": "Neutralization and titration", "keys": ["neutralization", "titration", "equivalence point", "indicators"], "summary": "Acids and bases neutralize each other to form water and a salt, which titration uses to find unknown concentrations.", "slides": [15]},
+  {"name": "Buffers", "keys": ["buffer", "buffers", "henderson–hasselbalch", "buffer capacity"], "summary": "Buffers contain a weak acid and its conjugate base, so they neutralize added acid or base and resist pH change, as in blood.", "slides": [16, 17, 18, 20]}
+ ],
+ "core": ["arrhenius acid", "brønsted–lowry acid", "proton donor", "proton acceptor", "conjugate base", "conjugate acid", "amphoteric", "autoionization", "strong acids", "weak acids", "ka", "pka", "kb", "kw", "ph", "neutralization", "titration", "equivalence point", "buffer", "henderson–hasselbalch equation", "buffer capacity", "acid rain"],
+ "trivia": ["vinegar", "lemon juice", "baking soda", "hbr", "hi", "hclo4", "0.0010", "2.87", "1.8 × 10", "phenolphthalein", "7.4", "7.35", "acidosis", "limestone", "ice table", "25 °c", "0.1 m"]
+}

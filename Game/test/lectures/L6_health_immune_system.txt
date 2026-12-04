@@ -1,0 +1,133 @@
+NURS 140 – Human Anatomy & Physiology
+Unit 5: The Immune System
+
+Objectives
+1. Distinguish innate and adaptive immunity
+2. Describe the roles of B cells and T cells
+3. Explain immunological memory and how vaccines work
+4. Describe common immune disorders
+2
+
+Overview
+The immune system defends the body against pathogens such as bacteria, viruses, fungi and parasites.
+It has two main branches: innate immunity and adaptive immunity.
+The two branches work together and communicate through chemical signals called cytokines.
+3
+
+Innate immunity
+Innate immunity is the body's first, non-specific line of defence.
+It responds within minutes to hours and works the same way against any pathogen.
+It does not improve with repeated exposure.
+4
+
+Physical and chemical barriers
+Skin and mucous membranes block pathogens from entering the body.
+Stomach acid, lysozyme in tears and antimicrobial peptides kill microbes.
+Normal flora compete with harmful microbes.
+5
+
+Phagocytes
+Phagocytes such as neutrophils and macrophages engulf and digest pathogens.
+Neutrophils are the most abundant white blood cells and arrive first at infection sites.
+Macrophages also present antigens to T cells, linking innate and adaptive immunity.
+6
+
+Inflammation
+Inflammation is a response to tissue damage or infection.
+Damaged cells and mast cells release histamine, which widens blood vessels and makes them leaky.
+This brings more blood, fluid and white blood cells to the area.
+Signs: redness, heat, swelling, pain (rubor, calor, tumor, dolor).
+7
+
+Fever and other innate defences
+Fever raises body temperature, which slows the growth of many pathogens and speeds up immune responses.
+Natural killer cells destroy virus-infected cells and some cancer cells.
+Interferons warn neighbouring cells to resist viral infection.
+8
+
+Adaptive immunity
+Adaptive immunity is specific: it recognizes particular antigens.
+It takes days to develop on first exposure.
+It has memory, so a second response to the same antigen is faster and stronger.
+It is carried out by lymphocytes: B cells and T cells.
+9
+
+Antigens
+An antigen is any molecule that the immune system recognizes as foreign and that triggers an immune response.
+Each B or T cell has receptors for one specific antigen.
+10
+
+B cells and antibodies (humoral immunity)
+B cells mature in the bone marrow.
+When a B cell meets its antigen and is activated by a helper T cell, it multiplies and becomes plasma cells.
+Plasma cells secrete antibodies, which bind to antigens.
+Antibodies neutralize toxins, clump pathogens together and mark them for destruction by phagocytes.
+11
+
+Antibody classes
+IgG most common, crosses placenta | IgM first produced | IgA in saliva, tears, breast milk | IgE allergies | IgD on B cell surface
+12
+
+T cells (cell-mediated immunity)
+T cells mature in the thymus.
+Helper T cells (CD4+) release cytokines that activate B cells and cytotoxic T cells; they coordinate the adaptive response.
+Cytotoxic T cells (CD8+) kill infected and cancerous body cells directly.
+Regulatory T cells suppress the response to prevent attacks on the body's own tissues.
+13
+
+MHC and antigen presentation
+T cells can only recognize antigens that are presented on MHC proteins.
+MHC I is on all nucleated cells; MHC II is on antigen-presenting cells.
+14
+
+Primary and secondary response
+In the primary response, antibody levels rise slowly over 1–2 weeks.
+Memory B and T cells remain after the infection is cleared.
+In the secondary response, memory cells respond within days with much higher antibody levels.
+This immunological memory is the basis of long-term immunity.
+15
+
+Active vs passive immunity
+Active immunity: your own immune system makes antibodies and memory cells, after infection or vaccination; it is long-lasting.
+Passive immunity: you receive ready-made antibodies, for example across the placenta or in breast milk; it works immediately but is short-lived.
+16
+
+Vaccines
+A vaccine exposes the immune system to a harmless form of an antigen, such as a weakened or inactivated pathogen, a protein subunit or mRNA.
+This triggers a primary response and creates memory cells without causing disease.
+If the real pathogen appears later, the secondary response prevents or reduces illness.
+17
+
+Herd immunity
+When enough of a population is immune, a pathogen cannot spread easily, which protects people who cannot be vaccinated.
+The threshold for measles is about 95%.
+18
+
+Case: HPV vaccine
+Introduced in Canada in 2007 for school-age girls; now offered to all genders.
+Cervical precancer rates have fallen sharply in vaccinated cohorts.
+19
+
+Immune disorders
+Allergies are excessive immune responses to harmless antigens, mediated by IgE and histamine.
+Anaphylaxis is a severe, whole-body allergic reaction that needs epinephrine.
+Autoimmune diseases occur when the immune system attacks the body's own tissues, for example type 1 diabetes and rheumatoid arthritis.
+Immunodeficiency means the immune response is weakened, as in HIV/AIDS, which destroys helper T cells.
+20
+
+Why HIV is so damaging
+Because helper T cells coordinate both B cell and cytotoxic T cell responses, losing them cripples the whole adaptive immune system.
+Patients become vulnerable to opportunistic infections.
+21
+
+Clinical connections for nursing
+Monitor for signs of infection in immunocompromised patients.
+Check vaccination history and allergies before giving medication.
+22
+
+Summary
+Innate immunity is fast and non-specific; adaptive immunity is slower, specific and has memory.
+B cells make antibodies; helper T cells coordinate; cytotoxic T cells kill infected cells.
+Vaccines create memory cells so the secondary response protects against disease.
+Immune disorders result from overactive, misdirected or weakened immune responses.
+23

@@ -1,0 +1,13 @@
+{
+ "title": "Ecosystem ecology",
+ "messy": true,
+ "themes": [
+  {"name": "Energy flows, matter cycles / primary production", "keys": ["ecosystem", "primary production", "net primary production", "producers", "energy flow"], "summary": "Producers capture solar energy as primary production, energy flows one way through the ecosystem and matter is recycled.", "slides": [2, 3, 4, 19]},
+  {"name": "Trophic levels and energy loss", "keys": ["trophic levels", "trophic level", "energy transfer", "food chain", "food chains", "biomagnification"], "summary": "Only about 10% of energy passes up each trophic level because most is lost as heat, which limits food chain length and concentrates toxins in top predators.", "slides": [5, 6, 7, 8, 19]},
+  {"name": "Decomposers and nutrient cycles", "keys": ["decomposers", "biogeochemical cycles", "carbon cycle", "nitrogen cycle", "phosphorus cycle", "nutrients", "nitrogen fixation"], "summary": "Decomposers return nutrients so elements cycle between living organisms and abiotic reservoirs through cycles like carbon, nitrogen and phosphorus.", "slides": [9, 10, 11, 12, 13]},
+  {"name": "Human impacts on cycles", "keys": ["human impacts", "eutrophication", "fossil fuels", "fertilizer", "dead zones"], "summary": "Burning fossil fuels raises atmospheric CO2 and fertilizer runoff causes eutrophication and dead zones.", "slides": [11, 14, 19]},
+  {"name": "Population and community ecology", "keys": ["population", "carrying capacity", "logistic growth", "exponential", "density-dependent", "keystone species", "community"], "summary": "Populations grow until limited by carrying capacity and density-dependent factors, and community interactions like keystone species shape ecosystems.", "slides": [15, 16, 17, 19]}
+ ],
+ "core": ["ecosystem", "primary producers", "net primary production", "gross primary production", "trophic levels", "decomposers", "biomagnification", "carbon cycle", "nitrogen cycle", "nitrogen fixation", "nitrification", "denitrification", "phosphorus cycle", "eutrophication", "carrying capacity", "logistic growth", "exponential growth", "density-dependent factors", "density-independent factors", "keystone species", "ecosystem services", "biogeochemical cycles"],
+ "trivia": ["ddt", "mercury", "bald eagles", "ospreys", "1960s", "280 ppm", "420 ppm", "rhizobium", "haber", "1913", "gulf of mexico", "15,000", "sea otters", "urchins", "kelp", "costanza", "125 trillion", "per hectare", "tropical rainforests", "iron"]
+}

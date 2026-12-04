@@ -1,0 +1,14 @@
+{
+ "title": "Processes, threads and CPU scheduling",
+ "messy": true,
+ "themes": [
+  {"name": "Role of the OS / processes and isolation", "keys": ["operating system", "process", "processes", "process control block", "protection"], "summary": "The OS manages hardware resources and isolates running programs as processes, each tracked in a process control block.", "slides": [3, 4, 5, 22]},
+  {"name": "Process states and context switching", "keys": ["process states", "context switch", "ready", "waiting", "scheduler"], "summary": "Processes move between ready, running and waiting states, and switching between them costs overhead because state must be saved and restored.", "slides": [6, 7]},
+  {"name": "Threads vs processes", "keys": ["thread", "threads"], "summary": "Threads are units of execution that share a process's memory, making concurrency cheaper and more responsive but requiring synchronization.", "slides": [9, 10, 22]},
+  {"name": "CPU scheduling goals and trade-offs", "keys": ["cpu scheduling", "scheduling", "scheduling criteria", "preemptive", "trade-off", "response time"], "summary": "Scheduling decides which ready process runs next, balancing conflicting goals like utilization, response time and fairness, with preemption improving response at a cost.", "slides": [11, 12, 13, 22]},
+  {"name": "Scheduling algorithms compared", "keys": ["fcfs", "first-come, first-served", "shortest job first", "sjf", "round robin", "priority scheduling", "multilevel feedback queue", "starvation"], "summary": "FCFS, SJF, round robin, priority and multilevel feedback queues make different trade-offs between waiting time, fairness, response and starvation.", "slides": [14, 15, 16, 17, 18, 19]},
+  {"name": "Concurrency and synchronization", "keys": ["race condition", "critical section", "synchronization", "deadlock", "mutual exclusion", "locks", "concurrency"], "summary": "Shared data can be corrupted by race conditions, so critical sections need locks for mutual exclusion, which can lead to deadlock.", "slides": [10, 21, 22]}
+ ],
+ "core": ["process", "thread", "process control block", "context switch", "cpu scheduling", "preemptive scheduling", "fcfs", "convoy effect", "shortest job first", "round robin", "time slice", "quantum", "priority scheduling", "starvation", "aging", "multilevel feedback queue", "race condition", "critical section", "mutual exclusion", "deadlock", "load balancing", "processor affinity", "throughput", "response time"],
+ "trivia": ["fork", "exec", "ps -ef", "chrome", "pid", "24ms", "17 ms", "3 ms", "80%", "microseconds", "red-black tree", "linux cfs", "completely fair scheduler", "gitlab", "assignment", "11:59"]
+}

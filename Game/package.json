@@ -1,0 +1,13 @@
+{
+  "name": "study-quali",
+  "version": "1.0.0",
+  "description": "Study Quali: an 8-bit study racing game with live multiplayer and a built-in marking engine.",
+  "main": "server.js",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

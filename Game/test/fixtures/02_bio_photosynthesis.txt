@@ -1,0 +1,8 @@
+Photosynthesis (Biology 101, week 4)
+Photosynthesis converts light energy into chemical energy stored in glucose. Overall equation: 6CO2 + 6H2O + light -> C6H12O6 + 6O2.
+It happens in chloroplasts. The thylakoid membranes hold chlorophyll and run the light-dependent reactions; the stroma runs the Calvin cycle.
+Light-dependent reactions: photons excite electrons in chlorophyll (Photosystem II then Photosystem I). Water is split (photolysis) to replace lost electrons, releasing O2. The electron transport chain pumps H+ into the thylakoid space; ATP synthase uses this gradient to make ATP (chemiosmosis). NADP+ is reduced to NADPH.
+Calvin cycle: RuBisCO fixes CO2 onto RuBP. ATP and NADPH power the reduction of 3-PGA to G3P. Some G3P builds glucose; the rest regenerates RuBP.
+Limiting factors: light intensity, CO2 concentration, temperature. The rate is set by whichever factor is in shortest supply.
+Chlorophyll absorbs mostly red and blue light and reflects green, which is why leaves look green.
+C4 and CAM plants reduce photorespiration in hot, dry conditions: C4 separates steps in space (mesophyll vs bundle-sheath cells), CAM separates them in time (stomata open at night).

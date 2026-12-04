@@ -1,0 +1,94 @@
+POLI 101 Introduction to Politics
+Lecture 10 Democracy and Electoral Systems
+
+Outline
+What makes a democracy?
+Types of electoral systems
+Effects on parties and government
+Debates over electoral reform
+
+What is democracy?
+Democracy is a system of government in which political power rests with the people.
+In a representative democracy, citizens elect representatives who make laws on their behalf.
+Free and fair elections are necessary but not sufficient for democracy.
+
+Conditions for democracy
+Democracies also require protected civil liberties such as freedom of speech and association.
+The rule of law means that leaders are bound by the same laws as citizens.
+Independent courts and a free press hold governments accountable between elections.
+
+Liberal vs electoral democracy
+An electoral democracy holds competitive elections but may restrict rights.
+A liberal democracy combines elections with strong protection of individual rights and checks on power.
+Freedom House 2024 rated 84 countries as "free".
+
+Why electoral systems matter
+An electoral system is the set of rules that turns votes into seats.
+The same votes can produce very different governments under different systems.
+Electoral systems shape the number of parties, the type of government and how well the legislature reflects voters.
+
+First-past-the-post (FPTP)
+The country is divided into single-member districts.
+The candidate with the most votes in each district wins, even without a majority.
+Used in Canada, the UK and the US House of Representatives.
+
+Effects of FPTP
+FPTP tends to produce two large parties, a pattern known as Duverger's law.
+Small parties with support spread thinly across the country win few seats.
+Parties with regionally concentrated support can win many seats.
+FPTP often produces single-party majority governments, even when the winning party gets under 40% of the vote.
+
+FPTP: pros and cons
+Supporters say FPTP produces stable governments and a clear link between an MP and a local district.
+Critics say it wastes votes and produces seat shares that do not match vote shares.
+Example: in the 2015 UK election UKIP won 12.6% of the vote but 1 seat out of 650.
+
+Proportional representation (PR)
+In proportional representation, parties win seats in proportion to their share of the vote.
+Most PR systems use party lists in large multi-member districts.
+Many systems set a threshold, such as 5% in Germany, to keep very small parties out.
+
+Effects of PR
+PR produces legislatures that closely reflect how people voted.
+It encourages multiple parties and rarely gives one party a majority.
+Governments are usually coalitions of several parties.
+Used in the Netherlands, Sweden and Israel.
+
+PR: pros and cons
+Supporters say PR is fairer and gives more voters representation.
+Critics say coalition governments can be unstable and give small parties outsized influence.
+Coalition negotiations can take months: Belgium took 541 days in 2010–2011.
+
+Mixed systems
+Mixed-member proportional (MMP) systems combine local district seats with list seats.
+List seats are used to make the overall result proportional.
+Used in Germany and New Zealand (since 1996).
+MMP tries to keep local representation while achieving proportionality.
+
+Other systems
+Ranked ballots (alternative vote) let voters rank candidates; the winner needs a majority after preferences are counted.
+Used in Australia's House of Representatives.
+
+Electoral systems and party systems
+Electoral rules create incentives: FPTP rewards big parties, while PR lowers barriers for new parties.
+Social divisions such as region, language and religion also shape party systems.
+
+Majority vs coalition government
+Single-party majority governments can pass laws quickly and voters know who is responsible.
+Coalition governments require compromise and can represent a broader range of voters.
+The trade-off is between decisiveness and representativeness.
+
+Electoral reform debates
+Changing the electoral system is difficult because the parties that won under the current rules decide on reform.
+Canada: 2015 Liberal promise to end FPTP was dropped in 2017.
+British Columbia held referendums in 2005, 2009 and 2018; all failed to change the system.
+
+Turnout
+Turnout tends to be higher under PR, partly because fewer votes are wasted.
+Compulsory voting (e.g. Australia) produces turnout above 90%.
+
+Summary
+Democracy requires free elections plus rights, rule of law and accountability.
+Electoral systems turn votes into seats and shape party systems and governments.
+FPTP favours large parties and majority governments; PR gives proportional results and coalitions.
+Choosing a system means trading off stability and accountability against fairness and representation.

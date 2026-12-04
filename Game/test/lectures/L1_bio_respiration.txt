@@ -1,0 +1,155 @@
+BIOL 112 – Cell Biology
+Lecture 14: Cellular Respiration
+Dr. A. Patel | Fall 2026
+
+Learning Objectives
+• Explain why cells need ATP and how cellular respiration produces it
+• Describe the stages of aerobic respiration and where each occurs
+• Explain the role of oxygen as the final electron acceptor
+• Compare aerobic respiration with fermentation
+2
+
+Why do cells need energy?
+• Cells do work: building molecules, moving substances across membranes, contracting muscles
+• ATP is the energy currency of the cell
+• ATP releases energy when its terminal phosphate bond is broken, forming ADP
+• Cells constantly regenerate ATP from ADP using energy from food
+3
+
+Overview of Cellular Respiration
+C6H12O6 + 6 O2 → 6 CO2 + 6 H2O + energy
+• Cellular respiration breaks down glucose to release energy that is stored in ATP
+• It is a series of redox reactions: glucose is oxidized and oxygen is reduced
+• Energy is released gradually in small steps so it can be captured efficiently
+4
+
+Respiration – the big picture
+Glycolysis → Pyruvate oxidation → Krebs cycle → Electron transport chain
+cytoplasm mitochondrial matrix inner membrane
+• Each stage passes energy-rich electrons to the next
+5
+
+Electron carriers
+• NAD+ and FAD are electron carriers
+• They pick up high-energy electrons during glycolysis and the Krebs cycle, becoming NADH and FADH2
+• NADH and FADH2 deliver these electrons to the electron transport chain
+6
+
+Stage 1 – Glycolysis
+• Glycolysis splits one glucose into two molecules of pyruvate
+• Occurs in the cytoplasm and does not require oxygen
+• Net yield: 2 ATP and 2 NADH per glucose
+• Energy investment phase uses 2 ATP; payoff phase makes 4 ATP
+7
+
+Glycolysis (cont.)
+Fig 9.8 Hexokinase phosphofructokinase
+• Phosphofructokinase is the key regulatory enzyme of glycolysis
+• High levels of ATP inhibit phosphofructokinase, so glycolysis slows when the cell has enough energy
+8
+
+Stage 2 – Pyruvate Oxidation
+• Pyruvate enters the mitochondrion
+• Each pyruvate is converted into acetyl CoA, releasing CO2 and producing NADH
+• Acetyl CoA links glycolysis to the Krebs cycle
+9
+
+Stage 3 – Krebs Cycle (Citric Acid Cycle)
+• The Krebs cycle takes place in the mitochondrial matrix
+• Acetyl CoA combines with oxaloacetate to form citrate
+• The Krebs cycle completes the oxidation of glucose, releasing CO2
+• Each turn produces 3 NADH, 1 FADH2 and 1 ATP
+• The cycle turns twice per glucose
+10
+
+Krebs cycle – why it matters
+• Most of the energy captured in the Krebs cycle is stored in NADH and FADH2, not in ATP
+• These carriers feed the electron transport chain, where most ATP is made
+11
+
+Stage 4 – Electron Transport Chain
+• The electron transport chain is a series of protein complexes in the inner mitochondrial membrane
+• Electrons from NADH and FADH2 move down the chain, releasing energy
+• This energy pumps protons (H+) into the intermembrane space, creating a proton gradient
+12
+
+Oxygen – the final electron acceptor
+• Oxygen accepts electrons at the end of the chain and combines with H+ to form water
+• Without oxygen, electrons cannot leave the chain, so the chain stops and NADH cannot be recycled
+• This is why we need to breathe!
+13
+
+Chemiosmosis and ATP synthase
+• Protons flow back into the matrix through ATP synthase
+• ATP synthase uses the energy of this proton flow to make ATP from ADP
+• This process is called chemiosmosis
+• Oxidative phosphorylation = electron transport + chemiosmosis
+14
+
+ATP yield
+Stage ATP made
+Glycolysis 2
+Krebs cycle 2
+Oxidative phosphorylation ~26–28
+Total ~30–32 ATP per glucose
+• Oxidative phosphorylation produces about 90% of the ATP
+15
+
+Efficiency
+• About 34% of the energy in glucose is captured in ATP
+• The rest is released as heat, which helps maintain body temperature
+16
+
+Anaerobic conditions
+• When oxygen is absent, the electron transport chain stops
+• Cells can still make ATP by glycolysis if they can regenerate NAD+
+• Fermentation regenerates NAD+ so glycolysis can continue
+17
+
+Fermentation
+• Lactic acid fermentation: pyruvate is reduced to lactate (muscle cells, some bacteria)
+• Alcohol fermentation: pyruvate is converted to ethanol and CO2 (yeast)
+• Fermentation produces only 2 ATP per glucose, from glycolysis
+18
+
+Aerobic vs Anaerobic
+• Aerobic respiration produces far more ATP than fermentation because it fully oxidizes glucose
+• Fermentation is faster but much less efficient
+• Facultative anaerobes such as yeast can switch between the two
+19
+
+Example: Sprinting
+• During a 100 m sprint, muscles use ATP faster than oxygen can be delivered
+• Muscle cells rely on lactic acid fermentation
+• Lactate is later carried to the liver and converted back to glucose (Cori cycle)
+20
+
+Regulation of respiration
+• Respiration is controlled by feedback inhibition
+• When ATP is plentiful, key enzymes slow down; when ADP is high, they speed up
+• This matches ATP production to the cell's energy demand
+21
+
+Other fuels
+• Fats and proteins can also be used for respiration
+• Fatty acids are broken down into acetyl CoA, which enters the Krebs cycle
+• Amino acids are deaminated and enter at several points
+• Fats yield more ATP per gram than carbohydrates
+22
+
+Case study: Cyanide poisoning
+• Cyanide blocks the final protein complex of the electron transport chain
+• Electrons cannot reach oxygen, so ATP production stops
+• Death can occur within minutes
+23
+
+Summary
+• Cellular respiration releases energy from glucose in stages and stores it in ATP
+• Glycolysis, the Krebs cycle and the electron transport chain each pass electrons along
+• Oxygen is the final electron acceptor; most ATP is made by chemiosmosis
+• Without oxygen, cells use fermentation, which yields much less ATP
+24
+
+Practice question: How many ATP does one turn of the Krebs cycle produce?
+Readings: Campbell Biology 12th ed., Ch. 9, pp. 164–186
+25

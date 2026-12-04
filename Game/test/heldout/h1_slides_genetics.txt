@@ -1,0 +1,16 @@
+BIOL 200 – Genetics · Lecture 11 · Mendelian Inheritance
+Slide 3 of 28
+Key terms ?? · allele · genotype · phenotype
+https://www.khanacademy.org/science/biology/classical-genetics
+An allele is a different version of the same gene.
+Genotype: the combination of alleles an organism carries for a gene.
+Phenotype: the observable trait that results from the genotype and the environment.
+A dominant allele is expressed even when only one copy is present.
+A recessive allele is only expressed when two copies are present.
+Mendel's law of segregation states that the two alleles for a trait separate during gamete formation.
+• Punnett square predicts offspring ratios
+• Aa × Aa → 1 AA : 2 Aa : 1 aa
+Heterozygous individuals carry two different alleles, so they can pass on a recessive allele without showing the trait.
+If both parents are carriers, each child has a 25% chance of showing the recessive trait.
+Image credit: Wikimedia Commons (CC BY-SA)
+Q: Why might a recessive disease skip generations? Discuss with your neighbour.

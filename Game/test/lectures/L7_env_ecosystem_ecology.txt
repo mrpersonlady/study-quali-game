@@ -1,0 +1,112 @@
+ENVS 200 Ecology & Environment Lecture 8: Ecosystem Ecology – energy flow & nutrient cycles
+
+What is an ecosystem?
+An ecosystem is all the organisms in an area together with the physical environment they interact with
+Ecosystem ecology follows two things: the flow of energy and the cycling of matter
+Energy flows through ecosystems; matter is recycled
+2
+
+Primary production
+• Primary producers (plants, algae, cyanobacteria) capture sunlight by photosynthesis
+• Gross primary production (GPP) = total energy captured
+• Net primary production (NPP) = GPP minus energy used in the producers' own respiration
+• NPP is the energy available to the rest of the food web
+3
+
+What limits production?
+• On land, NPP is limited mainly by temperature and water
+• In the ocean, NPP is limited mainly by light and nutrients, especially nitrogen and iron
+• Tropical rainforests have the highest NPP per area; open ocean is low per area but huge in total
+4
+
+Trophic levels
+producers → primary consumers (herbivores) → secondary consumers → tertiary consumers
+decomposers break down dead material at every level
+5
+
+Energy transfer between trophic levels
+• Only about 10% of the energy at one trophic level is passed to the next
+• Most energy is lost as heat through respiration, or is never eaten or digested
+• This is why food chains rarely have more than four or five levels
+• Ecological pyramid of energy is always upright
+6
+
+Implications
+• Eating lower on the food chain supports more people per hectare
+• Top predators are few in number and vulnerable to disturbance
+7
+
+Biomagnification
+• Some toxins, such as mercury and DDT, are not broken down or excreted
+• Their concentration increases at each trophic level
+• Top predators accumulate the highest doses
+• Example: DDT thinned eggshells of bald eagles and ospreys in the 1960s
+8
+
+Decomposers
+• Decomposers (bacteria and fungi) break down dead organic matter
+• They release nutrients back into the soil and water for producers to use
+• Without decomposition, nutrients would stay locked in dead material and production would stop
+9
+
+Biogeochemical cycles
+• Nutrients cycle between living organisms and the abiotic environment (air, water, rocks)
+• Each cycle has reservoirs and processes that move elements between them
+10
+
+The carbon cycle
+• Photosynthesis removes CO2 from the atmosphere; respiration and decomposition return it
+• Large reservoirs: oceans, fossil fuels, sedimentary rocks
+• Burning fossil fuels moves carbon from long-term storage into the atmosphere faster than it is removed, increasing atmospheric CO2
+• Atmospheric CO2: ~280 ppm pre-industrial vs >420 ppm today
+11
+
+The nitrogen cycle
+• Most nitrogen is N2 gas, which most organisms cannot use
+• Nitrogen fixation by bacteria (e.g. Rhizobium in legume root nodules) converts N2 into ammonia
+• Nitrification converts ammonia to nitrate, which plants absorb
+• Denitrification returns nitrogen to the atmosphere as N2
+• Haber–Bosch process (1913) now fixes as much N as all natural processes
+12
+
+The phosphorus cycle
+• Phosphorus has no significant gas phase
+• It comes from weathering of rocks and cycles slowly
+• Phosphorus often limits production in freshwater
+13
+
+Human impacts on nutrient cycles
+• Fertilizer runoff adds excess nitrogen and phosphorus to lakes and coasts
+• This causes eutrophication: algal blooms die and their decomposition uses up oxygen
+• Low-oxygen "dead zones" kill fish
+• Example: Gulf of Mexico dead zone ~15,000 km²
+14
+
+Population ecology
+• Populations grow exponentially when resources are unlimited
+• As resources run out, growth slows and levels off at the carrying capacity (logistic growth)
+• Carrying capacity is the largest population an environment can support long-term
+15
+
+Limiting factors
+• Density-dependent factors (competition, predation, disease) have stronger effects in crowded populations
+• Density-independent factors (weather, fire) affect populations regardless of density
+16
+
+Community interactions
+• Competition, predation, mutualism, parasitism
+• Keystone species have effects on their community far larger than their abundance suggests
+• Example: sea otters eat urchins, protecting kelp forests
+17
+
+Ecosystem services
+• Ecosystems provide services: pollination, water purification, climate regulation, soil formation
+• Global value estimated at US$125 trillion/yr (Costanza 2014)
+18
+
+Summary
+• Energy flows one way through ecosystems and about 90% is lost at each trophic level
+• Nutrients cycle between living and non-living reservoirs, driven by producers and decomposers
+• Human activities disrupt the carbon and nitrogen cycles, causing climate change and eutrophication
+• Population size is limited by carrying capacity and by density-dependent factors
+19

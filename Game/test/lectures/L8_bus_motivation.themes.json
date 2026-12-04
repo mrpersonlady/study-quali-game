@@ -1,0 +1,13 @@
+{
+ "title": "Motivation",
+ "messy": true,
+ "themes": [
+  {"name": "What motivation is and why it matters", "keys": ["motivation", "intrinsic motivation", "extrinsic motivation"], "summary": "Motivation is the forces that direct, energize and sustain effort; it drives performance along with ability and opportunity, and can be intrinsic or extrinsic.", "slides": [3, 4, 22]},
+  {"name": "Needs theories (what motivates)", "keys": ["needs theories", "maslow", "hierarchy of needs", "herzberg", "two-factor theory", "hygiene factors", "motivators", "mcclelland", "acquired needs"], "summary": "Needs theories explain what motivates people: Maslow's hierarchy, Herzberg's hygiene factors vs motivators, and McClelland's achievement, affiliation and power needs.", "slides": [5, 6, 7, 8, 21, 22]},
+  {"name": "Process theories (how motivation works)", "keys": ["process theories", "expectancy theory", "equity theory", "goal-setting theory", "organizational justice", "reinforcement"], "summary": "Process theories explain how people decide how much effort to give: expectancy of rewards, perceived fairness and specific challenging goals.", "slides": [9, 10, 11, 12, 13, 14, 15, 21, 22]},
+  {"name": "Job design", "keys": ["job design", "job characteristics model", "job enrichment", "job rotation", "job enlargement", "autonomy"], "summary": "Designing jobs with variety, identity, significance, autonomy and feedback creates meaningful work and intrinsic motivation.", "slides": [16, 17, 18]},
+  {"name": "Rewards and their effects", "keys": ["rewards", "pay for performance", "recognition", "crowd out"], "summary": "Linking rewards to performance motivates, but extrinsic rewards can crowd out intrinsic motivation, and fair rewards matter.", "slides": [10, 19, 21, 22]}
+ ],
+ "core": ["motivation", "intrinsic motivation", "extrinsic motivation", "hierarchy of needs", "two-factor theory", "hygiene factors", "motivators", "need for achievement", "expectancy theory", "expectancy", "instrumentality", "valence", "equity theory", "organizational justice", "distributive justice", "procedural justice", "goal-setting theory", "reinforcement", "job characteristics model", "job enrichment", "job rotation", "job enlargement", "pay for performance", "self-actualization"],
+ "trivia": ["gallup", "23%", "vroom", "1964", "adams", "locke", "latham", "hackman", "oldham", "1976", "google", "20% time", "gmail", "iclicker", "sauder", "langton", "sales rep", "quota"]
+}

@@ -1,0 +1,125 @@
+ECON 101 Principles of Microeconomics
+Topic 7: Market Structures
+Prof. L. Moreau
+
+Learning outcomes
+After this lecture you should be able to:
+- Describe the four main market structures
+- Explain how market power affects price and output
+- Explain why firms in competitive markets earn zero economic profit in the long run
+- Evaluate the efficiency of each market structure
+
+What determines market structure?
+- Number of firms in the market
+- Whether products are identical or differentiated
+- How easy it is for new firms to enter or exit (barriers to entry)
+- How much control each firm has over price (market power)
+
+The spectrum
+Perfect competition — Monopolistic competition — Oligopoly — Monopoly
+many firms ......................................... one firm
+no market power ............................ most market power
+
+Perfect competition
+- Many buyers and sellers
+- Identical products
+- No barriers to entry or exit
+- Firms are price takers: each firm is too small to affect the market price
+
+Perfect competition: short run
+- A price-taking firm maximizes profit by producing where price equals marginal cost
+- Firms can earn economic profits or losses in the short run
+- Example: a wheat farmer sells at the world price of $6.20/bushel
+
+Perfect competition: long run
+- Economic profits attract new firms into the market
+- Entry increases supply and pushes the price down until economic profit is zero
+- Losses cause firms to exit until price rises back to minimum average total cost
+- In the long run firms earn zero economic profit
+
+Economic vs accounting profit
+- Economic profit subtracts opportunity costs as well as explicit costs
+- Zero economic profit means the owner earns a normal return, as good as the next best alternative
+
+Efficiency of perfect competition
+- Price equals marginal cost, so the right quantity is produced (allocative efficiency)
+- Firms produce at minimum average total cost (productive efficiency)
+- Total surplus is maximized
+
+Monopoly
+- A single seller of a product with no close substitutes
+- High barriers to entry keep other firms out
+- The monopolist is a price maker
+
+Sources of monopoly power
+- Control of a key resource (e.g. De Beers and diamonds)
+- Government-created barriers such as patents and licences
+- Natural monopoly: one firm can supply the whole market at lower cost than several firms because of economies of scale (e.g. water distribution)
+
+Monopoly pricing
+- A monopolist faces the downward-sloping market demand curve
+- To sell more it must lower the price, so marginal revenue is less than price
+- It maximizes profit where marginal revenue equals marginal cost, then charges the highest price consumers will pay for that quantity
+
+Monopoly outcomes
+- Compared with perfect competition, a monopoly produces less output and charges a higher price
+- Because barriers block entry, monopoly profits can persist in the long run
+- The lost trades create a deadweight loss, so monopoly is inefficient
+
+Policy toward monopoly
+- Competition (antitrust) law blocks mergers that reduce competition
+- Natural monopolies are often regulated, for example by capping prices
+- Some monopolies are publicly owned
+- Patents trade short-term monopoly for long-term innovation
+
+Price discrimination
+- Charging different prices to different customers for the same good
+- Requires market power and the ability to separate customers who value the good differently
+- Example: student discounts, airline tickets
+- Price discrimination can increase output and reduce deadweight loss
+
+Monopolistic competition
+- Many firms
+- Differentiated products (brand, quality, location)
+- Free entry and exit
+- Each firm has a little market power because its product is slightly different
+
+Monopolistic competition: long run
+- Profits attract entry, which takes customers from existing firms
+- Entry continues until economic profit is zero, as in perfect competition
+- But price is still above marginal cost, so there is some inefficiency (excess capacity)
+- Consumers gain from product variety
+- Example: restaurants, hair salons, clothing brands
+
+Advertising and branding
+- Firms in monopolistic competition advertise to differentiate their products
+- Critics: advertising manipulates tastes and reduces competition
+- Defenders: advertising provides information and signals quality
+
+Oligopoly
+- A few large firms dominate the market
+- High barriers to entry
+- Firms are interdependent: each firm's best choice depends on what its rivals do
+
+Strategic behaviour
+- Game theory studies decisions when outcomes depend on others' choices
+- The prisoners' dilemma shows why firms find it hard to cooperate even when cooperation would raise their joint profit
+- Each firm has an incentive to cheat on an agreement by cutting price
+
+Collusion and cartels
+- Firms may collude to restrict output and raise prices, acting like a monopoly
+- A cartel is a formal agreement among firms, such as OPEC
+- Cartels tend to be unstable because each member gains by cheating
+- Collusion is illegal in most countries
+
+Comparing the structures
+Perfect competition: many firms, identical products, P = MC, efficient
+Monopolistic competition: many firms, differentiated products, P > MC, some inefficiency
+Oligopoly: few firms, interdependence, outcome between competition and monopoly
+Monopoly: one firm, P > MC, deadweight loss
+
+Key takeaways
+- Market structure depends on the number of firms, product differentiation and barriers to entry
+- More market power generally means higher prices, lower output and less efficiency
+- Free entry drives long-run economic profit to zero
+- Oligopolies are shaped by strategic interdependence and the temptation to collude

@@ -1,0 +1,112 @@
+MECH 2311 Thermodynamics I    L7  Laws of Thermodynamics, Heat Engines & Entropy
+
+Overview
+energy conservation (1st law) | direction of processes (2nd law) | heat engines + refrigerators | entropy | Carnot limit
+2
+
+Systems and surroundings
+• A system is the part of the universe we study; everything else is the surroundings
+• Closed system: no mass crosses the boundary, energy can
+• Open system (control volume): mass and energy cross the boundary (e.g. turbine, nozzle)
+• Isolated system: neither mass nor energy crosses
+3
+
+Energy, heat and work
+• Heat (Q) is energy transferred because of a temperature difference
+• Work (W) is energy transferred by a force acting through a distance, e.g. a piston or shaft
+• Heat and work are not properties of a system; they are energy in transit
+• Internal energy (U) is a property: the energy stored in the molecules of the system
+4
+
+Zeroth law
+If A and B are each in thermal equilibrium with C, then A and B are in thermal equilibrium with each other → basis for thermometers
+5
+
+First law of thermodynamics
+• Energy cannot be created or destroyed, only converted from one form to another
+• For a closed system: ΔU = Q − W
+• Heat added raises internal energy unless the system does work
+• You cannot build a machine that produces work without an energy input (perpetual motion machine of the first kind)
+6
+
+First law – open systems
+Steady flow energy equation: Q̇ − Ẇ = ṁ(Δh + ΔV²/2 + gΔz)
+• Enthalpy h = u + Pv accounts for flow work
+• Used to analyze turbines, compressors, pumps, heat exchangers
+7
+
+Example: steam turbine  ṁ = 2 kg/s  h1 = 3230 kJ/kg  h2 = 2675 kJ/kg  → Ẇ ≈ 1110 kW
+8
+
+Limits of the first law
+• The first law says energy is conserved but does not say which direction a process goes
+• Heat flows from hot to cold by itself, never the reverse
+• A cup of coffee cools down; it never spontaneously heats up
+• We need the second law to explain direction
+9
+
+Second law of thermodynamics
+• Kelvin–Planck statement: no heat engine can convert all the heat it absorbs into work; some must be rejected to a cold reservoir
+• Clausius statement: heat cannot flow from a cold body to a hot body without work input
+• The two statements are equivalent
+10
+
+Heat engines
+• A heat engine takes heat from a hot reservoir, converts part of it to work and rejects the rest to a cold reservoir
+• Thermal efficiency η = W_net / Q_H = 1 − Q_L / Q_H
+• Because Q_L can never be zero, efficiency is always less than 100%
+• Car engines ~25–30%, combined-cycle power plants ~60%
+11
+
+Refrigerators and heat pumps
+• A refrigerator uses work to move heat from a cold space to a warm one
+• A heat pump uses the same cycle to heat a building
+• Performance is measured by the coefficient of performance (COP), which can be greater than 1
+12
+
+Reversible vs irreversible processes
+• A reversible process can be reversed with no change to system or surroundings
+• Real processes are irreversible because of friction, unrestrained expansion, heat transfer across a finite temperature difference and mixing
+• Irreversibilities waste the potential to do work
+13
+
+The Carnot cycle
+• The Carnot cycle is an idealized cycle made only of reversible processes
+• Two isothermal and two adiabatic processes
+• No engine operating between two reservoirs can be more efficient than a Carnot engine
+• η_Carnot = 1 − T_L / T_H (temperatures in kelvin)
+14
+
+Carnot implications
+• Efficiency rises when the hot reservoir is hotter or the cold reservoir colder
+• This is why power plants use high steam temperatures
+• Ex: T_H = 800 K, T_L = 300 K → η_max = 62.5%
+15
+
+Entropy
+• Entropy (S) is a property that measures the dispersal of energy, or molecular disorder
+• For a reversible process dS = δQ/T
+• The entropy of an isolated system never decreases: ΔS_total ≥ 0
+• This is another form of the second law
+16
+
+Entropy generation
+• Irreversible processes generate entropy; reversible processes generate none
+• Entropy generation is a measure of lost work potential
+• Engineers reduce entropy generation to improve efficiency
+17
+
+Entropy and the arrow of time
+Boltzmann S = k ln W connects entropy to the number of microscopic arrangements
+18
+
+Third law
+The entropy of a perfect crystal approaches zero as temperature approaches absolute zero
+19
+
+Summary
+• First law: energy is conserved (ΔU = Q − W)
+• Second law: processes have a direction; heat engines cannot be 100% efficient; entropy of an isolated system never decreases
+• Carnot efficiency sets the upper limit for any heat engine
+• Irreversibilities generate entropy and waste work potential
+20

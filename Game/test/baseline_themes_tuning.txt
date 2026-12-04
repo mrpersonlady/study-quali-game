@@ -1,0 +1,42 @@
+
+THEME TESTS on lectures (8 lectures, 3 seeds x 2 formats x 10 questions per difficulty)
+diff  qs   THEME  CORE  DETAIL  TRIVIA  multi-slide  coverage  empty-sets
+  1  480     13%   55%     25%      8%         18%       73%  0
+  2  480      7%   64%     21%      8%         11%       78%  0
+  3  480      9%   60%     23%      8%         14%       76%  0
+  4  480      7%   64%     20%      9%          8%       77%  0
+  5  480     10%   60%     23%      8%         14%       77%  0
+
+per lecture         d1 THEME  d1 coverage  d5 THEME  d5 TRIVIA
+L1_bio_respiration.txt    40%         93%        18%         7%
+L2_psych_social_influe     7%         83%        10%         0%
+L3_econ_market_structu    20%         50%         7%         3%
+L4_hist_french_revolut    10%         50%         0%        33%
+L5_cs_operating_system     0%         72%        10%         0%
+L6_health_immune_syste    17%         87%        30%         0%
+L7_env_ecosystem_ecolo     0%         80%         0%        20%
+L8_bus_motivation.txt      7%         67%         3%         0%
+
+QUALITY unique 363, automatic failures 6, judged 6, pass 0%, messy 0%, unlabelled 357
+
+TARGETS
+ MISS d1 THEME >= 60%
+ MISS d1 THEME+CORE >= 90%
+ MISS d1 TRIVIA = 0%
+ ok   d1 coverage >= 70%
+ MISS d2 THEME >= 60%
+ MISS d2 THEME+CORE >= 90%
+ MISS d2 TRIVIA = 0%
+ ok   d2 coverage >= 70%
+ MISS d3 THEME >= 40%
+ MISS d3 DETAIL <= 20%
+ MISS d3 TRIVIA <= 5%
+ ok   d4 TRIVIA <= 10%
+ MISS d4 THEME >= 30%
+ ok   d5 TRIVIA <= 10%
+ MISS d5 THEME >= 30%
+ MISS quality >= 90%
+ MISS messy quality >= 80%
+ MISS no automatic failures
+
+RESULT 14 target(s) missed, 357 unlabelled, generation 3133 ms total
